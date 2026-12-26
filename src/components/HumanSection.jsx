@@ -1,5 +1,5 @@
 import { Check } from 'lucide-react';
-import courthouseImage from '../assets/courthouse-pathway.jpg';
+import courthouseImage from '../assets/supreme-court-grounds-real.jpg';
 
 export function HumanSection({ t }) {
   return (

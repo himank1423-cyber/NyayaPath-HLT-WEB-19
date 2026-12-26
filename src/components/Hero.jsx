@@ -1,5 +1,5 @@
 import { ArrowRight, MapPin, ShieldCheck } from 'lucide-react';
-import heroImage from '../assets/hero-legal-aid.jpg';
+import heroImage from '../assets/hero-courthouse-real.jpg';
 
 export function Hero({ t, onExplore, onOpenDistricts }) {
   return (
@@ -13,7 +13,7 @@ export function Hero({ t, onExplore, onOpenDistricts }) {
         <img
           src={heroImage}
           alt={t.hero.imageAlt}
-          className="w-full h-full object-cover object-[72%_28%] lg:absolute lg:inset-0 lg:object-[68%_26%]"
+          className="w-full h-full object-cover object-center lg:absolute lg:inset-0 lg:object-[62%_38%]"
         />
         <div
           className="lg:hidden absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#173B66] to-transparent"

@@ -177,12 +177,12 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
     <div>
       <PageHeaderBanner
         lang={lang}
-        eyebrow={isHi ? 'सेवा 03 · निजी स्थानीय चेकलिस्ट' : 'Service 03 · Private Local Checklist'}
-        title={isHi ? 'अपने दस्तावेज़ तैयार करें' : 'Prepare Your Documents'}
+        eyebrow={isHi ? 'कदम 03 · निजी कागज़ों की सूची' : 'Step 03 · Your Private Checklist'}
+        title={isHi ? 'कौन-से कागज़ साथ ले जाएँ' : 'Documents You May Need'}
         description={
           isHi
-            ? 'समस्या की श्रेणी चुनें, दस्तावेज़ों को टिक करें, कस्टम आइटम व निजी नोट जोड़ें और प्रिंट करें। कोई दस्तावेज़ अपलोड नहीं होता — सब कुछ केवल आपके ब्राउज़र में रहता है।'
-            : 'Choose a problem category, check off items, add custom documents and private notes, and print your checklist. Nothing is uploaded — all data stays strictly in your browser.'
+            ? 'अपनी समस्या चुनें, तैयार कागज़ों पर टिक करें, अपने नोट लिखें और प्रिंट करें। कोई भी कागज़ ऑनलाइन अपलोड नहीं होता।'
+            : 'Pick your problem, tick off papers as you collect them, add notes, and print your list. Nothing is uploaded — everything stays only on your device.'
         }
       />
 
@@ -213,12 +213,12 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
             <ShieldCheck className="w-5 h-5 text-[#1F6562] shrink-0 mt-0.5" aria-hidden="true" />
             <div>
               <strong className="text-[#1F6562]">
-                {isHi ? 'गोपनीयता-प्रथम (केवल स्थानीय स्टोरेज): ' : 'Privacy-first (localStorage only): '}
+                {isHi ? 'आपकी गोपनीयता सुरक्षित है: ' : 'Your privacy is safe: '}
               </strong>
               <span>
                 {isHi
-                  ? 'यह चेकलिस्ट और आपके निजी नोट्स किसी सर्वर पर नहीं भेजे जाते। इस वेबसाइट पर कोई दस्तावेज़ अपलोड न करें।'
-                  : 'This checklist and your private notes are saved only in this browser. Do not upload private documents here.'}
+                  ? 'यह सूची और आपके नोट्स केवल आपके फ़ोन या कंप्यूटर में सेव होते हैं। यहाँ कोई भी कागज़ अपलोड न करें।'
+                  : 'This list and your notes stay only on your own phone or computer. Do not upload any personal papers here.'}
               </span>
             </div>
           </div>
@@ -258,7 +258,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                   className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-md bg-[#173B66] text-white text-sm font-semibold hover:bg-[#122F52] transition-colors cursor-pointer"
                 >
                   <Save className="w-4 h-4" aria-hidden="true" />
-                  <span>{isHi ? 'स्थानीय सहेजें' : 'Save locally'}</span>
+                  <span>{isHi ? 'इस डिवाइस पर सेव करें' : 'Save on this device'}</span>
                 </button>
                 <button
                   type="button"
@@ -266,7 +266,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                   className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-md bg-white border border-[#173B66]/40 text-[#173B66] text-sm font-semibold hover:bg-[#F7F5F0] transition-colors cursor-pointer"
                 >
                   <Printer className="w-4 h-4" aria-hidden="true" />
-                  <span>{isHi ? 'प्रिंट करें' : 'Print'}</span>
+                  <span>{isHi ? 'प्रिंट करें' : 'Print list'}</span>
                 </button>
                 <button
                   type="button"
@@ -274,7 +274,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                   className="inline-flex items-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-md border border-[#E2B7B2] text-[#8A2C22] bg-[#FCF4F3] text-sm font-semibold hover:bg-[#F8E7E5] transition-colors cursor-pointer"
                 >
                   <RotateCcw className="w-4 h-4" aria-hidden="true" />
-                  <span>{isHi ? 'डेटा साफ़ करें' : 'Clear saved data'}</span>
+                  <span>{isHi ? 'सब मिटाएँ' : 'Clear list'}</span>
                 </button>
               </div>
             </div>
@@ -446,8 +446,8 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                 className="block text-sm font-bold text-[#173B66] mb-2"
               >
                 {isHi
-                  ? 'निजी नोट्स (केवल इस ब्राउज़र में सहेजे जाते हैं)'
-                  : 'Private notes (stored only in this browser)'}
+                  ? 'आपके निजी नोट्स (सिर्फ़ आपके फ़ोन/कंप्यूटर में सेव रहते हैं)'
+                  : 'Your private notes (kept only on this device)'}
               </label>
               <textarea
                 id="private-notes-area"
@@ -458,8 +458,8 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                 }
                 placeholder={
                   isHi
-                    ? 'महत्वपूर्ण तिथियाँ, नाम या वे प्रश्न लिखें जो आप कार्यालय में पूछना चाहते हैं...'
-                    : 'Write key dates, office timings you verified, or questions you want to ask...'
+                    ? 'ज़रूरी तारीखें, नाम या दफ़्तर में पूछे जाने वाले सवाल लिखें...'
+                    : 'Write important dates, names, or questions to ask at the office...'
                 }
                 className="w-full p-3.5 rounded-md border border-[#C7C0B2] bg-[#FAF9F6] text-sm text-[#1F2933] leading-relaxed focus:bg-white focus:border-[#173B66]"
               />
@@ -477,8 +477,8 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
               <Info className="w-4 h-4 text-[#8F5F10] shrink-0 mt-0.5" aria-hidden="true" />
               <p>
                 {isHi
-                  ? 'दस्तावेज़ संबंधी आवश्यकताएँ मामले और न्यायालय के अनुसार भिन्न हो सकती हैं। मूल कागज़ात ले जाने या आवेदन जमा करने से पहले कृपया संबंधित विधिक सेवा प्राधिकरण से पुष्टि अवश्य करें।'
-                  : 'Document requirements vary depending on your matter and authority. Always confirm which originals or copies are needed directly with the relevant Legal Services Authority before visiting.'}
+                  ? 'हर मामले में कागज़ अलग हो सकते हैं। दफ़्तर जाने से पहले फ़ोन करके पक्का पूछ लें कि कौन-से असली कागज़ या कॉपी लानी है।'
+                  : 'Every case is slightly different. Call the official office before visiting to confirm which original papers or copies you should bring.'}
               </p>
             </div>
           </div>

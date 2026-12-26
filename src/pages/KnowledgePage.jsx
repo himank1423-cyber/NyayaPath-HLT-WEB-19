@@ -10,16 +10,16 @@ export function KnowledgePage({ lang, onNavigate }) {
     <div>
       <PageHeaderBanner
         lang={lang}
-        eyebrow={isHi ? 'विधिक जानकारी केंद्र' : 'Legal Knowledge Centre'}
+        eyebrow={isHi ? 'अपने अधिकार जानें' : 'Know Your Rights'}
         title={
           isHi
-            ? 'संवैधानिक प्रावधान और विधिक सेवा अधिनियम'
-            : 'Constitutional & Statutory Foundations'
+            ? 'आपके अधिकार — आसान शब्दों में'
+            : 'Your Basic Legal Rights, Explained Simply'
         }
         description={
           isHi
-            ? 'भारतीय संविधान के अनुच्छेद 14, 22(1), 39A तथा विधिक सेवा प्राधिकरण अधिनियम, 1987 की धारा 12 और 13 को सरल भाषा और आधिकारिक स्रोतों के साथ समझें।'
-            : 'Plain-language guides to Constitution Articles 14, 22(1), and 39A, Legal Services Authorities Act 1987 (Sections 12 and 13), NALSA, and MPSLSA — with official source references.'
+            ? 'संविधान के मुख्य अनुच्छेद (14, 22(1), 39A) और मुफ़्त कानूनी मदद के कानून (धारा 12 और 13) को सरल भाषा में पढ़ें।'
+            : 'Simple summaries of Constitution Articles 14, 22(1), and 39A, plus the free legal-help law (Sections 12 and 13), with official links.'
         }
       />
 
@@ -40,8 +40,8 @@ export function KnowledgePage({ lang, onNavigate }) {
                 className="text-2xl font-bold text-[#173B66]"
               >
                 {isHi
-                  ? 'भारत का संविधान — प्रमुख अनुच्छेद'
-                  : 'Constitution of India — Key Articles'}
+                  ? 'भारत का संविधान — आपके 3 मुख्य अधिकार'
+                  : 'Constitution of India — 3 Key Rights'}
               </h2>
             </div>
 
@@ -107,8 +107,8 @@ export function KnowledgePage({ lang, onNavigate }) {
                 className="text-2xl font-bold text-[#173B66]"
               >
                 {isHi
-                  ? 'विधिक सेवा प्राधिकरण अधिनियम, 1987'
-                  : 'Legal Services Authorities Act, 1987'}
+                  ? 'मुफ़्त कानूनी मदद का कानून (1987 अधिनियम)'
+                  : 'The Free Legal Help Law (1987 Act)'}
               </h2>
             </div>
 
@@ -180,8 +180,8 @@ export function KnowledgePage({ lang, onNavigate }) {
                 className="text-2xl font-bold text-[#173B66]"
               >
                 {isHi
-                  ? 'प्रमुख आधिकारिक संस्थाएँ'
-                  : 'Key Official Institutions'}
+                  ? 'मुफ़्त कानूनी मदद देने वाले सरकारी दफ़्तर'
+                  : 'Official Offices That Give Free Legal Help'}
               </h2>
             </div>
 
@@ -237,13 +237,13 @@ export function KnowledgePage({ lang, onNavigate }) {
             <div>
               <h2 className="font-bold text-[#173B66]">
                 {isHi
-                  ? 'क्या आप अपना मार्ग खोजना चाहते हैं?'
-                  : 'Ready to navigate your next step?'}
+                  ? 'अब अपना अगला कदम चुनें'
+                  : 'Ready to find your next step?'}
               </h2>
               <p className="text-sm text-[#4A5968] mt-0.5">
                 {isHi
-                  ? 'पात्रता जांचें या मध्य प्रदेश के सभी 55 जिलों में अपना कार्यालय खोजें।'
-                  : 'Start with the guided eligibility checker or look up your Madhya Pradesh district.'}
+                  ? 'जांचें कि आपको मुफ़्त मदद मिल सकती है या अपने जिले का दफ़्तर खोजें।'
+                  : 'Check if you may qualify or search all 55 MP districts.'}
               </p>
             </div>
             <div className="flex flex-wrap gap-2.5">
@@ -252,14 +252,14 @@ export function KnowledgePage({ lang, onNavigate }) {
                 onClick={() => onNavigate('eligibility')}
                 className="min-h-[44px] px-4 py-2 rounded-md bg-[#173B66] text-white text-sm font-semibold hover:bg-[#122F52] cursor-pointer"
               >
-                {isHi ? 'पात्रता जांचें' : 'Check Eligibility'}
+                {isHi ? 'मुफ़्त मदद जांचें' : 'Check Free Help'}
               </button>
               <button
                 type="button"
                 onClick={() => onNavigate('districts')}
                 className="min-h-[44px] px-4 py-2 rounded-md bg-[#F7F5F0] border border-[#173B66]/35 text-[#173B66] text-sm font-semibold hover:bg-[#ECE8DF] cursor-pointer"
               >
-                {isHi ? 'जिला कार्यालय खोजें' : 'Find District Office'}
+                {isHi ? 'जिला दफ़्तर खोजें' : 'Find Your District Office'}
               </button>
             </div>
           </div>

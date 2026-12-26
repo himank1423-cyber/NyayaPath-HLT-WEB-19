@@ -61,14 +61,14 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
     if (!isAnswered) {
       return {
         type: 'more-info',
-        badge: isHi ? 'अधिक जानकारी आवश्यक हो सकती है' : 'More information may be required',
+        badge: isHi ? 'अभी कुछ और जानकारी चाहिए' : 'Please answer a bit more',
         tone: 'neutral',
         headline: isHi
-          ? 'ऊपर समस्या का प्रकार और लागू श्रेणियाँ चुनें'
-          : 'Select your problem type and any applicable Section 12 criteria above',
+          ? 'ऊपर अपनी समस्या और लागू विकल्प चुनें'
+          : 'Pick your problem and tick any boxes that fit you',
         summary: isHi
-          ? 'हम कोई व्यक्तिगत डेटा संग्रहीत नहीं करते। आपकी चुनी हुई श्रेणियों के आधार पर यहाँ सामान्य मार्गदर्शन और अगले कदम दिखेंगे।'
-          : 'Nothing you select is uploaded or stored on any server. Based on your selections, you will see general guidance and practical next steps here.',
+          ? 'आपकी कोई जानकारी किसी सर्वर पर नहीं जाती। जवाब चुनते ही यहाँ आसान सुझाव दिखेंगे।'
+          : 'Nothing you pick is sent to a server. Your simple next steps will appear here as soon as you choose.',
       };
     }
 
@@ -76,42 +76,42 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
       return {
         type: 'aligned',
         badge: isHi
-          ? 'पात्रता से मेल खाता प्रतीत होता है — स्थानीय पुष्टि करें'
-          : 'Appears aligned — confirm locally',
+          ? 'आपको मुफ़्त मदद मिल सकती है — दफ़्तर में पक्का करें'
+          : 'You may qualify — confirm at office',
         tone: 'teal',
         headline: isHi
-          ? 'आपकी चुनी गई श्रेणियाँ धारा 12 मानदंडों से मेल खा सकती हैं।'
-          : 'Your selected criteria appear aligned with Section 12 of the Legal Services Authorities Act, 1987.',
+          ? 'आपके जवाब के अनुसार आपको मुफ़्त कानूनी मदद मिल सकती है।'
+          : 'Based on your answers, you may be able to ask for free legal help.',
         summary: isHi
-          ? 'अंतिम पात्रता का निर्धारण सदैव संबंधित विधिक सेवा प्राधिकरण द्वारा किया जाता है (धारा 13 के अंतर्गत प्रथम दृष्टया मामले की समीक्षा सहित)। यह परिणाम निःशुल्क कानूनी प्रतिनिधित्व की गारंटी नहीं है।'
-          : 'Final eligibility is always determined by the relevant Legal Services Authority (including review of a prima facie case under Section 13). This guidance is not a legal decision or a guarantee of free legal representation.',
+          ? 'अंतिम फ़ैसला हमेशा सरकारी कानूनी मदद दफ़्तर (DLSA/TLSC) करता है। वह यह भी देखता है कि आपके पास केस का असली कारण है (धारा 13)। यह पक्की गारंटी नहीं है।'
+          : 'Only the official Legal Services Authority makes the final decision. They also check if you have a genuine reason for the case (Section 13). This result is a guide, not a promise.',
       };
     }
 
     if (incomeStatus === 'unsure' || hasActiveMatter === 'unsure') {
       return {
         type: 'verify',
-        badge: isHi ? 'सत्यापन आवश्यक' : 'Needs verification',
+        badge: isHi ? 'दफ़्तर में पूछकर पक्का करें' : 'Please check with official office',
         tone: 'amber',
         headline: isHi
-          ? 'सीधे आधिकारिक प्राधिकरण से पुष्टि करना आवश्यक है।'
-          : 'Your situation needs direct verification with an official Legal Services Authority.',
+          ? 'सही जानकारी के लिए सीधे सरकारी दफ़्तर में पूछें।'
+          : 'Please ask your official district office to confirm.',
         summary: isHi
-          ? 'मध्य प्रदेश में MPSLSA के अनुसार धारा 12(h) वार्षिक आय सीमा ₹2,00,000 है। यदि आप आय या किसी श्रेणी को लेकर निश्चित नहीं हैं, तो कृपया अपने जिला DLSA या 15100 पर पुष्टि करें।'
-          : 'Per MPSLSA, the listed annual income limit u/s 12(h) in Madhya Pradesh is ₹2,00,000. Since income or category details are unsure, please verify directly with your District DLSA or call 15100.',
+          ? 'MPSLSA के अनुसार मध्य प्रदेश में सालाना आय सीमा ₹2,00,000 है। अगर आपको अपनी आय या नियम पक्का नहीं पता, तो जिला दफ़्तर या 15100 पर कॉल करके पूछें।'
+          : 'In Madhya Pradesh, MPSLSA lists a yearly income limit of ₹2,00,000. If you are not sure about your income or category, call your district office or dial 15100.',
       };
     }
 
     return {
       type: 'verify',
-      badge: isHi ? 'सत्यापन आवश्यक' : 'Needs verification',
+      badge: isHi ? 'दफ़्तर में पूछकर पक्का करें' : 'Please check with official office',
       tone: 'amber',
       headline: isHi
-        ? 'चयनित विकल्पों में कोई सीधी धारा 12 श्रेणी नहीं चुनी गई है।'
-        : 'No Section 12 category was selected alongside your income response.',
+        ? 'आपने धारा 12 की कोई श्रेणी नहीं चुनी है।'
+        : 'None of the free-help groups were ticked.',
       summary: isHi
-        ? 'फिर भी प्रारंभिक कानूनी मार्गदर्शन, लोक अदालत जानकारी या अपवाद/अद्यतन नियमों की पुष्टि के लिए अपने जिला DLSA, तहसील TLSC या NALSA हेल्पलाइन 15100 से संपर्क करें।'
-        : 'You can still contact your District DLSA, nearest TLSC, or the NALSA helpline 15100 to ask about initial legal guidance, Lok Adalat options, or any applicable category rules.',
+        ? 'फिर भी, आप आसान सलाह या लोक अदालत की जानकारी के लिए अपने जिला दफ़्तर (DLSA), तहसील दफ़्तर (TLSC) या 15100 पर कॉल कर सकते हैं।'
+        : 'You can still ask your district office (DLSA), tehsil office (TLSC), or call 15100 for basic advice or Lok Adalat help.',
     };
   }, [categories.length, incomeStatus, problemId, hasActiveMatter, isHi]);
 
@@ -142,12 +142,12 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
     <div>
       <PageHeaderBanner
         lang={lang}
-        eyebrow={isHi ? 'सेवा 01 · निर्देशित मार्गदर्शिका' : 'Service 01 · Guided Questionnaire'}
-        title={isHi ? 'विधिक सहायता पात्रता जांचें' : 'Check Legal Aid Eligibility'}
+        eyebrow={isHi ? 'कदम 01 · आसान सवाल' : 'Step 01 · Easy Questions'}
+        title={isHi ? 'जांचें: क्या मुफ़्त कानूनी मदद मिल सकती है?' : 'Check If You Can Get Free Help'}
         description={
           isHi
-            ? 'विधिक सेवा प्राधिकरण अधिनियम, 1987 की धारा 12 और 13 के आधार पर अपनी स्थिति समझें। यह केवल सामान्य जानकारी है — अंतिम निर्णय आधिकारिक प्राधिकरण का होता है।'
-            : 'Explore whether your situation may align with Sections 12 and 13 of the Legal Services Authorities Act, 1987. This tool gives general orientation only — final decisions rest with the relevant official authority.'
+            ? 'कुछ आसान सवालों के जवाब दें। यह केवल सामान्य जानकारी है — अंतिम फ़ैसला हमेशा सरकारी दफ़्तर करता है।'
+            : 'Answer a few short questions to see if the law may cover you. Only the official Legal Services Authority makes the final decision.'
         }
       />
 
@@ -198,7 +198,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
               <div className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-7">
                 <div className="flex items-center justify-between gap-3 mb-4">
                   <h2 className="text-lg font-bold text-[#173B66]">
-                    {isHi ? '1. आपकी समस्या किस श्रेणी में आती है?' : '1. What type of legal issue are you facing?'}
+                    {isHi ? '1. आपको किस बात में मदद चाहिए?' : '1. What problem do you need help with?'}
                   </h2>
                   {(problemId || categories.length > 0 || incomeStatus) && (
                     <button
@@ -239,12 +239,12 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
               {/* Step 2: Optional district */}
               <div className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-7">
                 <h2 className="text-lg font-bold text-[#173B66] mb-1.5">
-                  {isHi ? '2. आपका जिला कौन-सा है? (वैकल्पिक)' : '2. Which Madhya Pradesh district is relevant? (Optional)'}
+                  {isHi ? '2. आपका जिला कौन-सा है? (ज़्यादा जानकारी के लिए)' : '2. Which district do you live in? (Optional)'}
                 </h2>
                 <p className="text-sm text-[#4A5968] mb-4">
                   {isHi
-                    ? 'जिला चुनने पर आप सीधे उस जिले के DLSA/TLSC संपर्क विवरण देख सकेंगे।'
-                    : 'Selecting your district carries straight into the District Office Finder.'}
+                    ? 'अपना जिला चुनें ताकि अगले कदम में आपके जिले का फ़ोन नंबर और दफ़्तर दिखे।'
+                    : 'Pick your district so we can show your local office phone and email next.'}
                 </p>
                 <DistrictSearchSelect
                   districts={districtsData.districts}
@@ -259,13 +259,13 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
               <div className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-7">
                 <h2 className="text-lg font-bold text-[#173B66] mb-1.5">
                   {isHi
-                    ? '3. क्या आप इनमें से किसी धारा 12 श्रेणी में आते हैं? (एक से अधिक चुनें)'
-                    : '3. Do any of these Section 12 categories apply? (Select all that apply)'}
+                    ? '3. क्या इनमें से कोई बात आप पर लागू होती है? (एक या ज़्यादा चुनें)'
+                    : '3. Do any of these apply to you? (Tick all that fit)'}
                 </h2>
                 <p className="text-sm text-[#4A5968] mb-4">
                   {isHi
-                    ? 'मध्य प्रदेश में धारा 12(h) के अंतर्गत MPSLSA द्वारा प्रकाशित वार्षिक आय सीमा ₹2,00,000 है।'
-                    : 'Per MPSLSA, the listed annual income limit u/s 12(h) for Madhya Pradesh is ₹2,00,000.'}
+                    ? 'ये समूह कानून की धारा 12 में दिए गए हैं। मध्य प्रदेश में सालाना आय सीमा ₹2,00,000 है।'
+                    : 'Section 12 is the law listing who can ask for free legal help. In MP, the listed yearly income limit is ₹2,00,000.'}
                 </p>
 
                 <div className="space-y-2.5">
@@ -310,13 +310,13 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                 <div>
                   <h2 className="text-lg font-bold text-[#173B66] mb-1.5">
                     {isHi
-                      ? '4. वार्षिक आय स्थिति (म.प्र. ₹2,00,000 सीमा के संदर्भ में)'
-                      : '4. Annual income relative to MP’s listed ₹2,00,000 limit'}
+                      ? '4. आपकी सालाना कमाई कितनी है?'
+                      : '4. What is your yearly income?'}
                   </h2>
                   <p className="text-xs text-[#4A5968] mb-3">
                     {isHi
-                      ? 'नोट: महिला, बच्चे, SC/ST और कई अन्य धारा 12 श्रेणियाँ आय सीमा पर निर्भर नहीं करतीं।'
-                      : 'Note: Women, children, SC/ST members, and several other Section 12 categories do not depend solely on income.'}
+                      ? 'नोट: महिलाएँ, बच्चे, SC/ST और कई अन्य समूहों के लिए आय सीमा ज़रूरी नहीं है।'
+                      : 'Note: Women, children, SC/ST members, and several other groups do not have to meet the income limit.'}
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
                     {[
@@ -353,8 +353,8 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                 <div className="pt-5 border-t border-[#EEEAE2]">
                   <h2 className="text-base font-bold text-[#173B66] mb-3">
                     {isHi
-                      ? '5. क्या कोई सक्रिय न्यायालय मामला, नोटिस या गिरफ्तारी स्थिति है?'
-                      : '5. Is there an active court case, legal notice, or custody situation?'}
+                      ? '5. क्या अभी कोई कोर्ट केस, नोटिस या गिरफ्तारी चल रही है?'
+                      : '5. Do you already have a court case, notice, or police arrest?'}
                   </h2>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
                     {[
@@ -453,7 +453,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                     className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md bg-white border-[1.5px] border-[#173B66]/40 text-[#173B66] font-semibold text-sm hover:bg-[#F7F5F0] transition-colors cursor-pointer"
                   >
                     <span>
-                      {isHi ? 'दस्तावेज़ चेकलिस्ट तैयार करें' : 'Prepare Your Documents'}
+                      {isHi ? 'कागज़ों की सूची देखें' : 'Documents You May Need'}
                     </span>
                     <ArrowRight className="w-4 h-4" aria-hidden="true" />
                   </button>
@@ -465,7 +465,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                   >
                     <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>
-                      {isHi ? 'धारा 12 और 13 विस्तार से पढ़ें' : 'Read Sections 12 & 13 in Legal Knowledge'}
+                      {isHi ? 'आसान शब्दों में धारा 12 और 13 पढ़ें' : 'Read simple rules (Sections 12 & 13)'}
                     </span>
                   </button>
                 </div>

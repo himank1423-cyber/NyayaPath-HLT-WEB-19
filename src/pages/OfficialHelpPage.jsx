@@ -50,45 +50,45 @@ export function OfficialHelpPage({ lang, onNavigate }) {
     ? [
         {
           icon: Phone,
-          title: '1. सामान्य दिशा के लिए 15100 पर कॉल करें',
-          text: 'यात्रा करने से पहले यह पूछने के लिए राष्ट्रीय निःशुल्क विधिक सहायता हेल्पलाइन 15100 से संपर्क करें कि आपके मामले के लिए कौन-सा कार्यालय सही है।',
+          title: '1. पहले 15100 पर कॉल करें',
+          text: 'घर से निकलने से पहले मुफ़्त हेल्पलाइन 15100 पर कॉल करें और पूछें कि आपके काम के लिए कौन-सा दफ़्तर सही है।',
         },
         {
           icon: Building2,
-          title: '2. सही स्तर के प्राधिकरण से जुड़ें',
-          text: 'तहसील/तालुका दीवानी मामलों के लिए TLSC, जिला व पारिवारिक न्यायालय मामलों के लिए DLSA, और उच्च न्यायालय मामलों के लिए संबंधित HCLSC (जबलपुर/इंदौर/ग्वालियर) से संपर्क करें।',
+          title: '2. सही दफ़्तर चुनें',
+          text: 'तहसील कोर्ट के मामलों के लिए तहसील दफ़्तर (TLSC) और जिला या पारिवारिक कोर्ट के लिए जिला दफ़्तर (DLSA) जाएँ।',
         },
         {
           icon: FileText,
-          title: '3. ऑनलाइन आवेदन या ऑफ़लाइन फ़ॉर्म जमा करें',
-          text: 'आप आधिकारिक NALSA LSMS पोर्टल पर ऑनलाइन आवेदन कर सकते हैं या सीधे संबंधित प्राधिकरण के फ्रंट ऑफ़िस में लिखित आवेदन दे सकते हैं।',
+          title: '3. ऑनलाइन या दफ़्तर में अर्ज़ी दें',
+          text: 'आप ऊपर दिए लिंक से ऑनलाइन फ़ॉर्म भर सकते हैं या सीधे दफ़्तर जाकर अर्ज़ी जमा कर सकते हैं।',
         },
         {
           icon: Scale,
-          title: '4. आधिकारिक पुष्टि एवं आवेदन संख्या सुरक्षित रखें',
-          text: 'आवेदन करने पर प्राप्त डायरी/संदर्भ संख्या सुरक्षित रखें। पात्रता और सहायता का अंतिम निर्णय संबंधित प्राधिकरण द्वारा किया जाता है।',
+          title: '4. अपनी अर्ज़ी का नंबर संभाल कर रखें',
+          text: 'अर्ज़ी देने के बाद जो नंबर मिले, उसे संभालें ताकि आप अपनी अर्ज़ी की जानकारी देख सकें। अंतिम फ़ैसला दफ़्तर करता है।',
         },
       ]
     : [
         {
           icon: Phone,
-          title: '1. Call 15100 for general direction',
-          text: 'Before travelling, contact the toll-free NALSA helpline 15100 to ask which office handles your type of matter.',
+          title: '1. Call 15100 first',
+          text: 'Before leaving home, call free helpline 15100 and ask which office handles your problem.',
         },
         {
           icon: Building2,
-          title: '2. Approach the appropriate authority level',
-          text: 'Use the TLSC for tehsil/taluka civil matters, the DLSA for District/Family Court matters, or the relevant High Court Legal Services Committee (Jabalpur, Indore, or Gwalior) for High Court matters.',
+          title: '2. Go to the right office',
+          text: 'Use your tehsil office (TLSC) for tehsil court matters, or your district office (DLSA) for District and Family Court matters.',
         },
         {
           icon: FileText,
-          title: '3. Submit an official online or offline request',
-          text: 'You can file directly through the official NALSA LSMS online application portal below, or visit the concerned authority’s Front Office.',
+          title: '3. Apply online or in person',
+          text: 'Fill the official online form above, or go directly to the office desk to hand in a written request.',
         },
         {
           icon: Scale,
-          title: '4. Keep your official reference number',
-          text: 'Save any diary or application number generated so you can track status directly with the official authority. Eligibility and timelines are determined solely by that authority.',
+          title: '4. Keep your application number safe',
+          text: 'Save the slip or number they give you so you can check your update later. Only the official office makes the final decision.',
         },
       ];
 
@@ -96,12 +96,12 @@ export function OfficialHelpPage({ lang, onNavigate }) {
     <div>
       <PageHeaderBanner
         lang={lang}
-        eyebrow={isHi ? 'सेवा 04 · सत्यापित आधिकारिक चैनल' : 'Service 04 · Verified Official Channels'}
-        title={isHi ? 'आधिकारिक सहायता प्राप्त करें' : 'Get Official Help'}
+        eyebrow={isHi ? 'कदम 04 · सरकारी मदद' : 'Step 04 · Official Contacts'}
+        title={isHi ? 'सरकारी कानूनी मदद से संपर्क करें' : 'Contact Official Help'}
         description={
           isHi
-            ? 'NALSA हेल्पलाइन 15100, ऑनलाइन विधिक सहायता आवेदन लिंक, MPSLSA मुख्यालय और सत्यापित सरकारी पोर्टल।'
-            : 'Verified direct access to the NALSA helpline 15100, official online legal-aid application links, MPSLSA headquarters, and checked public portals.'
+            ? 'मुफ़्त हेल्पलाइन 15100 पर कॉल करें, ऑनलाइन अर्ज़ी दें या सही सरकारी वेबसाइट खोलें।'
+            : 'Call free helpline 15100, apply online, or visit official government legal-help websites.'
         }
       />
 
@@ -163,13 +163,13 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                 </div>
                 <h2 className="mt-3 text-2xl font-bold text-[#173B66] leading-snug">
                   {isHi
-                    ? 'NALSA विधिक सेवा प्रबंधन प्रणाली (LSMS)'
-                    : 'NALSA Legal Services Management System (LSMS)'}
+                    ? 'ऑनलाइन अर्ज़ी दें (NALSA LSMS)'
+                    : 'Apply Online for Free Legal Help'}
                 </h2>
                 <p className="mt-3 text-[0.9375rem] text-[#4A5968] leading-relaxed">
                   {isHi
-                    ? 'यह आधिकारिक राष्ट्रीय पोर्टल सीधे MPSLSA वेबसाइट से जुड़ा है। यहाँ से आप निःशुल्क विधिक सहायता के लिए आवेदन जमा कर सकते हैं और स्थिति ट्रैक कर सकते हैं।'
-                    : 'Official national portal linked directly from the MPSLSA website for submitting a free legal-aid application and tracking status.'}
+                    ? 'यह सरकारी वेबसाइट सीधे MPSLSA से जुड़ी है। यहाँ आप मुफ़्त कानूनी मदद के लिए अर्ज़ी डाल सकते हैं और उसकी स्थिति देख सकते हैं।'
+                    : 'This is the official government website linked from MPSLSA. You can fill a free legal-help form and check your application status here.'}
                 </p>
               </div>
               <div className="mt-6 flex flex-wrap gap-3">
@@ -278,8 +278,8 @@ export function OfficialHelpPage({ lang, onNavigate }) {
           <section className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-8">
             <h2 className="text-xl font-bold text-[#173B66] mb-5">
               {isHi
-                ? 'उचित आधिकारिक प्राधिकरण से कैसे संपर्क करें'
-                : 'How to approach the right official authority'}
+                ? 'सरकारी दफ़्तर में कैसे मदद लें (4 आसान कदम)'
+                : 'How to get official help (4 easy steps)'}
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
               {approachSteps.map((s) => {
@@ -308,8 +308,8 @@ export function OfficialHelpPage({ lang, onNavigate }) {
               <AlertCircle className="w-4 h-4 text-[#8F5F10] shrink-0 mt-0.5" aria-hidden="true" />
               <span>
                 {isHi
-                  ? 'न्यायपथ किसी प्रतिक्रिया समय, सेवा उपलब्धता या कानूनी परिणाम की गारंटी नहीं देता। सभी आधिकारिक निर्णय संबंधित विधिक सेवा प्राधिकरण द्वारा लिए जाते हैं।'
-                  : 'NyayaPath does not promise response times, specific operating hours, or guaranteed legal outcomes. All decisions rest solely with the relevant official Legal Services Authority.'}
+                  ? 'न्यायपथ यह गारंटी नहीं देता कि फ़ोन कब उठेगा या केस का फ़ैसला क्या होगा। अंतिम निर्णय केवल सरकारी विधिक सेवा प्राधिकरण करता है।'
+                  : 'NyayaPath cannot promise call timings, response times, or case results. Only the official Legal Services Authority makes the final decision.'}
               </span>
             </p>
           </section>

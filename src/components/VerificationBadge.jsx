@@ -5,13 +5,15 @@ export function VerificationBadge({ status, lang }) {
   const isVerified = s.startsWith('verified');
   const label = isVerified
     ? lang === 'hi'
-      ? 'सत्यापित'
-      : 'Verified'
+      ? 'जांचा गया'
+      : 'Checked'
     : lang === 'hi'
       ? status.includes('Partial')
-        ? 'आंशिक — सत्यापन आवश्यक'
-        : 'सत्यापन आवश्यक'
-      : status || 'Needs verification';
+        ? 'अधूरा — फ़ोन करके पक्का करें'
+        : 'दफ़्तर में पक्का करें'
+      : status.includes('Partial')
+        ? 'Partial — please confirm'
+        : 'Needs checking';
 
   return (
     <span

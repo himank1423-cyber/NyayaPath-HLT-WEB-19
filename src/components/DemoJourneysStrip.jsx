@@ -14,21 +14,21 @@ export function DemoJourneysStrip({ lang, onLoadDemo }) {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-7">
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.09em] text-[#8F5F10] mb-1.5">
-              {isHi ? 'काल्पनिक उदाहरण · डेमो यात्राएँ' : 'Fictional Demonstrations · Guided Walkthroughs'}
+              {isHi ? 'आसान उदाहरण (काल्पनिक)' : 'Simple Examples (Not Real People)'}
             </p>
             <h2
               id="demos-heading"
               className="text-xl sm:text-2xl font-bold text-[#173B66]"
             >
               {isHi
-                ? 'देखें कि पूरा मार्गदर्शन कैसे काम करता है'
-                : 'See how the complete user journey works'}
+                ? 'देखें यह वेबसाइट कैसे काम करती है'
+                : 'See how to use NyayaPath step by step'}
             </h2>
           </div>
           <p className="text-xs sm:text-sm text-[#4A5968] max-w-md">
             {isHi
-              ? 'नीचे दिए गए दोनों उदाहरण पूरी तरह काल्पनिक हैं और केवल वेबसाइट की प्रक्रिया दिखाने के लिए बनाए गए हैं।'
-              : 'Both scenarios below are fictional demonstrations created solely to show how NyayaPath guides a user end-to-end.'}
+              ? 'ये दोनों कहानियाँ सिर्फ़ समझाने के लिए हैं।'
+              : 'Both stories below are simple examples to help you learn how this guide works.'}
           </p>
         </div>
 
@@ -72,7 +72,7 @@ export function DemoJourneysStrip({ lang, onLoadDemo }) {
                   onClick={() => onLoadDemo(demo.id, 'eligibility')}
                   className="inline-flex items-center gap-1.5 min-h-[42px] px-4 py-2 rounded-md bg-[#173B66] text-white text-xs sm:text-sm font-semibold hover:bg-[#122F52] transition-colors cursor-pointer"
                 >
-                  <span>{isHi ? 'डेमो यात्रा चलाएँ' : 'Load demo journey'}</span>
+                  <span>{isHi ? 'यह उदाहरण खोलें' : 'Try this example'}</span>
                   <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
                 </button>
                 <button
@@ -80,7 +80,7 @@ export function DemoJourneysStrip({ lang, onLoadDemo }) {
                   onClick={() => onLoadDemo(demo.id, 'districts')}
                   className="inline-flex items-center gap-1.5 min-h-[42px] px-3.5 py-2 rounded-md bg-[#F7F5F0] border border-[#CFC8BA] text-[#173B66] text-xs sm:text-sm font-semibold hover:bg-[#ECE8DF] transition-colors cursor-pointer"
                 >
-                  <span>{isHi ? 'जिला कार्यालय देखें' : 'Jump to district'}</span>
+                  <span>{isHi ? 'दफ़्तर देखें' : 'See office'}</span>
                 </button>
                 <button
                   type="button"
@@ -88,7 +88,7 @@ export function DemoJourneysStrip({ lang, onLoadDemo }) {
                   className="inline-flex items-center gap-1.5 min-h-[42px] px-3.5 py-2 rounded-md bg-white border border-[#CFC8BA] text-[#1F6562] text-xs sm:text-sm font-semibold hover:bg-[#EBF4F3] transition-colors cursor-pointer"
                 >
                   <FolderOpen className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>{isHi ? 'चेकलिस्ट' : 'Checklist'}</span>
+                  <span>{isHi ? 'कागज़ों की सूची' : 'Papers list'}</span>
                 </button>
               </div>
             </article>

@@ -39,14 +39,14 @@ export function DistrictsPage({ lang, journey, setJourney, onNavigate }) {
         lang={lang}
         eyebrow={
           isHi
-            ? `सेवा 02 · सभी ${metadata.totalDistricts} जिले`
-            : `Service 02 · All ${metadata.totalDistricts} MP Districts`
+            ? `कदम 02 · सभी ${metadata.totalDistricts} जिले`
+            : `Step 02 · All ${metadata.totalDistricts} MP Districts`
         }
         title={isHi ? 'अपना जिला कार्यालय खोजें' : 'Find Your District Office'}
         description={
           isHi
-            ? 'मध्य प्रदेश के सभी 55 जिलों में से खोजें और उपलब्ध सत्यापित DLSA एवं TLSC विवरण, आधिकारिक स्रोत और सही शुरुआत बिंदु जानें।'
-            : 'Search all 55 current Madhya Pradesh districts to view published DLSA and TLSC records, official sources, verification status, and where to begin.'
+            ? 'मध्य प्रदेश के सभी 55 जिलों में फ़ोन नंबर, ईमेल और नजदीकी कानूनी मदद दफ़्तर की जानकारी खोजें।'
+            : 'Search all 55 Madhya Pradesh districts to see official phone numbers, emails, and which office to visit first.'
         }
       />
 
@@ -113,9 +113,9 @@ export function DistrictsPage({ lang, journey, setJourney, onNavigate }) {
             {/* Tailored starting point guidance */}
             {selectedHelp && (
               <div className="p-4 sm:p-5 rounded-md bg-[#EBF4F3] border-l-4 border-[#287C78]">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#1F6562] mb-1">
-                  {isHi ? 'सुझाया गया शुरुआत बिंदु' : 'Suggested Starting Point'}
-                </p>
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#1F6562] mb-1">
+                    {isHi ? 'आपके लिए सही शुरुआत' : 'Where to Start'}
+                  </p>
                 <p className="text-[0.9375rem] text-[#1F2933] leading-relaxed">
                   {isHi ? selectedHelp.recommendationHi : selectedHelp.recommendation}
                 </p>
@@ -373,7 +373,7 @@ export function DistrictsPage({ lang, journey, setJourney, onNavigate }) {
                   onClick={() => onNavigate('documents')}
                   className="inline-flex items-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md bg-[#173B66] text-white font-semibold text-sm hover:bg-[#122F52] transition-colors cursor-pointer"
                 >
-                  <span>{isHi ? 'अगला कदम: दस्तावेज़ तैयार करें' : 'Next step: Prepare Your Documents'}</span>
+                  <span>{isHi ? 'अगला कदम: ज़रूरी कागज़ देखें' : 'Next step: Documents You May Need'}</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </button>
                 <button
@@ -381,7 +381,7 @@ export function DistrictsPage({ lang, journey, setJourney, onNavigate }) {
                   onClick={() => onNavigate('official-help')}
                   className="inline-flex items-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md bg-white border border-[#173B66]/35 text-[#173B66] font-semibold text-sm hover:bg-[#ECE8DF] transition-colors cursor-pointer"
                 >
-                  <span>{isHi ? 'आधिकारिक आवेदन और 15100 देखें' : 'View Official Help & 15100'}</span>
+                  <span>{isHi ? 'हेल्पलाइन 15100 और ऑनलाइन आवेदन' : 'Helpline 15100 & Apply Online'}</span>
                 </button>
               </div>
             </div>
@@ -412,36 +412,36 @@ export function DistrictsPage({ lang, journey, setJourney, onNavigate }) {
             >
               {isHi
                 ? 'DLSA और TLSC में क्या अंतर है?'
-                : 'Difference between DLSA and TLSC'}
+                : 'What is the difference between DLSA and TLSC?'}
             </h2>
             <p className="text-sm text-[#4A5968] mb-5 max-w-[70ch]">
               {isHi
-                ? 'हर व्यक्ति को सीधे जिला न्यायालय नहीं भेजा जाना चाहिए। सही प्राधिकरण आपके निवास/मामले के स्थान और न्यायालय स्तर पर निर्भर करता है।'
-                : 'Not everyone needs to travel straight to the District Court. The right authority depends on where your matter arises and which court handles it.'}
+                ? 'हर काम के लिए जिला कोर्ट जाना ज़रूरी नहीं होता। सही दफ़्तर आपके इलाके और मामले पर निर्भर करता है।'
+                : 'You do not always need to go straight to the District Court. Pick the office closest to where your problem happened.'}
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
               <div className="p-5 rounded-md bg-[#F7F5F0] border-l-4 border-[#173B66]">
                 <h3 className="font-bold text-[#173B66]">
                   {isHi
-                    ? 'DLSA — जिला विधिक सेवा प्राधिकरण'
-                    : 'DLSA — District Legal Services Authority'}
+                    ? 'DLSA — जिले का मुख्य कानूनी मदद दफ़्तर'
+                    : 'DLSA — Main office in your district'}
                 </h3>
                 <p className="mt-2 text-sm text-[#364452] leading-relaxed">
                   {isHi
-                    ? 'जिला स्तर पर जिला न्यायाधीश की अध्यक्षता में कार्य करता है। यह तहसील समितियों (TLSC) का समन्वय करता है, जिला स्तर पर लोक अदालतें आयोजित करता है और जिला व पारिवारिक न्यायालय मामलों के लिए मुख्य संपर्क केंद्र है।'
-                    : 'Operates at the district level under the District Judge as Chairman. It coordinates TLSCs across the district, organises district-level Lok Adalats, and handles district-level legal-aid requests.'}
+                    ? 'यह जिले का मुख्य मुफ़्त कानूनी मदद दफ़्तर है। जिला या पारिवारिक कोर्ट के मामलों और बड़ी लोक अदालतों के लिए यहाँ संपर्क करें।'
+                    : 'District Legal Services Authority is the main free legal-help office in a district. Use it for District Court, Family Court, or district Lok Adalat help.'}
                 </p>
               </div>
               <div className="p-5 rounded-md bg-[#F7F5F0] border-l-4 border-[#287C78]">
                 <h3 className="font-bold text-[#173B66]">
                   {isHi
-                    ? 'TLSC — तहसील / तालुका विधिक सेवा समिति'
-                    : 'TLSC — Tehsil / Taluka Legal Services Committee'}
+                    ? 'TLSC — तहसील का नज़दीकी कानूनी मदद दफ़्तर'
+                    : 'TLSC — Local office in your tehsil'}
                 </h3>
                 <p className="mt-2 text-sm text-[#364452] leading-relaxed">
                   {isHi
-                    ? 'तहसील/तालुका स्तर पर क्षेत्र के वरिष्ठतम न्यायिक अधिकारी की अध्यक्षता में कार्य करता है। स्थानीय सिविल न्यायालय से जुड़े मामलों और तहसील-स्तरीय लोक अदालतों के लिए यह नज़दीकी शुरुआत बिंदु हो सकता है।'
-                    : 'Operates at the taluka/tehsil level chaired by the senior-most judicial officer of that area. For local civil-court matters and tehsil Lok Adalats, TLSC is often the closest first point of contact.'}
+                    ? 'यह आपकी तहसील में नज़दीकी मुफ़्त कानूनी मदद दफ़्तर है। छोटे दीवानी मामलों और तहसील लोक अदालत के लिए यहाँ से शुरू कर सकते हैं।'
+                    : 'Tehsil Legal Services Committee is the local free legal-help office in a tehsil (sub-district). It is often the closest place to start for local civil matters.'}
                 </p>
               </div>
             </div>

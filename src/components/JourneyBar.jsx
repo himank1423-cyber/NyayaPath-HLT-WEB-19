@@ -1,10 +1,10 @@
 import { ClipboardCheck, Building2, FolderOpen, Landmark, Check } from 'lucide-react';
 
 const STEPS = [
-  { route: 'eligibility', en: 'Eligibility Check', hi: 'पात्रता जांच', icon: ClipboardCheck },
-  { route: 'districts', en: 'District Office', hi: 'जिला कार्यालय', icon: Building2 },
-  { route: 'documents', en: 'Documents', hi: 'दस्तावेज़', icon: FolderOpen },
-  { route: 'official-help', en: 'Official Help', hi: 'आधिकारिक सहायता', icon: Landmark },
+  { route: 'eligibility', en: 'Can I Get Free Help?', hi: 'मुफ़्त मदद जांचें', icon: ClipboardCheck },
+  { route: 'districts', en: 'Find Office', hi: 'दफ़्तर खोजें', icon: Building2 },
+  { route: 'documents', en: 'Papers Needed', hi: 'ज़रूरी कागज़', icon: FolderOpen },
+  { route: 'official-help', en: 'Official Help', hi: 'सरकारी मदद', icon: Landmark },
 ];
 
 export function JourneyBar({ currentRoute, lang, onNavigate }) {
