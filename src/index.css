@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #173B66;
+  --color-navy-deep: #0F2947;
+  --color-gov-blue: #174B7A;
+  --color-ivory: #F7F5F0;
+  --color-ivory-dark: #ECE8DF;
+  --color-surface: #FFFFFF;
+  --color-teal: #287C78;
+  --color-teal-soft: #EBF4F3;
+  --color-saffron: #D99A32;
+  --color-saffron-soft: #FBF4E7;
+  --color-ink: #1F2933;
+  --color-muted: #4A5968;
+  --color-rule: #DDD7CB;
+  --font-sans: "Noto Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-devanagari: "Noto Sans Devanagari", "Noto Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-ivory);
+  }
+
+  html[lang="hi"] {
+    font-family: var(--font-devanagari);
+  }
+
+  html[lang="hi"] body {
+    line-height: 1.72;
+  }
+
+  /* Clear, accessible keyboard focus indicator across interactive controls */
+  :focus-visible {
+    outline: 3px solid #D99A32;
+    outline-offset: 2px;
+  }
+
+  /* Account for notice bar + sticky header (~111-125px) when jumping to anchors */
+  section[id],
+  footer[id],
+  div[id="district-offices"] {
+    scroll-margin-top: 136px;
+  }
+}
+
+.hero-scrim {
+  background: linear-gradient(
+    90deg,
+    rgba(16, 42, 73, 0.96) 0%,
+    rgba(23, 59, 102, 0.88) 38%,
+    rgba(23, 59, 102, 0.48) 64%,
+    rgba(23, 59, 102, 0.14) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
