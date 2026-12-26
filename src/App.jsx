@@ -1,28 +1,59 @@
 import { useState, useEffect, useCallback } from 'react';
 import { content } from './data/content.js';
+import servicesData from './data/services.json';
 import { Header } from './components/Header.jsx';
 import { Hero } from './components/Hero.jsx';
 import { ServicesSection } from './components/ServicesSection.jsx';
+import { DemoJourneysStrip } from './components/DemoJourneysStrip.jsx';
 import { HumanSection } from './components/HumanSection.jsx';
 import { OfficialHelpSection } from './components/OfficialHelpSection.jsx';
-import { PathwayModal } from './components/PathwayModal.jsx';
 import { Footer } from './components/Footer.jsx';
+import { EligibilityPage } from './pages/EligibilityPage.jsx';
+import { DistrictsPage } from './pages/DistrictsPage.jsx';
+import { DocumentsPage } from './pages/DocumentsPage.jsx';
+import { OfficialHelpPage } from './pages/OfficialHelpPage.jsx';
+import { KnowledgePage } from './pages/KnowledgePage.jsx';
 
 const STORAGE_KEY = 'nyayapath-lang';
+const VALID_ROUTES = new Set([
+  'home',
+  'eligibility',
+  'districts',
+  'documents',
+  'official-help',
+  'knowledge',
+]);
 
 function getInitialLang() {
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
     if (saved === 'hi' || saved === 'en') return saved;
   } catch {
-    // Ignore storage access errors in restricted browsing modes
+    // Ignore storage access errors
   }
   return 'en';
 }
 
+function parseRouteFromHash() {
+  const raw = window.location.hash.replace(/^#\/?/, '').split('?')[0].trim().toLowerCase();
+  if (!raw || raw === 'home' || raw === 'services' || raw === 'guidance' || raw === 'about' || raw === 'demos') {
+    return 'home';
+  }
+  return VALID_ROUTES.has(raw) ? raw : 'home';
+}
+
 export default function App() {
   const [lang, setLang] = useState(getInitialLang);
-  const [activePathwayId, setActivePathwayId] = useState(null);
+  const [route, setRoute] = useState(parseRouteFromHash);
+  const [journey, setJourney] = useState({
+    problemId: '',
+    districtId: '',
+    categories: [],
+    incomeStatus: '',
+    hasActiveMatter: '',
+    helpType: 'free-legal-aid',
+    demoLabel: null,
+  });
 
   const t = content[lang] ?? content.en;
 
@@ -36,21 +67,56 @@ export default function App() {
     }
   }, [lang, t.metaTitle]);
 
-  const handleCloseModal = useCallback(() => {
-    setActivePathwayId(null);
+  useEffect(() => {
+    const onHashChange = () => {
+      const next = parseRouteFromHash();
+      setRoute(next);
+      // Scroll to section anchor on homepage if hash points to a section
+      const anchorId = window.location.hash.replace(/^#\/?/, '');
+      if (next === 'home' && ['services', 'guidance', 'about', 'demos'].includes(anchorId)) {
+        window.requestAnimationFrame(() => {
+          document.getElementById(anchorId)?.scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
-  const handleOpenDistricts = useCallback(() => {
-    const target = document.getElementById('district-offices');
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  const navigate = useCallback((targetRoute) => {
+    if (targetRoute === 'about') {
+      document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
+      return;
     }
-    setActivePathwayId('districts');
+    const clean = VALID_ROUTES.has(targetRoute) ? targetRoute : 'home';
+    const hash = clean === 'home' ? '#/' : `#/${clean}`;
+    if (window.location.hash !== hash) {
+      window.location.hash = hash;
+    }
+    setRoute(clean);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
-  const activePathway = activePathwayId
-    ? t.services.items.find((item) => item.id === activePathwayId) ?? null
-    : null;
+  const handleLoadDemo = useCallback(
+    (demoId, targetRoute = 'eligibility') => {
+      const demo = servicesData.demoJourneys.find((d) => d.id === demoId);
+      if (!demo) return;
+      setJourney({
+        problemId: demo.problemId,
+        districtId: demo.districtId,
+        categories: [...demo.categories],
+        incomeStatus: demo.incomeStatus,
+        hasActiveMatter: demo.hasActiveMatter,
+        helpType: demo.helpType,
+        demoLabel:
+          lang === 'hi'
+            ? `${demo.nameHi} (${demo.districtLabelHi}) — ${demo.problemLabelHi}`
+            : `${demo.name} (${demo.districtLabel}) — ${demo.problemLabel}`,
+      });
+      navigate(targetRoute);
+    },
+    [lang, navigate]
+  );
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F7F5F0] text-[#1F2933]">
@@ -61,18 +127,70 @@ export default function App() {
         {t.skipToContent}
       </a>
 
-      <Header t={t} lang={lang} onLanguageChange={setLang} />
+      <Header
+        t={t}
+        lang={lang}
+        currentRoute={route}
+        onNavigate={navigate}
+        onLanguageChange={setLang}
+      />
 
       <main id="main-content" className="flex-1">
-        <Hero t={t} onOpenDistricts={handleOpenDistricts} />
-        <ServicesSection t={t} onSelectPathway={setActivePathwayId} />
-        <HumanSection t={t} />
-        <OfficialHelpSection t={t} />
+        {route === 'home' && (
+          <>
+            <Hero
+              t={t}
+              onExplore={() => navigate('eligibility')}
+              onOpenDistricts={() => navigate('districts')}
+            />
+            <ServicesSection
+              t={t}
+              onSelectPathway={(id) => navigate(id)}
+            />
+            <DemoJourneysStrip lang={lang} onLoadDemo={handleLoadDemo} />
+            <HumanSection t={t} />
+            <OfficialHelpSection t={t} />
+          </>
+        )}
+
+        {route === 'eligibility' && (
+          <EligibilityPage
+            lang={lang}
+            journey={journey}
+            setJourney={setJourney}
+            onNavigate={navigate}
+            onLoadDemo={handleLoadDemo}
+          />
+        )}
+
+        {route === 'districts' && (
+          <DistrictsPage
+            lang={lang}
+            journey={journey}
+            setJourney={setJourney}
+            onNavigate={navigate}
+          />
+        )}
+
+        {route === 'documents' && (
+          <DocumentsPage
+            lang={lang}
+            journey={journey}
+            setJourney={setJourney}
+            onNavigate={navigate}
+          />
+        )}
+
+        {route === 'official-help' && (
+          <OfficialHelpPage lang={lang} onNavigate={navigate} />
+        )}
+
+        {route === 'knowledge' && (
+          <KnowledgePage lang={lang} onNavigate={navigate} />
+        )}
       </main>
 
-      <Footer t={t} />
-
-      <PathwayModal item={activePathway} t={t} onClose={handleCloseModal} />
+      <Footer t={t} onNavigate={navigate} />
     </div>
   );
 }

@@ -2,13 +2,14 @@ import { ExternalLink, Phone } from 'lucide-react';
 import { NyayaPathLogo } from './NyayaPathLogo.jsx';
 import { OFFICIAL_URLS } from '../data/content.js';
 
-export function Footer({ t }) {
+export function Footer({ t, onNavigate }) {
   const navItems = [
-    { href: '#home', label: t.nav.home },
-    { href: '#services', label: t.nav.explore },
-    { href: '#district-offices', label: t.nav.districts },
-    { href: '#guidance', label: t.nav.knowledge },
-    { href: '#about', label: t.nav.about },
+    { route: 'home', label: t.nav.home },
+    { route: 'eligibility', label: t.nav.explore },
+    { route: 'districts', label: t.nav.districts },
+    { route: 'documents', label: t.services.items[2].title },
+    { route: 'knowledge', label: t.nav.knowledge },
+    { route: 'official-help', label: t.services.items[3].title },
   ];
 
   return (
@@ -103,13 +104,14 @@ export function Footer({ t }) {
             </h2>
             <ul className="space-y-2.5 text-[0.9375rem]">
               {navItems.map((item) => (
-                <li key={item.href}>
-                  <a
-                    href={item.href}
-                    className="text-[#DCE5EF] hover:text-white transition-colors inline-block py-0.5"
+                <li key={item.route}>
+                  <button
+                    type="button"
+                    onClick={() => onNavigate(item.route)}
+                    className="text-[#DCE5EF] hover:text-white transition-colors inline-block py-0.5 text-left cursor-pointer"
                   >
                     {item.label}
-                  </a>
+                  </button>
                 </li>
               ))}
             </ul>

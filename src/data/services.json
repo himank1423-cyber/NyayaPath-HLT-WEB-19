@@ -1,0 +1,353 @@
+{
+  "mpIncomeLimit": {
+    "amount": 200000,
+    "displayEn": "₹2,00,000 per annum",
+    "displayHi": "₹2,00,000 प्रति वर्ष",
+    "sourceUrl": "https://madhyapradesh.nalsa.gov.in/legal-aid/",
+    "lastCheckedDate": "2026-12-27",
+    "noteEn": "Per MPSLSA's official Legal Aid page (last checked 27 Dec 2026), the prescribed annual income limit u/S 12(h) for Madhya Pradesh is ₹2,00,000. Confirm applicability for your specific court or forum directly with the authority.",
+    "noteHi": "MPSLSA के आधिकारिक विधिक सहायता पृष्ठ (अंतिम जांच 27 दिसंबर 2026) के अनुसार मध्य प्रदेश में धारा 12(h) के अंतर्गत निर्धारित वार्षिक आय सीमा ₹2,00,000 है। अपने विशिष्ट न्यायालय या मामले के लिए लागू नियम सीधे प्राधिकरण से सत्यापित करें।"
+  },
+  "problemCategories": [
+    {
+      "id": "family",
+      "label": "Family and matrimonial disputes",
+      "labelHi": "पारिवारिक और वैवाहिक विवाद",
+      "shortGuidance": "Family/matrimonial matters are commonly considered for mediation, Lok Adalat (where eligible), or representation through DLSA/TLSC depending on the court.",
+      "shortGuidanceHi": "पारिवारिक/वैवाहिक मामलों में न्यायालय के आधार पर मध्यस्थता, पात्र होने पर लोक अदालत या DLSA/TLSC के माध्यम से सहायता पर विचार किया जा सकता है।",
+      "suggestedOffice": "DLSA",
+      "documents": [
+        { "en": "Identity proof (such as Aadhaar/Voter ID/PAN — confirm accepted ID with the authority)", "hi": "पहचान पत्र (जैसे आधार/मतदाता पहचान पत्र/पैन — स्वीकृत पहचान पत्र प्राधिकरण से सत्यापित करें)" },
+        { "en": "Address proof or current residence details", "hi": "पते का प्रमाण या वर्तमान निवास का विवरण" },
+        { "en": "Marriage certificate, invitation card, or relevant family record (if available)", "hi": "विवाह प्रमाण पत्र, निमंत्रण पत्र या संबंधित पारिवारिक दस्तावेज़ (यदि उपलब्ध हो)" },
+        { "en": "Copies of any court summons, notices, or prior case papers", "hi": "किसी भी न्यायालय समन, नोटिस या पूर्व मामले के कागज़ों की प्रतियाँ" },
+        { "en": "Brief timeline of events written in plain language", "hi": "घटनाक्रम का सरल भाषा में संक्षिप्त विवरण" },
+        { "en": "Income affidavit or category proof (if requested by the authority)", "hi": "आय शपथ-पत्र या श्रेणी प्रमाण (यदि प्राधिकरण द्वारा माँगा जाए)" }
+      ]
+    },
+    {
+      "id": "maintenance",
+      "label": "Maintenance matters",
+      "labelHi": "भरण-पोषण (Maintenance) मामले",
+      "shortGuidance": "For maintenance claims or responses, women, children, and other Section 12 categories can enquire directly with the DLSA or Family Court legal-aid desk.",
+      "shortGuidanceHi": "भरण-पोषण से जुड़े दावे या जवाब के लिए महिलाएँ, बच्चे और अन्य धारा 12 श्रेणियों के लोग सीधे DLSA या पारिवारिक न्यायालय के विधिक सहायता डेस्क से जानकारी ले सकते हैं।",
+      "suggestedOffice": "DLSA",
+      "documents": [
+        { "en": "Identity and current address proof (confirm accepted documents locally)", "hi": "पहचान एवं वर्तमान पते का प्रमाण (स्वीकृत दस्तावेज़ स्थानीय स्तर पर सत्यापित करें)" },
+        { "en": "Proof of relationship (marriage record, children's birth certificates, etc., if available)", "hi": "संबंध का प्रमाण (विवाह दस्तावेज़, बच्चों के जन्म प्रमाण पत्र आदि, यदि उपलब्ध हो)" },
+        { "en": "Any existing court order, summons, or prior application copy", "hi": "कोई मौजूदा न्यायालय आदेश, समन या पिछले आवेदन की प्रति" },
+        { "en": "Basic details of household expenses, dependents, or support needed", "hi": "घरेलू खर्च, आश्रितों या आवश्यक सहायता का बुनियादी विवरण" },
+        { "en": "Available proof of applicant's own income or lack of income (if applicable)", "hi": "स्वयं की आय या आय न होने का उपलब्ध विवरण (यदि लागू हो)" },
+        { "en": "Available details of the other party's address and occupation (for notice purposes)", "hi": "दूसरे पक्ष का उपलब्ध पता और व्यवसाय विवरण (नोटिस हेतु)" }
+      ]
+    },
+    {
+      "id": "domestic-violence",
+      "label": "Domestic violence",
+      "labelHi": "घरेलू हिंसा",
+      "shortGuidance": "Women and children seeking protection or assistance can approach DLSA, TLSC, or official protection/legal-aid desks. For immediate safety emergencies, contact emergency services.",
+      "shortGuidanceHi": "सुरक्षा या सहायता चाहने वाली महिलाएँ और बच्चे DLSA, TLSC या आधिकारिक सहायता डेस्क से संपर्क कर सकते हैं। तत्काल सुरक्षा आपातस्थिति में आपातकालीन सेवाओं से संपर्क करें।",
+      "suggestedOffice": "DLSA",
+      "documents": [
+        { "en": "Identity proof (only if safely accessible)", "hi": "पहचान पत्र (यदि सुरक्षित रूप से उपलब्ध हो)" },
+        { "en": "Dates and plain-language notes of incidents (keep safely)", "hi": "घटनाओं की तिथियाँ और सरल विवरण (सुरक्षित रूप से रखें)" },
+        { "en": "Copies of any complaint, FIR, DIR, or helpline reference number (if filed)", "hi": "किसी शिकायत, FIR, DIR या हेल्पलाइन संदर्भ संख्या की प्रति (यदि दर्ज की गई हो)" },
+        { "en": "Medical reports or prescriptions related to injuries (if available)", "hi": "चोट से संबंधित मेडिकल रिपोर्ट या पर्ची (यदि उपलब्ध हो)" },
+        { "en": "Copies of any threatening messages, notices, or prior court orders (if safe to preserve)", "hi": "किसी संदेश, नोटिस या पूर्व न्यायालय आदेश की प्रति (यदि सुरक्षित रखना संभव हो)" },
+        { "en": "Safe contact address or phone number for receiving official updates", "hi": "आधिकारिक सूचनाएँ प्राप्त करने के लिए सुरक्षित पता या फ़ोन नंबर" }
+      ]
+    },
+    {
+      "id": "criminal",
+      "label": "Criminal and arrest-related assistance",
+      "labelHi": "आपराधिक और गिरफ्तारी से संबंधित सहायता",
+      "shortGuidance": "Persons in custody or facing arrest have constitutional safeguards under Article 22(1) and may enquire about Legal Aid Defense Counsel (LADCS) or panel lawyers via DLSA/TLSC.",
+      "shortGuidanceHi": "हिरासत में या गिरफ्तारी का सामना कर रहे व्यक्तियों को अनुच्छेद 22(1) के अंतर्गत संरक्षण प्राप्त है और वे DLSA/TLSC के माध्यम से लीगल एड डिफ़ेंस काउंसिल (LADCS) या पैनल वकील के बारे में पूछ सकते हैं।",
+      "suggestedOffice": "DLSA",
+      "documents": [
+        { "en": "Identity proof of applicant or family member seeking assistance", "hi": "आवेदक या सहायता माँगने वाले परिजन का पहचान पत्र" },
+        { "en": "Copy of FIR, arrest memo, or remand paper (if available)", "hi": "FIR, अरेस्ट मेमो या रिमांड पेपर की प्रति (यदि उपलब्ध हो)" },
+        { "en": "Court case number, police station name, and next hearing date (if known)", "hi": "मामला संख्या, पुलिस थाना का नाम और अगली सुनवाई तिथि (यदि ज्ञात हो)" },
+        { "en": "Name of jail/custody facility if person is currently detained", "hi": "यदि व्यक्ति हिरासत में है तो जेल/संस्थान का नाम" },
+        { "en": "Copies of any earlier bail orders or charge sheet papers (if available)", "hi": "पूर्व ज़मानत आदेश या चार्जशीट की प्रति (यदि उपलब्ध हो)" }
+      ]
+    },
+    {
+      "id": "property",
+      "label": "Property and land disputes",
+      "labelHi": "संपत्ति और भूमि विवाद",
+      "shortGuidance": "Local civil or tehsil-level land matters may start at the relevant TLSC or DLSA depending on where the property lies and which court has jurisdiction.",
+      "shortGuidanceHi": "स्थानीय दीवानी या तहसील-स्तरीय भूमि मामले संपत्ति के स्थान और न्यायालय के अधिकार क्षेत्र के आधार पर संबंधित TLSC या DLSA से शुरू हो सकते हैं।",
+      "suggestedOffice": "TLSC",
+      "documents": [
+        { "en": "Identity and address proof", "hi": "पहचान और पते का प्रमाण" },
+        { "en": "Copies of relevant land/property records (e.g., Khasra/Khatauni/sale deed, if available)", "hi": "संबंधित भूमि/संपत्ति अभिलेख की प्रतियाँ (जैसे खसरा/खतौनी/बैनामा, यदि उपलब्ध हो)" },
+        { "en": "Copies of any government or legal notices received", "hi": "प्राप्त हुए किसी भी सरकारी या कानूनी नोटिस की प्रति" },
+        { "en": "Copies of prior applications, revenue orders, or civil court papers", "hi": "पूर्व आवेदनों, राजस्व आदेशों या दीवानी न्यायालय के कागज़ों की प्रतियाँ" },
+        { "en": "Written timeline of ownership/possession facts and other party details", "hi": "स्वामित्व/कब्ज़े से जुड़ा संक्षिप्त घटनाक्रम और दूसरे पक्ष का विवरण" }
+      ]
+    },
+    {
+      "id": "employment",
+      "label": "Employment and unpaid wages",
+      "labelHi": "रोज़गार और बकाया वेतन",
+      "shortGuidance": "Industrial workmen and eligible workers facing unpaid wages or workplace disputes may enquire with DLSA/TLSC about legal aid, Lok Adalat, or the appropriate labour forum.",
+      "shortGuidanceHi": "औद्योगिक कामगार और पात्र कर्मचारी बकाया वेतन या कार्यस्थल विवाद के लिए DLSA/TLSC से विधिक सहायता, लोक अदालत या उचित श्रम मंच के बारे में जानकारी ले सकते हैं।",
+      "suggestedOffice": "DLSA",
+      "documents": [
+        { "en": "Identity and address proof", "hi": "पहचान और पते का प्रमाण" },
+        { "en": "Offer letter, appointment letter, ID card, or work proof (if available)", "hi": "नियुक्ति पत्र, आईडी कार्ड या काम करने का उपलब्ध प्रमाण" },
+        { "en": "Salary slips, bank statements, or wage/attendance records showing unpaid period", "hi": "वेतन पर्ची, बैंक स्टेटमेंट या उपस्थिति रिकॉर्ड जिससे बकाया अवधि स्पष्ट हो" },
+        { "en": "Copies of any written request, email, WhatsApp notice, or reply from employer", "hi": "नियोक्ता को भेजे किसी अनुरोध, ईमेल, संदेश या जवाब की प्रति" },
+        { "en": "Summary of unpaid amount, dates worked, and employer's business address", "hi": "बकाया राशि, काम की तिथियों और नियोक्ता के कार्यालय पते का संक्षिप्त विवरण" },
+        { "en": "Income affidavit or category proof (if requested by the authority)", "hi": "आय शपथ-पत्र या श्रेणी प्रमाण (यदि प्राधिकरण द्वारा माँगा जाए)" }
+      ]
+    },
+    {
+      "id": "rent",
+      "label": "Rent and tenancy disputes",
+      "labelHi": "किराया और किरायेदारी विवाद",
+      "shortGuidance": "Tenancy, eviction, or security-deposit disputes may be guided by the relevant TLSC or DLSA depending on location and whether mediation or a civil/rent authority is appropriate.",
+      "shortGuidanceHi": "किरायेदारी, बेदखली या सुरक्षा जमा राशि के विवाद स्थान और मंच के आधार पर संबंधित TLSC या DLSA द्वारा निर्देशित किए जा सकते हैं।",
+      "suggestedOffice": "TLSC",
+      "documents": [
+        { "en": "Identity and current address proof", "hi": "पहचान और वर्तमान पते का प्रमाण" },
+        { "en": "Rent agreement or lease copy (if written agreement exists)", "hi": "किरायानामा या लीज़ समझौते की प्रति (यदि लिखित हो)" },
+        { "en": "Rent payment receipts, UPI/bank transfer screenshots, and deposit proof", "hi": "किराया रसीदें, UPI/बैंक ट्रांसफ़र प्रमाण और सिक्योरिटी डिपॉज़िट का रिकॉर्ड" },
+        { "en": "Move-in/move-out photos or written communication with landlord/tenant", "hi": "मकान मालिक/किरायेदार के साथ लिखित संवाद या उपलब्ध तस्वीरें" },
+        { "en": "Copies of any legal notice or handover letter", "hi": "किसी कानूनी नोटिस या हैंडओवर पत्र की प्रति" }
+      ]
+    },
+    {
+      "id": "consumer",
+      "label": "Consumer complaints",
+      "labelHi": "उपभोक्ता शिकायतें",
+      "shortGuidance": "Consumer disputes are usually handled by Consumer Commissions; DLSA/TLSC can still be asked for general legal advice or aid eligibility if applicable.",
+      "shortGuidanceHi": "उपभोक्ता विवाद सामान्यतः उपभोक्ता आयोग में सुने जाते हैं; फिर भी पात्र होने पर सामान्य सलाह या सहायता के लिए DLSA/TLSC से पूछा जा सकता है।",
+      "suggestedOffice": "DLSA",
+      "documents": [
+        { "en": "Identity and address proof", "hi": "पहचान और पते का प्रमाण" },
+        { "en": "Purchase invoice, bill, warranty card, or service receipt", "hi": "खरीद बिल, चालान, वारंटी कार्ड या सेवा रसीद" },
+        { "en": "Payment proof (bank/UPI/card receipt)", "hi": "भुगतान प्रमाण (बैंक/UPI/कार्ड रसीद)" },
+        { "en": "Copies of complaints sent to the seller/company and replies received", "hi": "विक्रेता/कंपनी को भेजी शिकायत और प्राप्त जवाब की प्रतियाँ" },
+        { "en": "Short description of defect/deficiency and the relief you are requesting", "hi": "दोष/कमी और अपेक्षित समाधान का संक्षिप्त विवरण" }
+      ]
+    },
+    {
+      "id": "cybercrime",
+      "label": "Cybercrime and online fraud",
+      "labelHi": "साइबर अपराध और ऑनलाइन धोखाधड़ी",
+      "shortGuidance": "Cybercrime complaints are handled by official cyber-police channels; DLSA/TLSC may be approached for legal-aid guidance or follow-up court proceedings if eligible.",
+      "shortGuidanceHi": "साइबर अपराध की शिकायतें आधिकारिक साइबर पुलिस माध्यमों से दर्ज होती हैं; पात्र होने पर कानूनी मार्गदर्शन या न्यायालयी कार्यवाही हेतु DLSA/TLSC से संपर्क किया जा सकता है।",
+      "suggestedOffice": "DLSA",
+      "documents": [
+        { "en": "Identity and address proof", "hi": "पहचान और पते का प्रमाण" },
+        { "en": "Transaction reference numbers, UTRs, and bank/UPI statements showing disputed transfers", "hi": "लेन-देन संदर्भ संख्या, UTR और बैंक/UPI स्टेटमेंट" },
+        { "en": "Screenshots of fraudulent messages, links, emails, caller numbers, or profiles", "hi": "धोखाधड़ी वाले संदेशों, लिंक, ईमेल, फ़ोन नंबर या प्रोफ़ाइल के स्क्रीनशॉट" },
+        { "en": "Copy or acknowledgement number of any police/cyber complaint already filed", "hi": "पहले से दर्ज पुलिस/साइबर शिकायत की प्रति या संदर्भ संख्या" },
+        { "en": "Timeline of when the incident happened and when you notified your bank", "hi": "घटना के समय और बैंक को सूचित करने का क्रमबद्ध विवरण" }
+      ]
+    },
+    {
+      "id": "accident",
+      "label": "Accident and compensation matters",
+      "labelHi": "दुर्घटना और मुआवज़ा मामले",
+      "shortGuidance": "Motor accident and compensation claims are often reviewed before Claims Tribunals or Lok Adalat; check with your DLSA for eligible representation or guidance.",
+      "shortGuidanceHi": "सड़क दुर्घटना और मुआवज़ा दावे अक्सर दावा अधिकरण या लोक अदालत में देखे जाते हैं; पात्र सहायता या मार्गदर्शन के लिए DLSA से संपर्क करें।",
+      "suggestedOffice": "DLSA",
+      "documents": [
+        { "en": "Identity and address proof of claimant/injured person", "hi": "दावेदार/घायल व्यक्ति का पहचान और पते का प्रमाण" },
+        { "en": "Copy of FIR or police report (if registered)", "hi": "FIR या पुलिस रिपोर्ट की प्रति (यदि दर्ज हुई हो)" },
+        { "en": "Hospital admission/discharge records, medical bills, and doctor's reports", "hi": "अस्पताल भर्ती/डिस्चार्ज रिकॉर्ड, मेडिकल बिल और डॉक्टर की रिपोर्ट" },
+        { "en": "Vehicle/insurance details or photos from incident (if available)", "hi": "वाहन/बीमा विवरण या उपलब्ध तस्वीरें" },
+        { "en": "Death certificate and relationship proof (in fatal accident claims, if applicable)", "hi": "मृत्यु प्रमाण पत्र एवं संबंध प्रमाण (यदि लागू हो)" }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "Other legal problems",
+      "labelHi": "अन्य कानूनी समस्याएँ",
+      "shortGuidance": "If you are unsure which authority handles your issue, start with your nearest TLSC, District DLSA Front Office, or the 15100 helpline.",
+      "shortGuidanceHi": "यदि आप अनिश्चित हैं कि आपका विषय किस प्राधिकरण से संबंधित है, तो नज़दीकी TLSC, जिला DLSA फ्रंट ऑफ़िस या 15100 हेल्पलाइन से शुरुआत करें।",
+      "suggestedOffice": "NotSure",
+      "documents": [
+        { "en": "Identity and current address proof", "hi": "पहचान और वर्तमान पते का प्रमाण" },
+        { "en": "Copies of any notices, letters, orders, or agreements connected to the issue", "hi": "समस्या से जुड़े किसी भी नोटिस, पत्र, आदेश या समझौते की प्रतियाँ" },
+        { "en": "Written summary of facts, important dates, and specific questions to ask", "hi": "तथ्यों, प्रमुख तिथियों और पूछे जाने वाले प्रश्नों का संक्षिप्त विवरण" },
+        { "en": "Category or income proof if seeking free legal aid (confirm requirements locally)", "hi": "निःशुल्क विधिक सहायता हेतु श्रेणी या आय प्रमाण (स्थानीय स्तर पर पुष्टि करें)" }
+      ]
+    }
+  ],
+  "section12Categories": [
+    {
+      "id": "woman-child",
+      "clause": "12(c)",
+      "label": "Woman or child",
+      "labelHi": "महिला या बच्चा",
+      "note": "Listed under Section 12(c) of the Legal Services Authorities Act, 1987.",
+      "noteHi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 की धारा 12(c) में सूचीबद्ध।"
+    },
+    {
+      "id": "sc-st",
+      "clause": "12(a)",
+      "label": "Member of a Scheduled Caste (SC) or Scheduled Tribe (ST)",
+      "labelHi": "अनुसूचित जाति (SC) या अनुसूचित जनजाति (ST) के सदस्य",
+      "note": "Listed under Section 12(a) of the Act.",
+      "noteHi": "अधिनियम की धारा 12(a) में सूचीबद्ध।"
+    },
+    {
+      "id": "workman",
+      "clause": "12(f)",
+      "label": "Industrial workman",
+      "labelHi": "औद्योगिक कामगार",
+      "note": "Listed under Section 12(f) of the Act.",
+      "noteHi": "अधिनियम की धारा 12(f) में सूचीबद्ध।"
+    },
+    {
+      "id": "disability",
+      "clause": "12(d)",
+      "label": "Person with disability (or mental illness)",
+      "labelHi": "दिव्यांगजन (या मानसिक अस्वस्थता से प्रभावित व्यक्ति)",
+      "note": "Listed under Section 12(d) of the Act.",
+      "noteHi": "अधिनियम की धारा 12(d) में सूचीबद्ध।"
+    },
+    {
+      "id": "custody",
+      "clause": "12(g)",
+      "label": "Person in custody (jail, juvenile home, protective home, or psychiatric facility)",
+      "labelHi": "हिरासत में व्यक्ति (जेल, किशोर गृह, संरक्षण गृह या मनोरोग संस्थान)",
+      "note": "Listed under Section 12(g) of the Act.",
+      "noteHi": "अधिनियम की धारा 12(g) में सूचीबद्ध।"
+    },
+    {
+      "id": "trafficking",
+      "clause": "12(b)",
+      "label": "Victim of human trafficking or forced labour (begar)",
+      "labelHi": "मानव तस्करी या बलात श्रम (बेगार) के पीड़ित",
+      "note": "Listed under Section 12(b) of the Act.",
+      "noteHi": "अधिनियम की धारा 12(b) में सूचीबद्ध।"
+    },
+    {
+      "id": "disaster",
+      "clause": "12(e)",
+      "label": "Victim of listed disasters, mass violence, caste atrocity, flood, drought, earthquake, or industrial disaster",
+      "labelHi": "निर्दिष्ट आपदा, सामूहिक हिंसा, जातीय अत्याचार, बाढ़, सूखा, भूकंप या औद्योगिक आपदा के पीड़ित",
+      "note": "Listed under Section 12(e) of the Act.",
+      "noteHi": "अधिनियम की धारा 12(e) में सूचीबद्ध।"
+    },
+    {
+      "id": "income",
+      "clause": "12(h)",
+      "label": "Annual income within the Madhya Pradesh limit (₹2,00,000 per annum as listed by MPSLSA)",
+      "labelHi": "मध्य प्रदेश की निर्धारित आय सीमा के अंतर्गत वार्षिक आय (MPSLSA के अनुसार ₹2,00,000 प्रति वर्ष)",
+      "note": "Listed under Section 12(h). Section 13(2) allows an income affidavit subject to authority review.",
+      "noteHi": "धारा 12(h) में सूचीबद्ध। धारा 13(2) के अनुसार आय शपथ-पत्र प्राधिकरण की समीक्षा के अधीन स्वीकार किया जा सकता है।"
+    }
+  ],
+  "helpTypes": [
+    {
+      "id": "free-legal-aid",
+      "label": "Free legal aid (lawyer or case filing support)",
+      "labelHi": "निःशुल्क विधिक सहायता (वकील या केस दायर करने में सहायता)",
+      "recommendation": "Start at the TLSC if your matter is handled in a tehsil/taluka civil court, or at the District DLSA for District Court / Family Court matters or overall assistance. Carry basic facts and any proof related to Section 12 criteria.",
+      "recommendationHi": "यदि आपका मामला तहसील/तालुका दीवानी न्यायालय में है तो TLSC से शुरू करें, या जिला न्यायालय / पारिवारिक न्यायालय व समग्र सहायता के लिए जिला DLSA से संपर्क करें। बुनियादी विवरण और धारा 12 संबंधी उपलब्ध प्रमाण साथ रखें।"
+    },
+    {
+      "id": "advice",
+      "label": "Legal advice or guidance",
+      "labelHi": "कानूनी सलाह या मार्गदर्शन",
+      "recommendation": "Both TLSC and DLSA Front Offices provide initial legal orientation and guidance. You can also call the NALSA helpline 15100 for general direction before travelling.",
+      "recommendationHi": "TLSC और DLSA दोनों के फ्रंट ऑफ़िस प्रारंभिक कानूनी मार्गदर्शन प्रदान करते हैं। यात्रा से पहले सामान्य दिशा के लिए NALSA हेल्पलाइन 15100 पर भी कॉल कर सकते हैं।"
+    },
+    {
+      "id": "lok-adalat",
+      "label": "Lok Adalat information",
+      "labelHi": "लोक अदालत की जानकारी",
+      "recommendation": "Lok Adalats are organised at both TLSC (taluka/tehsil level) and DLSA (district level). Contact your relevant DLSA or check the official MPSLSA Lok Adalat page for scheduled dates and eligible case types.",
+      "recommendationHi": "लोक अदालतें TLSC (तहसील स्तर) और DLSA (जिला स्तर) दोनों में आयोजित होती हैं। निर्धारित तिथियों और उपयुक्त मामलों की जानकारी के लिए अपने DLSA या आधिकारिक MPSLSA लोक अदालत पृष्ठ को देखें।"
+    },
+    {
+      "id": "find-authority",
+      "label": "Help finding the appropriate authority",
+      "labelHi": "सही प्राधिकरण खोजने में सहायता",
+      "recommendation": "The right body depends on where the dispute arose and which court or tribunal hears that type of matter. Contact the District DLSA office listed below or call 15100 to confirm whether TLSC, DLSA, or a High Court Legal Services Committee is right for you.",
+      "recommendationHi": "सही संस्था इस बात पर निर्भर करती है कि विवाद कहाँ उत्पन्न हुआ और उसकी सुनवाई किस न्यायालय या अधिकरण में होती है। TLSC, DLSA या हाई कोर्ट विधिक सेवा समिति में से कौन-सा सही है, यह पुष्टि करने के लिए जिला DLSA या 15100 से संपर्क करें।"
+    },
+    {
+      "id": "not-sure",
+      "label": "Not sure",
+      "labelHi": "निश्चित नहीं हूँ",
+      "recommendation": "If you are unsure where to start, speak first with the District DLSA Front Office in your district or call NALSA helpline 15100. Ask them to confirm which committee (TLSC or DLSA) handles your matter and what papers to bring.",
+      "recommendationHi": "यदि आप निश्चित नहीं हैं कि कहाँ से शुरू करें, तो पहले अपने जिले के DLSA फ्रंट ऑफ़िस से संपर्क करें या NALSA हेल्पलाइन 15100 पर कॉल करें। उनसे पूछें कि आपके मामले के लिए TLSC सही है या DLSA और कौन-से दस्तावेज़ लाने होंगे।"
+    }
+  ],
+  "demoJourneys": [
+    {
+      "id": "meera-bhopal",
+      "badge": "Fictional Demonstration",
+      "badgeHi": "काल्पनिक उदाहरण (डेमो)",
+      "name": "Meera Verma",
+      "nameHi": "मीरा वर्मा",
+      "districtId": "bhopal",
+      "districtLabel": "Bhopal",
+      "districtLabelHi": "भोपाल",
+      "problemId": "maintenance",
+      "problemLabel": "Family maintenance dispute",
+      "problemLabelHi": "पारिवारिक भरण-पोषण विवाद",
+      "categories": ["woman-child"],
+      "incomeStatus": "within",
+      "hasActiveMatter": "yes",
+      "helpType": "free-legal-aid",
+      "scenario": "Meera Verma (fictional persona) lives in Bhopal and wants to understand how to enquire about free legal aid for a family maintenance matter involving herself and her child.",
+      "scenarioHi": "मीरा वर्मा (काल्पनिक पात्र) भोपाल में रहती हैं और स्वयं तथा अपने बच्चे के लिए पारिवारिक भरण-पोषण मामले में निःशुल्क विधिक सहायता की प्रक्रिया समझना चाहती हैं।",
+      "steps": [
+        "Opens Check Legal Aid Eligibility and selects 'Maintenance matters'.",
+        "Selects Section 12(c) — Woman or child (and reviews income note).",
+        "Receives 'Appears aligned — confirm locally' guidance explaining Section 13 prima facie review.",
+        "Jumps directly to Bhopal in Find Your District Office to view verified Bhopal DLSA contact details and Berasia TLSC.",
+        "Prepares a private local checklist of relationship proof, timeline, and prior notices — saved in browser localStorage only."
+      ],
+      "stepsHi": [
+        "विधिक सहायता पात्रता जांच खोलती हैं और 'भरण-पोषण मामले' चुनती हैं।",
+        "धारा 12(c) — महिला या बच्चा चुनती हैं (तथा आय सीमा नोट पढ़ती हैं)।",
+        "'पात्रता से मेल खाता है — स्थानीय पुष्टि करें' मार्गदर्शन प्राप्त करती हैं और धारा 13 की प्रक्रिया समझती हैं।",
+        "सत्यापित भोपाल DLSA संपर्क विवरण और बैरसिया TLSC देखने के लिए सीधे भोपाल जिला खोजती हैं।",
+        "संबंध प्रमाण, घटनाक्रम और पूर्व नोटिस की निजी चेकलिस्ट केवल ब्राउज़र localStorage में सहेजती हैं।"
+      ]
+    },
+    {
+      "id": "rohan-indore",
+      "badge": "Fictional Demonstration",
+      "badgeHi": "काल्पनिक उदाहरण (डेमो)",
+      "name": "Rohan Patel",
+      "nameHi": "रोहन पटेल",
+      "districtId": "indore",
+      "districtLabel": "Indore",
+      "districtLabelHi": "इंदौर",
+      "problemId": "employment",
+      "secondaryProblemLabel": "Unpaid wages and rental deposit",
+      "problemLabel": "Unpaid wages and rental deposit",
+      "problemLabelHi": "बकाया वेतन और किराया सुरक्षा जमा",
+      "categories": ["workman", "income"],
+      "incomeStatus": "within",
+      "hasActiveMatter": "no",
+      "helpType": "advice",
+      "scenario": "Rohan Patel (fictional persona) works in Indore and is facing unpaid wages along with an unreturned rental security deposit. He wants clear guidance on which office to approach first.",
+      "scenarioHi": "रोहन पटेल (काल्पनिक पात्र) इंदौर में कार्यरत हैं और उन्हें बकाया वेतन व वापस न मिली किराया सुरक्षा जमा राशि की समस्या है। वे समझना चाहते हैं कि पहले किस कार्यालय से संपर्क करें।",
+      "steps": [
+        "Opens Check Legal Aid Eligibility and selects 'Employment and unpaid wages' (plus notes the separate rent deposit checklist).",
+        "Selects Section 12(f) Industrial workman and Section 12(h) annual income within MP's listed ₹2,00,000 threshold.",
+        "Receives 'Appears aligned — confirm locally' with reminder to verify with Indore DLSA / appropriate forum.",
+        "Opens Indore in Find Your District Office to view verified Indore DLSA details and nearby TLSCs (Mhow, Sanwer, Depalpur, Hatod).",
+        "Prepares a printable local checklist combining wage slips, bank proof, rent agreement, and deposit receipts."
+      ],
+      "stepsHi": [
+        "पात्रता जांच खोलकर 'रोज़गार और बकाया वेतन' चुनते हैं (और किराया जमा के लिए अलग चेकलिस्ट भी देख सकते हैं)।",
+        "धारा 12(f) औद्योगिक कामगार और धारा 12(h) म.प्र. आय सीमा ₹2,00,000 चुनते हैं।",
+        "'पात्रता से मेल खाता है — स्थानीय पुष्टि करें' मार्गदर्शन प्राप्त करते हैं।",
+        "इंदौर DLSA विवरण और आसपास की TLSC (महू, सांवेर, देपालपुर, हातोद) देखने के लिए इंदौर चुनते हैं।",
+        "वेतन पर्ची, बैंक प्रमाण, किरायानामा और जमा रसीदों की प्रिंट करने योग्य स्थानीय चेकलिस्ट तैयार करते हैं।"
+      ]
+    }
+  ]
+}

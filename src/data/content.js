@@ -1,6 +1,8 @@
 export const OFFICIAL_URLS = {
-  nalsa: 'https://nalsa.gov.in',
-  mpslsa: 'https://mpslsa.gov.in',
+  nalsa: 'https://nalsa.gov.in/',
+  mpslsa: 'https://madhyapradesh.nalsa.gov.in/',
+  mpslsaDirectory: 'https://madhyapradesh.nalsa.gov.in/directory/',
+  lsamsApply: 'https://scourtapp.nic.in/lsams/nologin/applicationFiling.action?requestLocale=null',
   helplineTel: 'tel:15100',
   helplineNumber: '15100',
 };
@@ -185,7 +187,7 @@ export const content = {
       nalsaLabel: 'NALSA',
       nalsaSub: 'National Legal Services Authority',
       mpslsaLabel: 'Madhya Pradesh State Legal Services Authority',
-      mpslsaSub: 'Official state portal (mpslsa.gov.in)',
+      mpslsaSub: 'Official state portal (madhyapradesh.nalsa.gov.in)',
       helplineLabel: 'NALSA Helpline: 15100',
       navHeading: 'Navigation',
       disclaimerHeading: 'Disclaimer',
@@ -374,7 +376,7 @@ export const content = {
       nalsaLabel: 'NALSA',
       nalsaSub: 'राष्ट्रीय विधिक सेवा प्राधिकरण',
       mpslsaLabel: 'मध्य प्रदेश राज्य विधिक सेवा प्राधिकरण',
-      mpslsaSub: 'आधिकारिक राज्य पोर्टल (mpslsa.gov.in)',
+      mpslsaSub: 'आधिकारिक राज्य पोर्टल (madhyapradesh.nalsa.gov.in)',
       helplineLabel: 'NALSA हेल्पलाइन: 15100',
       navHeading: 'नेविगेशन',
       disclaimerHeading: 'अस्वीकरण',

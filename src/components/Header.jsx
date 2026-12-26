@@ -3,15 +3,15 @@ import { Menu, X, Phone, Info, Globe } from 'lucide-react';
 import { NyayaPathLogo } from './NyayaPathLogo.jsx';
 import { OFFICIAL_URLS } from '../data/content.js';
 
-export function Header({ t, lang, onLanguageChange }) {
+export function Header({ t, lang, currentRoute, onNavigate, onLanguageChange }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navItems = [
-    { href: '#home', label: t.nav.home },
-    { href: '#services', label: t.nav.explore },
-    { href: '#district-offices', label: t.nav.districts },
-    { href: '#guidance', label: t.nav.knowledge },
-    { href: '#about', label: t.nav.about },
+    { route: 'home', label: t.nav.home },
+    { route: 'eligibility', label: t.nav.explore },
+    { route: 'districts', label: t.nav.districts },
+    { route: 'knowledge', label: t.nav.knowledge },
+    { route: 'about', label: t.nav.about },
   ];
 
   useEffect(() => {
@@ -24,13 +24,14 @@ export function Header({ t, lang, onLanguageChange }) {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [menuOpen]);
 
-  const handleLinkClick = () => {
+  const handleNav = (route) => {
     setMenuOpen(false);
+    onNavigate(route);
   };
 
   return (
     <header className="sticky top-0 z-40 w-full bg-white shadow-[0_1px_0_0_#DDD7CB]">
-      {/* Calm civic independence notice bar — never mimics an official government seal */}
+      {/* Calm civic independence notice bar */}
       <div className="bg-[#173B66] text-white border-b-2 border-[#D99A32]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-[0.8125rem]">
           <p className="inline-flex items-center gap-2 text-[#EEF3F8] leading-snug">
@@ -51,9 +52,10 @@ export function Header({ t, lang, onLanguageChange }) {
       {/* Main navigation bar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-[72px] gap-4">
-          <a
-            href="#home"
-            className="rounded-md py-1 pr-2 inline-flex items-center"
+          <button
+            type="button"
+            onClick={() => handleNav('home')}
+            className="rounded-md py-1 pr-2 inline-flex items-center cursor-pointer text-left"
             aria-label={`${t.brand.name} — ${t.nav.home}`}
           >
             <NyayaPathLogo
@@ -61,22 +63,31 @@ export function Header({ t, lang, onLanguageChange }) {
               name={t.brand.name}
               sub={t.brand.sub}
             />
-          </a>
+          </button>
 
           {/* Desktop navigation */}
           <nav
             aria-label={t.nav.label}
             className="hidden lg:flex items-center gap-1"
           >
-            {navItems.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                className="px-3.5 py-2.5 text-[0.9375rem] font-medium text-[#1F2933] hover:text-[#173B66] hover:bg-[#F7F5F0] rounded-md transition-colors whitespace-nowrap"
-              >
-                {item.label}
-              </a>
-            ))}
+            {navItems.map((item) => {
+              const isActive = currentRoute === item.route;
+              return (
+                <button
+                  key={item.route}
+                  type="button"
+                  onClick={() => handleNav(item.route)}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`px-3.5 py-2.5 text-[0.9375rem] font-medium rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+                    isActive
+                      ? 'bg-[#EBF0F6] text-[#173B66] font-semibold'
+                      : 'text-[#1F2933] hover:text-[#173B66] hover:bg-[#F7F5F0]'
+                  }`}
+                >
+                  {item.label}
+                </button>
+              );
+            })}
           </nav>
 
           {/* Language toggle & mobile trigger */}
@@ -116,7 +127,6 @@ export function Header({ t, lang, onLanguageChange }) {
               </button>
             </div>
 
-            {/* Compact mobile language switch */}
             <button
               type="button"
               onClick={() => onLanguageChange(lang === 'en' ? 'hi' : 'en')}
@@ -152,16 +162,24 @@ export function Header({ t, lang, onLanguageChange }) {
           className="lg:hidden border-t border-[#DDD7CB] bg-white"
         >
           <div className="max-w-7xl mx-auto px-4 py-3 flex flex-col gap-1">
-            {navItems.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                onClick={handleLinkClick}
-                className="flex items-center min-h-[48px] px-3 text-base font-medium text-[#1F2933] hover:text-[#173B66] hover:bg-[#F7F5F0] rounded-md transition-colors"
-              >
-                {item.label}
-              </a>
-            ))}
+            {navItems.map((item) => {
+              const isActive = currentRoute === item.route;
+              return (
+                <button
+                  key={item.route}
+                  type="button"
+                  onClick={() => handleNav(item.route)}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`flex items-center min-h-[48px] px-3 text-left text-base font-medium rounded-md transition-colors cursor-pointer ${
+                    isActive
+                      ? 'bg-[#EBF0F6] text-[#173B66] font-semibold'
+                      : 'text-[#1F2933] hover:text-[#173B66] hover:bg-[#F7F5F0]'
+                  }`}
+                >
+                  {item.label}
+                </button>
+              );
+            })}
             <div className="mt-2 pt-3 border-t border-[#E6E1D7] flex items-center justify-between gap-3 px-1">
               <a
                 href={OFFICIAL_URLS.helplineTel}

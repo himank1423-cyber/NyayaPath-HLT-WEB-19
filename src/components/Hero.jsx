@@ -1,7 +1,7 @@
 import { ArrowRight, MapPin, ShieldCheck } from 'lucide-react';
 import heroImage from '../assets/hero-legal-aid.jpg';
 
-export function Hero({ t, onOpenDistricts }) {
+export function Hero({ t, onExplore, onOpenDistricts }) {
   return (
     <section
       id="home"
@@ -52,13 +52,14 @@ export function Hero({ t, onOpenDistricts }) {
 
           {/* Clear, high-contrast, large tap-target CTAs */}
           <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-3.5">
-            <a
-              href="#services"
-              className="inline-flex items-center justify-center gap-2.5 min-h-[52px] px-6 py-3 rounded-md bg-white text-[#173B66] font-semibold text-[0.96875rem] hover:bg-[#F7F5F0] transition-colors shadow-sm"
+            <button
+              type="button"
+              onClick={onExplore}
+              className="inline-flex items-center justify-center gap-2.5 min-h-[52px] px-6 py-3 rounded-md bg-white text-[#173B66] font-semibold text-[0.96875rem] hover:bg-[#F7F5F0] transition-colors shadow-sm cursor-pointer"
             >
               <span>{t.hero.primaryCta}</span>
               <ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" />
-            </a>
+            </button>
 
             <button
               type="button"
