@@ -1,147 +1,108 @@
-import { ExternalLink, Phone } from 'lucide-react';
-import { NyayaPathLogo } from './NyayaPathLogo.jsx';
-import { OFFICIAL_URLS } from '../data/content.js';
+import { ExternalLink, Phone, ShieldCheck } from 'lucide-react'
+import { BrandMark } from './BrandMark'
+import { i18n } from '../data/i18n'
+import statutes from '../data/statutes.json'
 
-export function Footer({ t, onNavigate }) {
-  const navItems = [
-    { route: 'home', label: t.nav.home },
-    { route: 'eligibility', label: t.nav.explore },
-    { route: 'districts', label: t.nav.districts },
-    { route: 'documents', label: t.services.items[2].title },
-    { route: 'knowledge', label: t.nav.knowledge },
-    { route: 'official-help', label: t.services.items[3].title },
-  ];
+const CURRENT_YEAR = new Date().getFullYear()
+
+export function Footer({ lang }) {
+  const t = i18n[lang]
 
   return (
-    <footer
-      id="about"
-      className="bg-[var(--np-ink)] text-white/90 border-t border-white/10"
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/15">
-          {/* About NyayaPath */}
-          <div className="md:col-span-5">
-            <NyayaPathLogo
-              variant="light"
-              name={t.brand.name}
-              sub={t.brand.sub}
-            />
-            <h2 className="sr-only">{t.footer.aboutHeading}</h2>
-            <p className="mt-5 text-[0.9375rem] text-white/75 leading-[1.7] max-w-[42ch]">
-              {t.footer.aboutText}
+    <footer className="no-print bg-canvas-alt border-t border-line mt-16">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-line">
+          <div className="md:col-span-4 space-y-3">
+            <BrandMark wordmark={t.brand} />
+            <p className="text-[0.9rem] text-ink-muted leading-relaxed max-w-xs">
+              {t.home.heroLead}
             </p>
-            <p className="mt-3 text-xs text-white/55 tracking-wide">
-              {t.footer.aboutNote}
+            <p className="text-[0.78rem] text-ink-subtle font-medium">
+              {t.footer.eventLabel}
             </p>
           </div>
 
-          {/* Official Resources */}
-          <div className="md:col-span-4">
-            <h2 className="text-xs font-bold uppercase tracking-[0.09em] text-white/95 mb-4">
-              {t.footer.resourcesHeading}
-            </h2>
-            <ul className="space-y-3.5 text-[0.9375rem]">
+          <div className="md:col-span-3 space-y-3">
+            <h3 className="font-sans text-[0.76rem] font-semibold uppercase tracking-[0.08em] text-ink-subtle">
+              {t.footer.colPortals}
+            </h3>
+            <ul className="space-y-2.5 text-[0.9rem]">
               <li>
                 <a
-                  href={OFFICIAL_URLS.nalsa}
+                  href="https://nalsa.gov.in/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-start gap-2 text-white hover:text-white/80 transition-colors"
+                  className="inline-flex items-center gap-1.5 text-ink hover:text-accent transition-colors"
                 >
-                  <ExternalLink
-                    className="w-4 h-4 mt-1 shrink-0 text-[var(--np-blob-1)]"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    <span className="font-semibold block leading-snug">
-                      {t.footer.nalsaLabel}
-                    </span>
-                    <span className="text-xs text-white/60 block">
-                      {t.footer.nalsaSub}
-                    </span>
-                  </span>
+                  <span>nalsa.gov.in</span>
+                  <ExternalLink className="w-3.5 h-3.5 text-ink-subtle" aria-hidden="true" />
                 </a>
               </li>
-
               <li>
                 <a
-                  href={OFFICIAL_URLS.mpslsa}
+                  href="https://madhyapradesh.nalsa.gov.in/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-start gap-2 text-white hover:text-white/80 transition-colors"
+                  className="inline-flex items-center gap-1.5 text-ink hover:text-accent transition-colors"
                 >
-                  <ExternalLink
-                    className="w-4 h-4 mt-1 shrink-0 text-[var(--np-blob-1)]"
-                    aria-hidden="true"
-                  />
-                  <span>
-                    <span className="font-semibold block leading-snug">
-                      {t.footer.mpslsaLabel}
-                    </span>
-                    <span className="text-xs text-white/60 block">
-                      {t.footer.mpslsaSub}
-                    </span>
-                  </span>
+                  <span>madhyapradesh.nalsa.gov.in</span>
+                  <ExternalLink className="w-3.5 h-3.5 text-ink-subtle" aria-hidden="true" />
                 </a>
               </li>
-
               <li>
                 <a
-                  href={OFFICIAL_URLS.helplineTel}
-                  className="inline-flex items-center gap-2 text-white hover:text-white/80 transition-colors font-semibold"
+                  href="tel:15100"
+                  className="inline-flex items-center gap-1.5 text-accent font-semibold tabular-nums hover:text-accent-hover transition-colors"
                 >
-                  <Phone
-                    className="w-4 h-4 shrink-0 text-[var(--np-accent)]"
-                    aria-hidden="true"
-                  />
-                  <span className="tabular-nums">{t.footer.helplineLabel}</span>
+                  <Phone className="w-3.5 h-3.5" aria-hidden="true" />
+                  <span>{t.footer.helplineLabel}</span>
                 </a>
               </li>
             </ul>
           </div>
 
-          {/* Navigation links */}
-          <div className="md:col-span-3">
-            <h2 className="text-xs font-bold uppercase tracking-[0.09em] text-white/95 mb-4">
-              {t.footer.navHeading}
-            </h2>
-            <ul className="space-y-2.5 text-[0.9375rem]">
-              {navItems.map((item) => (
-                <li key={item.route}>
-                  <button
-                    type="button"
-                    onClick={() => onNavigate(item.route)}
-                    className="text-white/75 hover:text-white transition-colors inline-block py-0.5 text-left cursor-pointer"
-                  >
-                    {item.label}
-                  </button>
-                </li>
-              ))}
+          <div className="md:col-span-3 space-y-3">
+            <h3 className="font-sans text-[0.76rem] font-semibold uppercase tracking-[0.08em] text-ink-subtle">
+              {t.footer.colLegal}
+            </h3>
+            <ul className="space-y-2 text-[0.86rem] text-ink-muted">
+              <li>{t.footer.actLabel}</li>
+              <li>{t.footer.articleLabel}</li>
+              <li>{t.footer.researchAnchor}</li>
+              <li>
+                <a
+                  href={statutes.source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-ink-muted hover:text-accent underline underline-offset-4 decoration-line-strong"
+                >
+                  <span>{t.footer.corpusCredit}</span>
+                </a>
+              </li>
             </ul>
+          </div>
+
+          <div className="md:col-span-2 space-y-3">
+            <h3 className="font-sans text-[0.76rem] font-semibold uppercase tracking-[0.08em] text-ink-subtle">
+              {t.footer.colTeam}
+            </h3>
+            <p className="text-[0.88rem] font-semibold text-ink">
+              {t.footer.teamName}
+            </p>
+            <p className="text-[0.84rem] text-ink-muted leading-relaxed">
+              {t.footer.teamMembers}
+            </p>
           </div>
         </div>
 
-        {/* Mandatory Disclaimer */}
-        <div className="mt-8 p-5 rounded-2xl bg-white/[0.06] border border-white/10 border-l-4 border-l-[var(--np-accent)]">
-          <h2 className="text-xs font-bold uppercase tracking-[0.09em] text-white mb-1.5">
-            {t.footer.disclaimerHeading}
-          </h2>
-          <p className="text-[0.875rem] text-white/75 leading-[1.7] max-w-[90ch]">
-            {t.footer.disclaimerText}
-          </p>
-        </div>
-
-        {t.footer.photoCredit && (
-          <p className="mt-4 text-xs text-white/50 leading-relaxed">
-            {t.footer.photoCredit}
-          </p>
-        )}
-
-        <div className="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-white/55 sm:pr-28">
-          <p>{t.footer.bottomLeft}</p>
-          <p>{t.footer.bottomRight}</p>
+        <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[0.82rem] text-ink-subtle">
+          <div className="inline-flex items-center gap-2 font-medium text-ink-muted">
+            <ShieldCheck className="w-4 h-4 text-accent shrink-0" aria-hidden="true" />
+            <span>{t.footer.privacyLine}</span>
+          </div>
+          <p>{t.noticeRibbon.split('—')[0].trim()} · {CURRENT_YEAR}</p>
         </div>
       </div>
     </footer>
-  );
+  )
 }

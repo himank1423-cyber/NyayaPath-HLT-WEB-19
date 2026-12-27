@@ -1,233 +1,196 @@
-import { useState, useEffect, useCallback } from 'react';
-import { content } from './data/content.js';
-import { DEFAULT_THEME_ID, getThemeById } from './data/themes.js';
-import servicesData from './data/services.json';
-import { Header } from './components/Header.jsx';
-import { Hero } from './components/Hero.jsx';
-import { ServicesSection } from './components/ServicesSection.jsx';
-import { DemoJourneysStrip } from './components/DemoJourneysStrip.jsx';
-import { HumanSection } from './components/HumanSection.jsx';
-import { OfficialHelpSection } from './components/OfficialHelpSection.jsx';
-import { Footer } from './components/Footer.jsx';
-import { ThemePicker } from './components/ThemePicker.jsx';
-import { EligibilityPage } from './pages/EligibilityPage.jsx';
-import { DistrictsPage } from './pages/DistrictsPage.jsx';
-import { DocumentsPage } from './pages/DocumentsPage.jsx';
-import { OfficialHelpPage } from './pages/OfficialHelpPage.jsx';
-import { KnowledgePage } from './pages/KnowledgePage.jsx';
+import { lazy, Suspense, useEffect, useState } from 'react'
+import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { useLocalState } from './hooks/useLocalState'
+import { i18n } from './data/i18n'
+import { GuardrailRibbon } from './components/GuardrailRibbon'
+import { Navbar } from './components/Navbar'
+import { Footer } from './components/Footer'
+import { DemoPill } from './components/DemoPill'
+import { ConfirmModal } from './components/ConfirmModal'
+import { Toast } from './components/Toast'
+import { ErrorBoundary } from './components/ErrorBoundary'
+import { Home } from './pages/Home'
+import { Eligibility } from './pages/Eligibility'
+import { Districts } from './pages/Districts'
+import { Checklist } from './pages/Checklist'
+import { Referral } from './pages/Referral'
 
-const LANG_STORAGE_KEY = 'nyayapath-lang';
-const THEME_STORAGE_KEY = 'nyayapath-theme-v3';
-const VALID_ROUTES = new Set([
-  'home',
-  'eligibility',
-  'districts',
-  'documents',
-  'official-help',
-  'knowledge',
-]);
+const Laws = lazy(() => import('./pages/Laws').then((m) => ({ default: m.Laws })))
 
-function getInitialLang() {
-  try {
-    const saved = window.localStorage.getItem(LANG_STORAGE_KEY);
-    if (saved === 'hi' || saved === 'en') return saved;
-  } catch {
-    // Ignore storage access errors
-  }
-  return 'en';
+function ScrollToTop() {
+  const { pathname } = useLocation()
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'auto' })
+  }, [pathname])
+  return null
 }
 
-function getInitialTheme() {
-  try {
-    const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
-    if (saved) return getThemeById(saved).id;
-  } catch {
-    // Ignore storage access errors
-  }
-  return DEFAULT_THEME_ID;
-}
+function AppShell() {
+  const {
+    state,
+    activeDemo,
+    status,
+    setLang,
+    toggleTheme,
+    updateAnswer,
+    completeEligibilityCheck,
+    selectDistrict,
+    toggleChecklistItem,
+    updateChecklistNote,
+    toggleHideChecklistItem,
+    moveChecklistItem,
+    addCustomChecklistItem,
+    loadDemo,
+    exitDemo,
+    clearAll,
+  } = useLocalState()
 
-function parseRouteFromHash() {
-  const raw = window.location.hash.replace(/^#\/?/, '').split('?')[0].trim().toLowerCase();
-  if (!raw || raw === 'home' || raw === 'services' || raw === 'guidance' || raw === 'about' || raw === 'demos') {
-    return 'home';
+  const [clearModalOpen, setClearModalOpen] = useState(false)
+  const [toastMsg, setToastMsg] = useState('')
+  const t = i18n[state.lang]
+
+  const notify = (msg) => {
+    setToastMsg(msg)
+    window.setTimeout(() => {
+      setToastMsg((cur) => (cur === msg ? '' : cur))
+    }, 2600)
   }
-  return VALID_ROUTES.has(raw) ? raw : 'home';
+
+  const handleConfirmClear = () => {
+    clearAll()
+    setClearModalOpen(false)
+    notify(state.lang === 'hi' ? 'स्थानीय डेटा साफ हो गया' : 'All local browser data cleared')
+  }
+
+  return (
+    <div className="min-h-screen flex flex-col bg-canvas text-ink">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-accent focus:text-on-accent focus:font-semibold"
+      >
+        Skip to main content
+      </a>
+      <ScrollToTop />
+      <GuardrailRibbon text={t.noticeRibbon} />
+      <Navbar
+        lang={state.lang}
+        setLang={setLang}
+        theme={state.theme}
+        onToggleTheme={toggleTheme}
+      />
+
+      <main id="main-content" tabIndex={-1} className="flex-1 focus:outline-none">
+        <Routes>
+          <Route
+            path="/"
+            element={<Home lang={state.lang} onLoadDemo={loadDemo} />}
+          />
+          <Route
+            path="/eligibility"
+            element={
+              <Eligibility
+                lang={state.lang}
+                answers={state.answers}
+                completedCheck={state.completedCheck}
+                status={status}
+                onUpdateAnswer={updateAnswer}
+                onComplete={completeEligibilityCheck}
+              />
+            }
+          />
+          <Route
+            path="/districts"
+            element={
+              <Districts
+                lang={state.lang}
+                selectedDistrictId={state.selectedDistrictId}
+                onSelectDistrict={selectDistrict}
+              />
+            }
+          />
+          <Route
+            path="/checklist"
+            element={
+              <Checklist
+                lang={state.lang}
+                status={status}
+                items={state.checklist}
+                onToggle={toggleChecklistItem}
+                onNoteChange={updateChecklistNote}
+                onToggleHide={toggleHideChecklistItem}
+                onMove={moveChecklistItem}
+                onAddCustom={addCustomChecklistItem}
+                onOpenClearModal={() => setClearModalOpen(true)}
+              />
+            }
+          />
+          <Route
+            path="/laws"
+            element={
+              <Suspense
+                fallback={
+                  <div className="max-w-4xl mx-auto px-4 py-16 text-center text-ink-muted text-[0.95rem]">
+                    Loading statutory reference…
+                  </div>
+                }
+              >
+                <Laws lang={state.lang} onNotify={notify} />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/referral"
+            element={
+              <Referral
+                lang={state.lang}
+                state={state}
+                activeDemo={activeDemo}
+                status={status}
+                onOpenClearModal={() => setClearModalOpen(true)}
+                onNotify={notify}
+              />
+            }
+          />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </main>
+
+      <Footer lang={state.lang} />
+
+      <DemoPill
+        activeDemo={activeDemo}
+        lang={state.lang}
+        onSwitchDemo={(id) => {
+          loadDemo(id)
+          notify(state.lang === 'hi' ? 'डेमो उदाहरण बदला गया' : 'Switched fictional demo case')
+        }}
+        onExitDemo={() => {
+          exitDemo()
+          notify(state.lang === 'hi' ? 'डेमो मोड बंद हुआ' : 'Exited demo mode')
+        }}
+      />
+
+      <ConfirmModal
+        open={clearModalOpen}
+        title={t.modal.clearTitle}
+        body={t.modal.clearBody}
+        confirmLabel={t.modal.clearConfirm}
+        cancelLabel={t.modal.cancel}
+        onConfirm={handleConfirmClear}
+        onCancel={() => setClearModalOpen(false)}
+      />
+
+      <Toast message={toastMsg} />
+    </div>
+  )
 }
 
 export default function App() {
-  const [lang, setLang] = useState(getInitialLang);
-  const [themeId, setThemeId] = useState(getInitialTheme);
-  const [route, setRoute] = useState(parseRouteFromHash);
-  const [journey, setJourney] = useState({
-    problemId: '',
-    districtId: '',
-    categories: [],
-    incomeStatus: '',
-    hasActiveMatter: '',
-    helpType: 'free-legal-aid',
-    demoLabel: null,
-  });
-
-  const t = content[lang] ?? content.en;
-
-  // Sync active theme tokens to :root
-  useEffect(() => {
-    const theme = getThemeById(themeId);
-    const root = document.documentElement;
-    Object.entries(theme.vars).forEach(([key, value]) => {
-      root.style.setProperty(key, value);
-    });
-    const metaTheme = document.querySelector('meta[name="theme-color"]');
-    if (metaTheme) metaTheme.setAttribute('content', theme.vars['--np-primary']);
-    try {
-      window.localStorage.setItem(THEME_STORAGE_KEY, theme.id);
-    } catch {
-      // Ignore storage access errors
-    }
-  }, [themeId]);
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-    document.title = t.metaTitle;
-    try {
-      window.localStorage.setItem(LANG_STORAGE_KEY, lang);
-    } catch {
-      // Ignore storage access errors
-    }
-  }, [lang, t.metaTitle]);
-
-  useEffect(() => {
-    const onHashChange = () => {
-      const next = parseRouteFromHash();
-      setRoute(next);
-      const anchorId = window.location.hash.replace(/^#\/?/, '');
-      if (next === 'home' && ['services', 'guidance', 'about', 'demos'].includes(anchorId)) {
-        window.requestAnimationFrame(() => {
-          document.getElementById(anchorId)?.scrollIntoView({ behavior: 'smooth' });
-        });
-      }
-    };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
-  }, []);
-
-  const navigate = useCallback((targetRoute) => {
-    if (targetRoute === 'about') {
-      document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
-      return;
-    }
-    const clean = VALID_ROUTES.has(targetRoute) ? targetRoute : 'home';
-    const hash = clean === 'home' ? '#/' : `#/${clean}`;
-    if (window.location.hash !== hash) {
-      window.location.hash = hash;
-    }
-    setRoute(clean);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, []);
-
-  const handleLoadDemo = useCallback(
-    (demoId, targetRoute = 'eligibility') => {
-      const demo = servicesData.demoJourneys.find((d) => d.id === demoId);
-      if (!demo) return;
-      setJourney({
-        problemId: demo.problemId,
-        districtId: demo.districtId,
-        categories: [...demo.categories],
-        incomeStatus: demo.incomeStatus,
-        hasActiveMatter: demo.hasActiveMatter,
-        helpType: demo.helpType,
-        demoLabel:
-          lang === 'hi'
-            ? `${demo.nameHi} (${demo.districtLabelHi}) — ${demo.problemLabelHi}`
-            : `${demo.name} (${demo.districtLabel}) — ${demo.problemLabel}`,
-      });
-      navigate(targetRoute);
-    },
-    [lang, navigate]
-  );
-
   return (
-    <div className="min-h-screen flex flex-col bg-[var(--np-bg)] text-[var(--np-ink)]">
-      <a
-        href="#main-content"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2.5 focus:rounded-full focus:bg-[var(--np-primary)] focus:text-white focus:font-semibold focus:shadow-lg"
-      >
-        {t.skipToContent}
-      </a>
-
-      <Header
-        t={t}
-        lang={lang}
-        currentRoute={route}
-        onNavigate={navigate}
-        onLanguageChange={setLang}
-      />
-
-      <main id="main-content" className="flex-1">
-        <div key={route} className="page-enter">
-          {route === 'home' && (
-            <>
-              <Hero
-                t={t}
-                onExplore={() => navigate('eligibility')}
-                onSelectAction={(id) => navigate(id)}
-              />
-              <ServicesSection
-                t={t}
-                onSelectPathway={(id) => navigate(id)}
-              />
-              <DemoJourneysStrip lang={lang} onLoadDemo={handleLoadDemo} />
-              <HumanSection t={t} />
-              <OfficialHelpSection t={t} />
-            </>
-          )}
-
-          {route === 'eligibility' && (
-            <EligibilityPage
-              lang={lang}
-              journey={journey}
-              setJourney={setJourney}
-              onNavigate={navigate}
-              onLoadDemo={handleLoadDemo}
-            />
-          )}
-
-          {route === 'districts' && (
-            <DistrictsPage
-              lang={lang}
-              journey={journey}
-              setJourney={setJourney}
-              onNavigate={navigate}
-            />
-          )}
-
-          {route === 'documents' && (
-            <DocumentsPage
-              lang={lang}
-              journey={journey}
-              setJourney={setJourney}
-              onNavigate={navigate}
-            />
-          )}
-
-          {route === 'official-help' && (
-            <OfficialHelpPage lang={lang} onNavigate={navigate} />
-          )}
-
-          {route === 'knowledge' && (
-            <KnowledgePage lang={lang} onNavigate={navigate} />
-          )}
-        </div>
-      </main>
-
-      <Footer t={t} onNavigate={navigate} />
-
-      <ThemePicker
-        themeId={themeId}
-        onChangeTheme={setThemeId}
-        lang={lang}
-      />
-    </div>
-  );
+    <ErrorBoundary>
+      <HashRouter>
+        <AppShell />
+      </HashRouter>
+    </ErrorBoundary>
+  )
 }

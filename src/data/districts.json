@@ -1,2840 +1,497 @@
-{
-  "metadata": {
-    "lastCheckedDate": "2026-12-27",
-    "totalDistricts": 55,
-    "dlsaCounts": {
-      "verifiedContact": 49,
-      "partialNeedsVerification": 2,
-      "newDistrictServedViaParentDlsa": 4,
-      "streetAddressStatus": "Exact DLSA street addresses are not published inside the MPSLSA directory PDF; marked as \"Needs verification\" on each record."
+[
+  {
+    "id": "nalsa-hq",
+    "level": "SLSA",
+    "levelLabel": { "en": "National · NALSA", "hi": "राष्ट्रीय · नालसा" },
+    "state": "National",
+    "name": {
+      "en": "National Legal Services Authority (NALSA)",
+      "hi": "राष्ट्रीय विधिक सेवा प्राधिकरण (नालसा)"
     },
-    "tlscCounts": {
-      "uniqueEntries": 155,
-      "withPhone": 137,
-      "withoutPhone": 18
+    "scope": {
+      "en": "Apex public body under Section 3 of the Legal Services Authorities Act, 1987. Policy, schemes, and directory links to State Legal Services Authorities across India.",
+      "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 की धारा 3 के अंतर्गत शीर्ष सार्वजनिक निकाय। नीतियां, योजनाएं और भारत भर के राज्य प्राधिकरणों के लिंक।"
     },
-    "sources": {
-      "districtsPortal": "https://mpdistricts.nic.in/",
-      "mpslsaDirectoryPage": "https://madhyapradesh.nalsa.gov.in/directory/",
-      "mpslsaTlscPage": "https://madhyapradesh.nalsa.gov.in/tehsil-lega-service-committee-details/",
-      "dlsaSecretaryPdf": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/09/20250918625691283.pdf",
-      "dlsaContactPdf": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-      "tlscPdf": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf"
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://nalsa.gov.in/",
+    "portalLabel": "nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Official national portal — see nalsa.gov.in/directory/ for full state directory updates.",
+      "hi": "आधिकारिक राष्ट्रीय पोर्टल — नवीनतम राज्य निर्देशिका हेतु nalsa.gov.in/directory/ देखें।"
     }
   },
-  "districts": [
-    {
-      "id": "agar-malwa",
-      "name": "Agar Malwa",
-      "nameHi": "आगर मालवा",
-      "division": "Ujjain",
-      "officialDistrictUrl": "https://agarmalwa.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Agar Malwa",
-        "secretary": "Smt. Ashvini Singh",
-        "email": null,
-        "phone": null,
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "DLSA Secretary is listed in the MPSLSA directory PDF, but email and telephone are shown as blank (\"-\"). TLSCs Agar, Susner, and Nalkheda appear under Shajapur in the official TLSC PDF.",
-        "verificationStatus": "Partial — needs verification",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/09/20250918625691283.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Agar TLSC",
-          "tehsil": "Agar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Agar, Shajapur / Agar Malwa, Madhya Pradesh",
-          "phone": "07362-260853",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Listed under Shajapur DLSA in the official TLSC PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Susner TLSC",
-          "tehsil": "Susner",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Susner, Shajapur / Agar Malwa, Madhya Pradesh",
-          "phone": "07361-235100",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Listed under Shajapur DLSA in the official TLSC PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Nalkheda TLSC",
-          "tehsil": "Nalkheda",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Nalkheda, Shajapur / Agar Malwa, Madhya Pradesh",
-          "phone": "07361-224240",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Listed under Shajapur DLSA in the official TLSC PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
+  {
+    "id": "helpline-15100",
+    "level": "Helpline",
+    "levelLabel": { "en": "Helpline", "hi": "हेल्पलाइन" },
+    "state": "National",
+    "name": {
+      "en": "National Free Legal Aid Helpline (15100)",
+      "hi": "राष्ट्रीय निःशुल्क विधिक सहायता हेल्पलाइन (15100)"
     },
-    {
-      "id": "alirajpur",
-      "name": "Alirajpur",
-      "nameHi": "अलीराजपुर",
-      "division": "Indore",
-      "officialDistrictUrl": "https://alirajpur.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Alirajpur",
-        "secretary": "Shri Jay Patidar",
-        "email": "secdlsaalp@mp.gov.in",
-        "phone": "07394-233215",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Jobat TLSC",
-          "tehsil": "Jobat",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Jobat, Alirajpur, Madhya Pradesh",
-          "phone": "07393-288389",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
+    "scope": {
+      "en": "Toll-free telephone entry point for general legal aid guidance and referral to the appropriate state or district authority.",
+      "hi": "सामान्य विधिक सहायता मार्गदर्शन और उपयुक्त राज्य या जिला प्राधिकरण से जुड़ने के लिए टोल-फ्री नंबर।"
     },
-    {
-      "id": "anuppur",
-      "name": "Anuppur",
-      "nameHi": "अनूपपुर",
-      "division": "Shahdol",
-      "officialDistrictUrl": "https://anuppur.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Anuppur",
-        "secretary": "Shri Vinod Kumar Verma",
-        "email": "secdlsaanp@mp.gov.in",
-        "phone": "07629-299127",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Kotma TLSC",
-          "tehsil": "Kotma",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Kotma, Anuppur, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Rajendragram TLSC",
-          "tehsil": "Rajendragram",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Rajendragram, Anuppur, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "ashoknagar",
-      "name": "Ashoknagar",
-      "nameHi": "अशोकनगर",
-      "division": "Gwalior",
-      "officialDistrictUrl": "https://ashoknagar.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Ashoknagar",
-        "secretary": "Shri Manish Anuragi",
-        "email": "secdlsaasn@mp.gov.in",
-        "phone": "07543-292233",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Mungaoli TLSC",
-          "tehsil": "Mungaoli",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Mungaoli, Ashoknagar, Madhya Pradesh",
-          "phone": "07548-27234",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Check last digit locally — PDF lists 0754827234.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Chanderi TLSC",
-          "tehsil": "Chanderi",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Chanderi, Ashoknagar, Madhya Pradesh",
-          "phone": "07547-253606",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "balaghat",
-      "name": "Balaghat",
-      "nameHi": "बालाघाट",
-      "division": "Jabalpur",
-      "officialDistrictUrl": "https://balaghat.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Balaghat",
-        "secretary": "Shri Satish Sharma",
-        "email": "secdlsabgt@mp.gov.in",
-        "phone": "07632-299303",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Waraseoni TLSC",
-          "tehsil": "Waraseoni",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Waraseoni, Balaghat, Madhya Pradesh",
-          "phone": "07633-254811",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Baihar TLSC",
-          "tehsil": "Baihar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Baihar, Balaghat, Madhya Pradesh",
-          "phone": "07636-256449",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Katangi TLSC",
-          "tehsil": "Katangi",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Katangi, Balaghat, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "barwani",
-      "name": "Barwani",
-      "nameHi": "बड़वानी",
-      "division": "Indore",
-      "officialDistrictUrl": "https://barwani.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Barwani",
-        "secretary": "Shri Amool Mandloi",
-        "email": "secdlsabrw@mp.gov.in",
-        "phone": "07290-299102",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Sendhwa TLSC",
-          "tehsil": "Sendhwa",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sendhwa, Barwani, Madhya Pradesh",
-          "phone": "07281-222072",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Anjad TLSC",
-          "tehsil": "Anjad",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Anjad, Barwani, Madhya Pradesh",
-          "phone": "07284-253476",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Rajpur TLSC",
-          "tehsil": "Rajpur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Rajpur, Barwani, Madhya Pradesh",
-          "phone": "07284-256268",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Khetiya TLSC",
-          "tehsil": "Khetiya",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Khetiya, Barwani, Madhya Pradesh",
-          "phone": "07286-233380",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "betul",
-      "name": "Betul",
-      "nameHi": "बैतूल",
-      "division": "Narmadapuram",
-      "officialDistrictUrl": "https://betul.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Betul",
-        "secretary": "Smt. Sharmila Bilwar",
-        "email": "secdlsabtl@mp.gov.in",
-        "phone": "07141-299224",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Multai TLSC",
-          "tehsil": "Multai",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Multai, Betul, Madhya Pradesh",
-          "phone": "07141-220100",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Bhainsdehi TLSC",
-          "tehsil": "Bhainsdehi",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Bhainsdehi, Betul, Madhya Pradesh",
-          "phone": "07143-287564",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Bhashdehi\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Amla TLSC",
-          "tehsil": "Amla",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Amla, Betul, Madhya Pradesh",
-          "phone": "07147-285044",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "bhind",
-      "name": "Bhind",
-      "nameHi": "भिंड",
-      "division": "Chambal",
-      "officialDistrictUrl": "https://bhind.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Bhind",
-        "secretary": "Ku. Anubhooti Gupta",
-        "email": "secdlsabhd@mp.gov.in",
-        "phone": "07534-299062",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Lahar TLSC",
-          "tehsil": "Lahar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Lahar, Bhind, Madhya Pradesh",
-          "phone": "07529-253558",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Mehgaon TLSC",
-          "tehsil": "Mehgaon",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Mehgaon, Bhind, Madhya Pradesh",
-          "phone": "07539-222050",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Gohad TLSC",
-          "tehsil": "Gohad",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Gohad, Bhind, Madhya Pradesh",
-          "phone": "07527-255974",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "bhopal",
-      "name": "Bhopal",
-      "nameHi": "भोपाल",
-      "division": "Bhopal",
-      "officialDistrictUrl": "https://bhopal.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Bhopal",
-        "secretary": "Shri Sunit Aggrawal",
-        "email": "secdlsabpl@mp.gov.in",
-        "phone": "0755-2552935",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Berasia TLSC",
-          "tehsil": "Berasia",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Berasia, Bhopal, Madhya Pradesh",
-          "phone": "07565-288202",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Bairasiya\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "burhanpur",
-      "name": "Burhanpur",
-      "nameHi": "बुरहानपुर",
-      "division": "Indore",
-      "officialDistrictUrl": "https://burhanpur.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Burhanpur",
-        "secretary": "Shri Premdeep Sankla",
-        "email": "secdlsabhn@mp.gov.in",
-        "phone": "07325-299200",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": []
-    },
-    {
-      "id": "chhatarpur",
-      "name": "Chhatarpur",
-      "nameHi": "छतरपुर",
-      "division": "Sagar",
-      "officialDistrictUrl": "https://chhatarpur.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Chhatarpur",
-        "secretary": "Shri Vishnu Prasad Solanki",
-        "email": "secdlsactr@mp.gov.in",
-        "phone": "07682-299063",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Nowgong TLSC",
-          "tehsil": "Nowgong",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Nowgong, Chhatarpur, Madhya Pradesh",
-          "phone": "07685-255346",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Bijawar TLSC",
-          "tehsil": "Bijawar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Bijawar, Chhatarpur, Madhya Pradesh",
-          "phone": "07608-253658",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Lavkushnagar TLSC",
-          "tehsil": "Lavkushnagar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Lavkushnagar, Chhatarpur, Madhya Pradesh",
-          "phone": "07687-251743",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Lovekhushnagar\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Rajnagar TLSC",
-          "tehsil": "Rajnagar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Rajnagar, Chhatarpur, Madhya Pradesh",
-          "phone": "07686-276570",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Badamalehra TLSC",
-          "tehsil": "Badamalehra",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Badamalehra, Chhatarpur, Madhya Pradesh",
-          "phone": "07689-252070",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Badamalahara\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "chhindwara",
-      "name": "Chhindwara",
-      "nameHi": "छिंदवाड़ा",
-      "division": "Jabalpur",
-      "officialDistrictUrl": "https://chhindwara.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Chhindwara",
-        "secretary": "Shri Rakesh Singh",
-        "email": "secdlsacdw@mp.gov.in",
-        "phone": "07162-292318",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Amarwara TLSC",
-          "tehsil": "Amarwara",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Amarwara, Chhindwara, Madhya Pradesh",
-          "phone": "07167-222001",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Chourai TLSC",
-          "tehsil": "Chourai",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Chourai, Chhindwara, Madhya Pradesh",
-          "phone": "07166-222340",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Junnardeo TLSC",
-          "tehsil": "Junnardeo",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Junnardeo, Chhindwara, Madhya Pradesh",
-          "phone": "07160-230331",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Pandhurna TLSC",
-          "tehsil": "Pandhurna",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Pandhurna, Chhindwara, Madhya Pradesh",
-          "phone": "07164-220775",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Also a newly formed district; listed under Chhindwara DLSA in official TLSC PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Parasia TLSC",
-          "tehsil": "Parasia",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Parasia, Chhindwara, Madhya Pradesh",
-          "phone": "07161-220261",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sausar TLSC",
-          "tehsil": "Sausar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sausar, Chhindwara, Madhya Pradesh",
-          "phone": "07165-220130",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "damoh",
-      "name": "Damoh",
-      "nameHi": "दमोह",
-      "division": "Sagar",
-      "officialDistrictUrl": "https://damoh.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Damoh",
-        "secretary": "Vacant (per MPSLSA PDF)",
-        "email": "secdlsadmo@mp.gov.in",
-        "phone": "07812-299200",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Hata TLSC",
-          "tehsil": "Hata",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Hata, Damoh, Madhya Pradesh",
-          "phone": "07604-264012",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Patharia TLSC",
-          "tehsil": "Patharia",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Patharia, Damoh, Madhya Pradesh",
-          "phone": "07601-242271",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Pathriya\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "datia",
-      "name": "Datia",
-      "nameHi": "दतिया",
-      "division": "Gwalior",
-      "officialDistrictUrl": "https://datia.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Datia",
-        "secretary": "Ku. Nidhi Modita Pinto",
-        "email": "secdlsadta@mp.gov.in",
-        "phone": "07522-299024",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Seondha TLSC",
-          "tehsil": "Seondha",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Seondha, Datia, Madhya Pradesh",
-          "phone": "07521-271304",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"SENVDA\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Bhander TLSC",
-          "tehsil": "Bhander",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Bhander, Datia, Madhya Pradesh",
-          "phone": "07523-241626",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "dewas",
-      "name": "Dewas",
-      "nameHi": "देवास",
-      "division": "Ujjain",
-      "officialDistrictUrl": "https://dewas.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Dewas",
-        "secretary": "Shri Rohit Shrivastava",
-        "email": "secdlsadws@mp.gov.in",
-        "phone": "07272-2299061",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "Confirm digit format locally — PDF lists 07272 / 2299061.",
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Sonkatch TLSC",
-          "tehsil": "Sonkatch",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sonkatch, Dewas, Madhya Pradesh",
-          "phone": "07270-222400",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Bagli TLSC",
-          "tehsil": "Bagli",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Bagli, Dewas, Madhya Pradesh",
-          "phone": "07271-275923",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Bagali\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Kannod TLSC",
-          "tehsil": "Kannod",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Kannod, Dewas, Madhya Pradesh",
-          "phone": "07273-222987",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Khategaon TLSC",
-          "tehsil": "Khategaon",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Khategaon, Dewas, Madhya Pradesh",
-          "phone": "07274-233306",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Tonkkhurd TLSC",
-          "tehsil": "Tonkkhurd",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Tonkkhurd, Dewas, Madhya Pradesh",
-          "phone": "07270-270281",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "dhar",
-      "name": "Dhar",
-      "nameHi": "धार",
-      "division": "Indore",
-      "officialDistrictUrl": "https://dhar.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Dhar",
-        "secretary": "Shri Pradeep Soni (Jr.)",
-        "email": "secdlsadhr@mp.gov.in",
-        "phone": "07292-299115",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Kukshi TLSC",
-          "tehsil": "Kukshi",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Kukshi, Dhar, Madhya Pradesh",
-          "phone": "07297-244431",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sardarpur TLSC",
-          "tehsil": "Sardarpur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sardarpur, Dhar, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Badnawar TLSC",
-          "tehsil": "Badnawar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Badnawar, Dhar, Madhya Pradesh",
-          "phone": "07295-243022",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Dharampuri TLSC",
-          "tehsil": "Dharampuri",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Dharampuri, Dhar, Madhya Pradesh",
-          "phone": "07291-264001",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Manawar TLSC",
-          "tehsil": "Manawar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Manawar, Dhar, Madhya Pradesh",
-          "phone": "07294-233536",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "dindori",
-      "name": "Dindori",
-      "nameHi": "डिंडौरी",
-      "division": "Jabalpur",
-      "officialDistrictUrl": "https://dindori.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Dindori",
-        "secretary": "Shri Ashish Kumar Kesharwani",
-        "email": "secdlsadnd@mp.gov.in",
-        "phone": "07644-234564",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Shahpura TLSC",
-          "tehsil": "Shahpura",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Shahpura, Dindori, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "guna",
-      "name": "Guna",
-      "nameHi": "गुना",
-      "division": "Gwalior",
-      "officialDistrictUrl": "https://guna.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Guna",
-        "secretary": "Smt. Vandana Tripathi",
-        "email": "secdlsagun@mp.gov.in",
-        "phone": "07542-299006",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Raghogarh TLSC",
-          "tehsil": "Raghogarh",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Raghogarh, Guna, Madhya Pradesh",
-          "phone": "07544-262999",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Radhogarh\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Chachoda TLSC",
-          "tehsil": "Chachoda",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Chachoda, Guna, Madhya Pradesh",
-          "phone": "07546-240928",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Aron TLSC",
-          "tehsil": "Aron",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Aron, Guna, Madhya Pradesh",
-          "phone": "07545-258072",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "gwalior",
-      "name": "Gwalior",
-      "nameHi": "ग्वालियर",
-      "division": "Gwalior",
-      "officialDistrictUrl": "https://gwalior.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Gwalior",
-        "secretary": "Shri Priyank Bhardwaj",
-        "email": "secdlsagwl@mp.gov.in",
-        "phone": "0751-2402260",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Dabra TLSC",
-          "tehsil": "Dabra",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Dabra, Gwalior, Madhya Pradesh",
-          "phone": "07524-224153",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Bhitarwar TLSC",
-          "tehsil": "Bhitarwar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Bhitarwar, Gwalior, Madhya Pradesh",
-          "phone": "07525-287410",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Bhitarbar\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "harda",
-      "name": "Harda",
-      "nameHi": "हरदा",
-      "division": "Narmadapuram",
-      "officialDistrictUrl": "https://harda.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Harda",
-        "secretary": "Shri Chandra Shekhar Rathore",
-        "email": "secdlsahrd@mp.gov.in",
-        "phone": "07577-299003",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": []
-    },
-    {
-      "id": "indore",
-      "name": "Indore",
-      "nameHi": "इंदौर",
-      "division": "Indore",
-      "officialDistrictUrl": "https://indore.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Indore",
-        "secretary": "Shri Shivraj Singh Gawali",
-        "email": "secdlsaind@mp.gov.in",
-        "phone": "0731-2533012",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Mhow (Dr. Ambedkar Nagar) TLSC",
-          "tehsil": "Mhow (Dr. Ambedkar Nagar)",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Mhow (Dr. Ambedkar Nagar), Indore, Madhya Pradesh",
-          "phone": "07324-226179",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sanwer TLSC",
-          "tehsil": "Sanwer",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sanwer, Indore, Madhya Pradesh",
-          "phone": "07321-220251",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Depalpur TLSC",
-          "tehsil": "Depalpur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Depalpur, Indore, Madhya Pradesh",
-          "phone": "07322-222051",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Hatod TLSC",
-          "tehsil": "Hatod",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Hatod, Indore, Madhya Pradesh",
-          "phone": "0731-2884109",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "jabalpur",
-      "name": "Jabalpur",
-      "nameHi": "जबलपुर",
-      "division": "Jabalpur",
-      "officialDistrictUrl": "https://jabalpur.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Jabalpur",
-        "secretary": "Smt. Shakti Verma",
-        "email": "secdlsajbp@mp.gov.in",
-        "phone": "0761-2991294",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "MPSLSA State Headquarters is also located in Jabalpur (574, South Civil Lines, Pachpedi, Jabalpur 482002; 0761-2678352).",
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Sihora TLSC",
-          "tehsil": "Sihora",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sihora, Jabalpur, Madhya Pradesh",
-          "phone": "07624-232900",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Patan TLSC",
-          "tehsil": "Patan",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Patan, Jabalpur, Madhya Pradesh",
-          "phone": "07621-220088",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "jhabua",
-      "name": "Jhabua",
-      "nameHi": "झाबुआ",
-      "division": "Indore",
-      "officialDistrictUrl": "https://jhabua.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Jhabua",
-        "secretary": "Shri Shiv Kumar Dawar",
-        "email": "secdlsajhb@mp.gov.in",
-        "phone": "07392-244414",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Thandla TLSC",
-          "tehsil": "Thandla",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Thandla, Jhabua, Madhya Pradesh",
-          "phone": "07390-276225",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Petlawad TLSC",
-          "tehsil": "Petlawad",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Petlawad, Jhabua, Madhya Pradesh",
-          "phone": "07391-280045",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "katni",
-      "name": "Katni",
-      "nameHi": "कटनी",
-      "division": "Jabalpur",
-      "officialDistrictUrl": "https://katni.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Katni",
-        "secretary": "Shri Sumit Sharma",
-        "email": "secdlsaktn@mp.gov.in",
-        "phone": "07622-228819",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Vijayraghavgarh TLSC",
-          "tehsil": "Vijayraghavgarh",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Vijayraghavgarh, Katni, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "khandwa",
-      "name": "Khandwa (East Nimar)",
-      "nameHi": "खंडवा (पूर्वी निमाड़)",
-      "division": "Indore",
-      "officialDistrictUrl": "https://khandwa.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Khandwa",
-        "secretary": "Shri Piyush Bhave",
-        "email": "secdlsakhd@mp.gov.in",
-        "phone": "0733-2920333",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Harsud TLSC",
-          "tehsil": "Harsud",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Harsud, Khandwa, Madhya Pradesh",
-          "phone": "07327-272300",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Punasa TLSC",
-          "tehsil": "Punasa",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Punasa, Khandwa, Madhya Pradesh",
-          "phone": "07323-288740",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "khargone",
-      "name": "Khargone (West Nimar)",
-      "nameHi": "खरगोन (पश्चिमी निमाड़)",
-      "division": "Indore",
-      "officialDistrictUrl": "https://khargone.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Mandleshwar (West Nimar / Khargone)",
-        "secretary": "Ku. Priti Jain",
-        "email": "secdlsamnd@mp.gov.in",
-        "phone": "07283-299024",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "In the MPSLSA directory PDF, West Nimar (Khargone) judicial district DLSA is listed under Mandleshwar.",
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Khargone TLSC",
-          "tehsil": "Khargone",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Khargone, Mandleshwar / Khargone, Madhya Pradesh",
-          "phone": "07282-232910",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Barwaha TLSC",
-          "tehsil": "Barwaha",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Barwaha, Mandleshwar / Khargone, Madhya Pradesh",
-          "phone": "07280-222906",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Badwaha\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sanawad TLSC",
-          "tehsil": "Sanawad",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sanawad, Mandleshwar / Khargone, Madhya Pradesh",
-          "phone": "07280-233444",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Bhikangaon TLSC",
-          "tehsil": "Bhikangaon",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Bhikangaon, Mandleshwar / Khargone, Madhya Pradesh",
-          "phone": "07288-222509",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Bhikangoan\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Kasrawad TLSC",
-          "tehsil": "Kasrawad",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Kasrawad, Mandleshwar / Khargone, Madhya Pradesh",
-          "phone": "07285-231690",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Maheshwar TLSC",
-          "tehsil": "Maheshwar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Maheshwar, Mandleshwar / Khargone, Madhya Pradesh",
-          "phone": "07282-273286",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "maihar",
-      "name": "Maihar",
-      "nameHi": "मैहर",
-      "division": "Rewa",
-      "officialDistrictUrl": "https://maihar.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "Served via DLSA Satna (verify separate DLSA status)",
-        "secretary": "Shri Parth Shankar Mishra (DLSA Satna)",
-        "email": "secdlsastn@mp.gov.in",
-        "phone": "07672-2299063",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "Newly created district. No separate DLSA entry appears in the MPSLSA PDF yet; Maihar TLSC is listed under DLSA Satna.",
-        "verificationStatus": "Needs verification",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Maihar TLSC",
-          "tehsil": "Maihar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Maihar, Satna / Maihar, Madhya Pradesh",
-          "phone": "07674-234500",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Listed under Satna DLSA in official TLSC PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "mandla",
-      "name": "Mandla",
-      "nameHi": "मंडला",
-      "division": "Jabalpur",
-      "officialDistrictUrl": "https://mandla.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Mandla",
-        "secretary": "Shri Tapan Dharga",
-        "email": "secdlsamdl@mp.gov.in",
-        "phone": "07642-299078",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Niwas TLSC",
-          "tehsil": "Niwas",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Niwas, Mandla, Madhya Pradesh",
-          "phone": "07641-231500",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Newas\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Nainpur TLSC",
-          "tehsil": "Nainpur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Nainpur, Mandla, Madhya Pradesh",
-          "phone": "07646-241200",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "mandsaur",
-      "name": "Mandsaur",
-      "nameHi": "मंदसौर",
-      "division": "Ujjain",
-      "officialDistrictUrl": "https://mandsaur.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Mandsaur",
-        "secretary": "Shri Sudhir Singh Nigwal",
-        "email": "secdlsamns@mp.gov.in",
-        "phone": "07422-292740",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Garoth TLSC",
-          "tehsil": "Garoth",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Garoth, Mandsaur, Madhya Pradesh",
-          "phone": "07425-238746",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Bhanpura TLSC",
-          "tehsil": "Bhanpura",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Bhanpura, Mandsaur, Madhya Pradesh",
-          "phone": "07427-236673",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sitamau TLSC",
-          "tehsil": "Sitamau",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sitamau, Mandsaur, Madhya Pradesh",
-          "phone": "07426-222440",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Sitamou\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Narayangarh TLSC",
-          "tehsil": "Narayangarh",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Narayangarh, Mandsaur, Madhya Pradesh",
-          "phone": "07424-244902",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "mauganj",
-      "name": "Mauganj",
-      "nameHi": "मऊगंज",
-      "division": "Rewa",
-      "officialDistrictUrl": "https://mauganj.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "Served via DLSA Rewa (verify separate DLSA status)",
-        "secretary": "Shri Sameer Kumar Mishra (DLSA Rewa)",
-        "email": "secdlsarwa@mp.gov.in",
-        "phone": "07662-299285",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "Newly created district. No separate DLSA entry appears in the MPSLSA PDF yet; Mauganj TLSC is listed under DLSA Rewa.",
-        "verificationStatus": "Needs verification",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Mauganj TLSC",
-          "tehsil": "Mauganj",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Mauganj, Rewa / Mauganj, Madhya Pradesh",
-          "phone": "07663-270061",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Listed under Rewa DLSA in official TLSC PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "morena",
-      "name": "Morena",
-      "nameHi": "मुरैना",
-      "division": "Chambal",
-      "officialDistrictUrl": "https://morena.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Morena",
-        "secretary": "Shri Ashish Sharma (Sr.)",
-        "email": "secdlsamra@mp.gov.in",
-        "phone": null,
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "Email and Secretary are published in the MPSLSA PDF; landline number is left blank (\"_\").",
-        "verificationStatus": "Partial — needs verification",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Ambah TLSC",
-          "tehsil": "Ambah",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Ambah, Morena, Madhya Pradesh",
-          "phone": "07538-256668",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Joura TLSC",
-          "tehsil": "Joura",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Joura, Morena, Madhya Pradesh",
-          "phone": "07537-245180",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sabalgarh TLSC",
-          "tehsil": "Sabalgarh",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sabalgarh, Morena, Madhya Pradesh",
-          "phone": "07536-253730",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "narmadapuram",
-      "name": "Narmadapuram (Hoshangabad)",
-      "nameHi": "नर्मदापुरम (होशंगाबाद)",
-      "division": "Narmadapuram",
-      "officialDistrictUrl": "https://narmadapuram.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Narmadapuram",
-        "secretary": "Shri Vijay Kumar Pathak",
-        "email": "secdlsahbd@mp.gov.in",
-        "phone": "07574-299380",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Itarsi TLSC",
-          "tehsil": "Itarsi",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Itarsi, Narmadapuram, Madhya Pradesh",
-          "phone": "07572-266670",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Pipariya TLSC",
-          "tehsil": "Pipariya",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Pipariya, Narmadapuram, Madhya Pradesh",
-          "phone": "07576-222758",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sohagpur TLSC",
-          "tehsil": "Sohagpur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sohagpur, Narmadapuram, Madhya Pradesh",
-          "phone": "07575-278722",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Seoni Malwa TLSC",
-          "tehsil": "Seoni Malwa",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Seoni Malwa, Narmadapuram, Madhya Pradesh",
-          "phone": "07570-225543",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Seonimalwa\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Pachmarhi TLSC",
-          "tehsil": "Pachmarhi",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Pachmarhi, Narmadapuram, Madhya Pradesh",
-          "phone": "07576-222758",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Pachmadhi\" in PDF; shares Pipariya number in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "narsinghpur",
-      "name": "Narsinghpur",
-      "nameHi": "नरसिंहपुर",
-      "division": "Jabalpur",
-      "officialDistrictUrl": "https://narsinghpur.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Narsinghpur",
-        "secretary": "Shri Dinesh Meena",
-        "email": "secdlsanrp@mp.gov.in",
-        "phone": "07792-292166",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Gadarwara TLSC",
-          "tehsil": "Gadarwara",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Gadarwara, Narsinghpur, Madhya Pradesh",
-          "phone": "07791-256603",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Garderwara\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "neemuch",
-      "name": "Neemuch",
-      "nameHi": "नीमच",
-      "division": "Ujjain",
-      "officialDistrictUrl": "https://neemuch.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Neemuch",
-        "secretary": "Smt. Shobhna Meena",
-        "email": "secdlsanmh@mp.gov.in",
-        "phone": "07423-299234",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Manasa TLSC",
-          "tehsil": "Manasa",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Manasa, Neemuch, Madhya Pradesh",
-          "phone": "07421-244111",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Jawad TLSC",
-          "tehsil": "Jawad",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Jawad, Neemuch, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "niwari",
-      "name": "Niwari",
-      "nameHi": "निवाड़ी",
-      "division": "Sagar",
-      "officialDistrictUrl": "https://niwari.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "Served via DLSA Tikamgarh (verify separate DLSA status)",
-        "secretary": "Smt. Suneeta Goyal (DLSA Tikamgarh)",
-        "email": "secdlsatkm@mp.gov.in",
-        "phone": "07683-292486",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "No separate DLSA entry appears in the MPSLSA PDF yet; Niwari and Orchha TLSCs are listed under DLSA Tikamgarh.",
-        "verificationStatus": "Needs verification",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Niwari TLSC",
-          "tehsil": "Niwari",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Niwari, Tikamgarh / Niwari, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": "Listed under Tikamgarh DLSA in official TLSC PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Orchha TLSC",
-          "tehsil": "Orchha",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Orchha, Tikamgarh / Niwari, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": "Listed under Tikamgarh DLSA in official TLSC PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "pandhurna",
-      "name": "Pandhurna",
-      "nameHi": "पांढुरना",
-      "division": "Jabalpur",
-      "officialDistrictUrl": "https://pandhurna.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "Served via DLSA Chhindwara (verify separate DLSA status)",
-        "secretary": "Shri Rakesh Singh (DLSA Chhindwara)",
-        "email": "secdlsacdw@mp.gov.in",
-        "phone": "07162-292318",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "Newly created district. No separate DLSA entry appears in the MPSLSA PDF yet; Pandhurna TLSC is listed under DLSA Chhindwara.",
-        "verificationStatus": "Needs verification",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Pandhurna TLSC",
-          "tehsil": "Pandhurna",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Pandhurna, Chhindwara / Pandhurna, Madhya Pradesh",
-          "phone": "07164-220775",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Listed under Chhindwara DLSA in official TLSC PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "panna",
-      "name": "Panna",
-      "nameHi": "पन्ना",
-      "division": "Sagar",
-      "officialDistrictUrl": "https://panna.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Panna",
-        "secretary": "Shri Rajkumar Gond",
-        "email": "secdlsapna@mp.gov.in",
-        "phone": "07732-299011",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Pawai TLSC",
-          "tehsil": "Pawai",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Pawai, Panna, Madhya Pradesh",
-          "phone": "07733-268045",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Ajaygarh TLSC",
-          "tehsil": "Ajaygarh",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Ajaygarh, Panna, Madhya Pradesh",
-          "phone": "07730-278368",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "raisen",
-      "name": "Raisen",
-      "nameHi": "रायसेन",
-      "division": "Bhopal",
-      "officialDistrictUrl": "https://raisen.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Raisen",
-        "secretary": "Smt. Harshinee Yadav",
-        "email": "secdlsarsn@mp.gov.in",
-        "phone": "07482-299051",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Begamganj TLSC",
-          "tehsil": "Begamganj",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Begamganj, Raisen, Madhya Pradesh",
-          "phone": "07487-271180",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Goharganj TLSC",
-          "tehsil": "Goharganj",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Goharganj, Raisen, Madhya Pradesh",
-          "phone": "07480-274406",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Bareli TLSC",
-          "tehsil": "Bareli",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Bareli, Raisen, Madhya Pradesh",
-          "phone": "07486-232533",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Udaipura TLSC",
-          "tehsil": "Udaipura",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Udaipura, Raisen, Madhya Pradesh",
-          "phone": "07485-270999",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Silwani TLSC",
-          "tehsil": "Silwani",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Silwani, Raisen, Madhya Pradesh",
-          "phone": "07484-240164",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Gairatganj TLSC",
-          "tehsil": "Gairatganj",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Gairatganj, Raisen, Madhya Pradesh",
-          "phone": "07481-221847",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "rajgarh",
-      "name": "Rajgarh",
-      "nameHi": "राजगढ़",
-      "division": "Bhopal",
-      "officialDistrictUrl": "https://rajgarh.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Rajgarh",
-        "secretary": "Shri Devdutt",
-        "email": "secdlsarjg@mp.gov.in",
-        "phone": "07372-299033",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Biaora TLSC",
-          "tehsil": "Biaora",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Biaora, Rajgarh, Madhya Pradesh",
-          "phone": "07374-232293",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Narsinghgarh TLSC",
-          "tehsil": "Narsinghgarh",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Narsinghgarh, Rajgarh, Madhya Pradesh",
-          "phone": "07375-246443",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Khilchipur TLSC",
-          "tehsil": "Khilchipur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Khilchipur, Rajgarh, Madhya Pradesh",
-          "phone": "07370-277078",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sarangpur TLSC",
-          "tehsil": "Sarangpur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sarangpur, Rajgarh, Madhya Pradesh",
-          "phone": "07371-222777",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Jirapur TLSC",
-          "tehsil": "Jirapur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Jirapur, Rajgarh, Madhya Pradesh",
-          "phone": "07370-275833",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "ratlam",
-      "name": "Ratlam",
-      "nameHi": "रतलाम",
-      "division": "Ujjain",
-      "officialDistrictUrl": "https://ratlam.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Ratlam",
-        "secretary": "Shri Neeraj Pavaiya",
-        "email": "secdlsartm@mp.gov.in",
-        "phone": "07412-299019",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Jaora TLSC",
-          "tehsil": "Jaora",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Jaora, Ratlam, Madhya Pradesh",
-          "phone": "07414-222145",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sailana TLSC",
-          "tehsil": "Sailana",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sailana, Ratlam, Madhya Pradesh",
-          "phone": "07413-278502",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Alot TLSC",
-          "tehsil": "Alot",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Alot, Ratlam, Madhya Pradesh",
-          "phone": "07410-230141",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "rewa",
-      "name": "Rewa",
-      "nameHi": "रीवा",
-      "division": "Rewa",
-      "officialDistrictUrl": "https://rewa.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Rewa",
-        "secretary": "Shri Sameer Kumar Mishra",
-        "email": "secdlsarwa@mp.gov.in",
-        "phone": "07662-299285",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Teonthar TLSC",
-          "tehsil": "Teonthar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Teonthar, Rewa, Madhya Pradesh",
-          "phone": "07661-282189",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Teonther\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sirmour TLSC",
-          "tehsil": "Sirmour",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sirmour, Rewa, Madhya Pradesh",
-          "phone": "07660-260865",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Sirmor\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Hanumana TLSC",
-          "tehsil": "Hanumana",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Hanumana, Rewa, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Mauganj TLSC",
-          "tehsil": "Mauganj",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Mauganj, Rewa, Madhya Pradesh",
-          "phone": "07663-270061",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Now also a separate administrative district.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "sagar",
-      "name": "Sagar",
-      "nameHi": "सागर",
-      "division": "Sagar",
-      "officialDistrictUrl": "https://sagar.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Sagar",
-        "secretary": "Shri Ankit Shrivastava",
-        "email": "secdlsasgr@mp.gov.in",
-        "phone": "07582-263747",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Khurai TLSC",
-          "tehsil": "Khurai",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Khurai, Sagar, Madhya Pradesh",
-          "phone": "07581-240937",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Bina TLSC",
-          "tehsil": "Bina",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Bina, Sagar, Madhya Pradesh",
-          "phone": "07580-225501",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Banda TLSC",
-          "tehsil": "Banda",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Banda, Sagar, Madhya Pradesh",
-          "phone": "07583-252923",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Deori TLSC",
-          "tehsil": "Deori",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Deori, Sagar, Madhya Pradesh",
-          "phone": "07586-250466",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Garhakota TLSC",
-          "tehsil": "Garhakota",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Garhakota, Sagar, Madhya Pradesh",
-          "phone": "07585-258698",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Rehli TLSC",
-          "tehsil": "Rehli",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Rehli, Sagar, Madhya Pradesh",
-          "phone": "07585-256947",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "satna",
-      "name": "Satna",
-      "nameHi": "सतना",
-      "division": "Rewa",
-      "officialDistrictUrl": "https://satna.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Satna",
-        "secretary": "Shri Parth Shankar Mishra",
-        "email": "secdlsastn@mp.gov.in",
-        "phone": "07672-2299063",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "Confirm digit format locally — PDF lists 07672 / 2299063.",
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Maihar TLSC",
-          "tehsil": "Maihar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Maihar, Satna, Madhya Pradesh",
-          "phone": "07674-234500",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Now also a separate administrative district.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Nagod TLSC",
-          "tehsil": "Nagod",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Nagod, Satna, Madhya Pradesh",
-          "phone": "07673-232906",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Amarpatan TLSC",
-          "tehsil": "Amarpatan",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Amarpatan, Satna, Madhya Pradesh",
-          "phone": "07675-270033",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Unchehra TLSC",
-          "tehsil": "Unchehra",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Unchehra, Satna, Madhya Pradesh",
-          "phone": "07673-269588",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Unchera\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Chitrakoot TLSC",
-          "tehsil": "Chitrakoot",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Chitrakoot, Satna, Madhya Pradesh",
-          "phone": "07670-265499",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Rampur Baghelan TLSC",
-          "tehsil": "Rampur Baghelan",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Rampur Baghelan, Satna, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": "Official PDF lists incomplete STD code \"07672\" only — needs verification.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "sehore",
-      "name": "Sehore",
-      "nameHi": "सीहोर",
-      "division": "Bhopal",
-      "officialDistrictUrl": "https://sehore.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Sehore",
-        "secretary": "Smt. Swapnashree Singh",
-        "email": "secdlsashe@mp.gov.in",
-        "phone": "07562-299020",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Ashta TLSC",
-          "tehsil": "Ashta",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Ashta, Sehore, Madhya Pradesh",
-          "phone": "07560-243200",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Normalized from PDF typo \"0o7560243200\".",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Nasrullaganj TLSC",
-          "tehsil": "Nasrullaganj",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Nasrullaganj, Sehore, Madhya Pradesh",
-          "phone": "07563-276789",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Normalized from PDF typo \"0o7563276789\".",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Budhni TLSC",
-          "tehsil": "Budhni",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Budhni, Sehore, Madhya Pradesh",
-          "phone": "07564-235275",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Normalized from PDF typo \"0o7564235275\".",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "seoni",
-      "name": "Seoni",
-      "nameHi": "सिवनी",
-      "division": "Jabalpur",
-      "officialDistrictUrl": "https://seoni.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Seoni",
-        "secretary": "Shri Ravi Nayak",
-        "email": "secdlsasni@mp.gov.in",
-        "phone": "07692-299004",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Lakhnadon TLSC",
-          "tehsil": "Lakhnadon",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Lakhnadon, Seoni, Madhya Pradesh",
-          "phone": "07690-240205",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"Laknadon\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "shahdol",
-      "name": "Shahdol",
-      "nameHi": "शहडोल",
-      "division": "Shahdol",
-      "officialDistrictUrl": "https://shahdol.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Shahdol",
-        "secretary": "Vacant (per MPSLSA PDF)",
-        "email": "secdlsasdl@mp.gov.in",
-        "phone": "07652-299381",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Beohari TLSC",
-          "tehsil": "Beohari",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Beohari, Shahdol, Madhya Pradesh",
-          "phone": "07650-262197",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Jaisinghnagar TLSC",
-          "tehsil": "Jaisinghnagar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Jaisinghnagar, Shahdol, Madhya Pradesh",
-          "phone": "07651-221355",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Burhar TLSC",
-          "tehsil": "Burhar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Burhar, Shahdol, Madhya Pradesh",
-          "phone": "07652-260009",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "shajapur",
-      "name": "Shajapur",
-      "nameHi": "शाजापुर",
-      "division": "Ujjain",
-      "officialDistrictUrl": "https://shajapur.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Shajapur",
-        "secretary": "Smt. Namita Borasi",
-        "email": "secdlsasjp@mp.gov.in",
-        "phone": "07364-299044",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Shujalpur TLSC",
-          "tehsil": "Shujalpur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Shujalpur, Shajapur, Madhya Pradesh",
-          "phone": "07360-244551",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "sheopur",
-      "name": "Sheopur",
-      "nameHi": "श्योपुर",
-      "division": "Chambal",
-      "officialDistrictUrl": "https://sheopur.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Sheopur",
-        "secretary": "Smt. Varsha Suryawanshi Majumdar",
-        "email": "secdlsashp@mp.gov.in",
-        "phone": "07530-299022",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Vijaypur TLSC",
-          "tehsil": "Vijaypur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Vijaypur, Sheopur, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "shivpuri",
-      "name": "Shivpuri",
-      "nameHi": "शिवपुरी",
-      "division": "Gwalior",
-      "officialDistrictUrl": "https://shivpuri.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Shivpuri",
-        "secretary": "Smt. Ranjana Chaturvedi",
-        "email": "secdlsasvp@mp.gov.in",
-        "phone": "07492-234050",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Karera TLSC",
-          "tehsil": "Karera",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Karera, Shivpuri, Madhya Pradesh",
-          "phone": "07493-253340",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Kolaras TLSC",
-          "tehsil": "Kolaras",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Kolaras, Shivpuri, Madhya Pradesh",
-          "phone": "07494-242003",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Pichore TLSC",
-          "tehsil": "Pichore",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Pichore, Shivpuri, Madhya Pradesh",
-          "phone": "07496-244180",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Pohri TLSC",
-          "tehsil": "Pohri",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Pohri, Shivpuri, Madhya Pradesh",
-          "phone": "07490-244009",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Khaniyadhana TLSC",
-          "tehsil": "Khaniyadhana",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Khaniyadhana, Shivpuri, Madhya Pradesh",
-          "phone": "07497-235177",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "sidhi",
-      "name": "Sidhi",
-      "nameHi": "सीधी",
-      "division": "Rewa",
-      "officialDistrictUrl": "https://sidhi.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Sidhi",
-        "secretary": "Shri Mukesh Kumar Shrivahare",
-        "email": "secdlsasdh@mp.gov.in",
-        "phone": "07822-299038",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Churhat TLSC",
-          "tehsil": "Churhat",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Churhat, Sidhi, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Majhauli TLSC",
-          "tehsil": "Majhauli",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Majhauli, Sidhi, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": "Spelled \"Majholi\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Rampur Naikin TLSC",
-          "tehsil": "Rampur Naikin",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Rampur Naikin, Sidhi, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "singrauli",
-      "name": "Singrauli",
-      "nameHi": "सिंगरौली",
-      "division": "Rewa",
-      "officialDistrictUrl": "https://singrauli.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Singrauli",
-        "secretary": "Shri Manoram Tiwari",
-        "email": "secdlsasgl@mp.gov.in",
-        "phone": "07805-292428",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Deosar TLSC",
-          "tehsil": "Deosar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Deosar, Singrauli, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "tikamgarh",
-      "name": "Tikamgarh",
-      "nameHi": "टीकमगढ़",
-      "division": "Sagar",
-      "officialDistrictUrl": "https://tikamgarh.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Tikamgarh",
-        "secretary": "Smt. Suneeta Goyal",
-        "email": "secdlsatkm@mp.gov.in",
-        "phone": "07683-292486",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Jatara TLSC",
-          "tehsil": "Jatara",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Jatara, Tikamgarh, Madhya Pradesh",
-          "phone": "07681-254472",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Niwari TLSC",
-          "tehsil": "Niwari",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Niwari, Tikamgarh, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": "Now also a separate administrative district.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Orchha TLSC",
-          "tehsil": "Orchha",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Orchha, Tikamgarh, Madhya Pradesh",
-          "phone": null,
-          "verificationStatus": "Partial — address listed, phone not published in PDF",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "ujjain",
-      "name": "Ujjain",
-      "nameHi": "उज्जैन",
-      "division": "Ujjain",
-      "officialDistrictUrl": "https://ujjain.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Ujjain",
-        "secretary": "Shri Manoj Kumar Bhati",
-        "email": "secdlsaujn@mp.gov.in",
-        "phone": "0734-2536266",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Khachrod TLSC",
-          "tehsil": "Khachrod",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Khachrod, Ujjain, Madhya Pradesh",
-          "phone": "07366-230031, 230437",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Nagda TLSC",
-          "tehsil": "Nagda",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Nagda, Ujjain, Madhya Pradesh",
-          "phone": "07366-241231",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Spelled \"NAGADA\" in PDF.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Badnagar TLSC",
-          "tehsil": "Badnagar",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Badnagar, Ujjain, Madhya Pradesh",
-          "phone": "07367-225080",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Mahidpur TLSC",
-          "tehsil": "Mahidpur",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Mahidpur, Ujjain, Madhya Pradesh",
-          "phone": "07365-251138",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Tarana TLSC",
-          "tehsil": "Tarana",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Tarana, Ujjain, Madhya Pradesh",
-          "phone": "07369-236685",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "umaria",
-      "name": "Umaria",
-      "nameHi": "उमरिया",
-      "division": "Shahdol",
-      "officialDistrictUrl": "https://umaria.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Umaria",
-        "secretary": "Shri Mohan Dawar",
-        "email": "secdlsaumr@mp.gov.in",
-        "phone": "07324-222845",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": "Confirm STD code locally — official PDF lists 07324 / 222845.",
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Birsinghpur Pali TLSC",
-          "tehsil": "Birsinghpur Pali",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Birsinghpur Pali, Umaria, Madhya Pradesh",
-          "phone": "07655-233700",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Normalized from PDF \"07655233-700\".",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "vidisha",
-      "name": "Vidisha",
-      "nameHi": "विदिशा",
-      "division": "Bhopal",
-      "officialDistrictUrl": "https://vidisha.nic.in/",
-      "districtUrlSource": "https://mpdistricts.nic.in/",
-      "dlsa": {
-        "name": "DLSA Vidisha",
-        "secretary": "Shri Nitendra Singh Tomar",
-        "email": "secdlsavds@mp.gov.in",
-        "phone": "07592-299156",
-        "address": null,
-        "addressNote": "Exact street address not published in the MPSLSA directory PDF — verify locally before visiting.",
-        "officeNote": null,
-        "verificationStatus": "Verified",
-        "sourceUrl": "https://madhyapradesh.nalsa.gov.in/directory/",
-        "sourcePdfUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506131226171603.pdf",
-        "lastCheckedDate": "2026-12-27"
-      },
-      "tlscs": [
-        {
-          "name": "Ganjbasoda TLSC",
-          "tehsil": "Ganjbasoda",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Ganjbasoda, Vidisha, Madhya Pradesh",
-          "phone": "07594-22220",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": "Check last digit locally — PDF lists 0759422220.",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Sironj TLSC",
-          "tehsil": "Sironj",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Sironj, Vidisha, Madhya Pradesh",
-          "phone": "07591-253412",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Kurwai TLSC",
-          "tehsil": "Kurwai",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Kurwai, Vidisha, Madhya Pradesh",
-          "phone": "07593-247234",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        },
-        {
-          "name": "Lateri TLSC",
-          "tehsil": "Lateri",
-          "address": "Taluk Legal Services Committee, Civil Court Campus, Tehsil - Lateri, Vidisha, Madhya Pradesh",
-          "phone": "07590-276111",
-          "verificationStatus": "Verified (MPSLSA TLSC PDF)",
-          "note": null,
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506161195302513.pdf",
-          "lastCheckedDate": "2026-12-27"
-        }
-      ]
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://nalsa.gov.in/legal-aid/",
+    "portalLabel": "nalsa.gov.in/legal-aid",
+    "isSample": false,
+    "lastVerified": "2026-12-10",
+    "verificationNote": {
+      "en": "Confirm live transfer hours and regional language availability when calling.",
+      "hi": "कॉल करने पर वर्तमान समय और क्षेत्रीय भाषा उपलब्धता की पुष्टि करें।"
     }
-  ]
-}
+  },
+  {
+    "id": "mpslsa-jabalpur",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Madhya Pradesh",
+    "name": {
+      "en": "Madhya Pradesh State Legal Services Authority (MPSLSA)",
+      "hi": "मध्य प्रदेश राज्य विधिक सेवा प्राधिकरण (MPSLSA)"
+    },
+    "scope": {
+      "en": "State Authority constituted under Section 6 of the Legal Services Authorities Act, 1987. Oversees DLSAs, Lok Adalats, and state-level legal aid programs across Madhya Pradesh.",
+      "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 की धारा 6 के तहत गठित राज्य प्राधिकरण। मध्य प्रदेश में डीएलएसए, लोक अदालत और राज्य स्तरीय सहायता का समन्वय।"
+    },
+    "phone": "0761-2678352, 2624537",
+    "phoneHref": "tel:+917612678352",
+    "email": "mplsajab[at]nic[dot]in",
+    "grievanceEmail": "grievance[dot]mpslsa[at]gmail[dot]com",
+    "address": "574, South Civil Lines, Pachpedi, Jabalpur, Madhya Pradesh 482002",
+    "portalUrl": "https://madhyapradesh.nalsa.gov.in/",
+    "portalLabel": "madhyapradesh.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-18",
+    "verificationNote": {
+      "en": "Verified headquarters contact details from official MPSLSA portal & NALSA Directory.",
+      "hi": "आधिकारिक MPSLSA पोर्टल और नालसा निर्देशिका से सत्यापित मुख्यालय विवरण।"
+    }
+  },
+  {
+    "id": "bhopal-dlsa-sample",
+    "level": "DLSA",
+    "levelLabel": { "en": "DLSA", "hi": "डीएलएसए (जिला)" },
+    "state": "Madhya Pradesh",
+    "name": {
+      "en": "Bhopal DLSA (Sample Entry)",
+      "hi": "भोपाल जिला विधिक सेवा प्राधिकरण (नमूना प्रविष्टि)"
+    },
+    "scope": {
+      "en": "District-level authority placeholder under Section 9 of the 1987 Act for intake, application guidance, and Lok Adalat referrals in Bhopal district.",
+      "hi": "भोपाल जिले में सहायता, आवेदन मार्गदर्शन और लोक अदालत संदर्भ के लिए धारा 9 के तहत जिला स्तरीय नमूना प्रविष्टि।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://madhyapradesh.nalsa.gov.in/",
+    "portalLabel": "madhyapradesh.nalsa.gov.in",
+    "isSample": true,
+    "lastVerified": "2025-07-05",
+    "verificationNote": {
+      "en": "Sample entry — verify details on official portal. Confirm exact local desk address, phone, and visiting hours directly.",
+      "hi": "नमूना प्रविष्टि — आधिकारिक पोर्टल पर विवरण सत्यापित करें। स्थानीय पता, फोन और समय की सीधी पुष्टि करें।"
+    }
+  },
+  {
+    "id": "indore-dlsa-sample",
+    "level": "DLSA",
+    "levelLabel": { "en": "DLSA", "hi": "डीएलएसए (जिला)" },
+    "state": "Madhya Pradesh",
+    "name": {
+      "en": "Indore DLSA (Sample Entry)",
+      "hi": "इंदौर जिला विधिक सेवा प्राधिकरण (नमूना प्रविष्टि)"
+    },
+    "scope": {
+      "en": "District-level authority placeholder under Section 9 of the 1987 Act for intake, application guidance, and Lok Adalat referrals in Indore district.",
+      "hi": "इंदौर जिले में सहायता, आवेदन मार्गदर्शन और लोक अदालत संदर्भ के लिए धारा 9 के तहत जिला स्तरीय नमूना प्रविष्टि।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://madhyapradesh.nalsa.gov.in/",
+    "portalLabel": "madhyapradesh.nalsa.gov.in",
+    "isSample": true,
+    "lastVerified": "2025-07-05",
+    "verificationNote": {
+      "en": "Sample entry — verify details on official portal. Confirm exact local desk address, phone, and visiting hours directly.",
+      "hi": "नमूना प्रविष्टि — आधिकारिक पोर्टल पर विवरण सत्यापित करें। स्थानीय पता, फोन और समय की सीधी पुष्टि करें।"
+    }
+  },
+  {
+    "id": "dslsa-delhi",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Delhi",
+    "name": {
+      "en": "Delhi State Legal Services Authority (DSLSA)",
+      "hi": "दिल्ली राज्य विधिक सेवा प्राधिकरण (DSLSA)"
+    },
+    "scope": {
+      "en": "Constituted under the Legal Services Authorities Act, 1987. Provides legal aid, Lok Adalats, and District Legal Services Authorities across Delhi.",
+      "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 के अंतर्गत गठित। दिल्ली में विधिक सहायता, लोक अदालत और जिला प्राधिकरणों का संचालन।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": "legalaidwing-dslsa[at]nic[dot]in",
+    "address": null,
+    "portalUrl": "https://dslsa.org/",
+    "portalLabel": "dslsa.org",
+    "isSample": false,
+    "lastVerified": "2026-12-24",
+    "verificationNote": {
+      "en": "Official DSLSA portal (Hindi version also available at dslsa.org/hindi/).",
+      "hi": "आधिकारिक DSLSA पोर्टल (हिंदी संस्करण dslsa.org/hindi/ पर उपलब्ध)।"
+    }
+  },
+  {
+    "id": "mslsa-maharashtra",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Maharashtra",
+    "name": {
+      "en": "Maharashtra State Legal Services Authority (MSLSA)",
+      "hi": "महाराष्ट्र राज्य विधिक सेवा प्राधिकरण (MSLSA)"
+    },
+    "scope": {
+      "en": "State Authority listed in the official NALSA Directory covering legal services, mediation, and district authorities across Maharashtra.",
+      "hi": "महाराष्ट्र में विधिक सहायता, मध्यस्थता और जिला प्राधिकरणों का समन्वय करने वाला आधिकारिक राज्य प्राधिकरण।"
+    },
+    "phone": "022-22691395, 22691358",
+    "phoneHref": "tel:+912222691395",
+    "email": "mslsa-bhc[at]nic[dot]in",
+    "address": null,
+    "portalUrl": "https://maharashtra.nalsa.gov.in/",
+    "portalLabel": "maharashtra.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact numbers and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "kslsa-karnataka",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Karnataka",
+    "name": {
+      "en": "Karnataka State Legal Services Authority (KSLSA)",
+      "hi": "कर्नाटक राज्य विधिक सेवा प्राधिकरण (KSLSA)"
+    },
+    "scope": {
+      "en": "Legal Aid, Lok Adalat, Victim Compensation Scheme, Mediation, PLV lists, and panel lawyer directory across Karnataka.",
+      "hi": "कर्नाटक में विधिक सहायता, लोक अदालत, पीड़ित मुआवजा योजना, मध्यस्थता और पैनल अधिवक्ता निर्देशिका।"
+    },
+    "phone": "080-22111875, 22111714",
+    "phoneHref": "tel:+918022111875",
+    "email": "karslsa[at]gmail[dot]com",
+    "address": null,
+    "portalUrl": "https://karnataka.nalsa.gov.in/",
+    "portalLabel": "karnataka.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact numbers and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "kelsa-kerala",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Kerala",
+    "name": {
+      "en": "Kerala State Legal Services Authority (KeLSA)",
+      "hi": "केरल राज्य विधिक सेवा प्राधिकरण (KeLSA)"
+    },
+    "scope": {
+      "en": "State Authority overseeing DLSAs, TLSCs, and free legal aid initiatives across Kerala.",
+      "hi": "केरल में डीएलएसए, टीएलएससी और निःशुल्क विधिक सहायता कार्यक्रमों का संचालन।"
+    },
+    "phone": "0484-2396717, 2562919",
+    "phoneHref": "tel:+914842396717",
+    "email": "kelsakerala[at]nic[dot]in",
+    "address": null,
+    "portalUrl": "https://kerala.nalsa.gov.in/",
+    "portalLabel": "kerala.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact numbers and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "upslsa-uttar-pradesh",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Uttar Pradesh",
+    "name": {
+      "en": "Uttar Pradesh State Legal Services Authority (UPSLSA)",
+      "hi": "उत्तर प्रदेश राज्य विधिक सेवा प्राधिकरण (UPSLSA)"
+    },
+    "scope": {
+      "en": "Official state portal for free legal services, Lok Adalats, and district-level referrals across Uttar Pradesh.",
+      "hi": "उत्तर प्रदेश में निःशुल्क विधिक सेवाएं, लोक अदालत और जिला संदर्भ हेतु आधिकारिक राज्य पोर्टल।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://uttarpradesh.nalsa.gov.in/",
+    "portalLabel": "uttarpradesh.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-14",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA. Check portal for current office phone and district directory.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल। जिला विवरण और फोन हेतु पोर्टल देखें।"
+    }
+  },
+  {
+    "id": "rslsa-rajasthan",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Rajasthan",
+    "name": {
+      "en": "Rajasthan State Legal Services Authority (RSLSA)",
+      "hi": "राजस्थान राज्य विधिक सेवा प्राधिकरण (RSLSA)"
+    },
+    "scope": {
+      "en": "State Authority advancing access to justice, legal aid applications, and Lok Adalat conciliation across Rajasthan.",
+      "hi": "राजस्थान में न्याय तक पहुंच, विधिक सहायता आवेदन और लोक अदालत सुलह हेतु राज्य प्राधिकरण।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://rajasthan.nalsa.gov.in/",
+    "portalLabel": "rajasthan.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-14",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA. Confirm district desk contact details on the portal.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल। जिला डेस्क विवरण पोर्टल पर जांचें।"
+    }
+  },
+  {
+    "id": "hslsa-haryana",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Haryana",
+    "name": {
+      "en": "Haryana State Legal Services Authority (HALSA)",
+      "hi": "हरियाणा राज्य विधिक सेवा प्राधिकरण (HALSA)"
+    },
+    "scope": {
+      "en": "Coordinates legal aid services, Lok Adalats, and district legal services committees throughout Haryana.",
+      "hi": "हरियाणा भर में विधिक सहायता, लोक अदालत और जिला समितियों का समन्वय।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://haryana.nalsa.gov.in/",
+    "portalLabel": "haryana.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-22",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA. Confirm district desk hours and phone numbers directly.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल। जिला समय और नंबर सीधे जांचें।"
+    }
+  },
+  {
+    "id": "apslsa-andhra-pradesh",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Andhra Pradesh",
+    "name": {
+      "en": "Andhra Pradesh State Legal Services Authority (APSLSA)",
+      "hi": "आंध्र प्रदेश राज्य विधिक सेवा प्राधिकरण (APSLSA)"
+    },
+    "scope": {
+      "en": "Functions through the High Court Legal Services Committee and District Legal Services Authorities across Andhra Pradesh.",
+      "hi": "आंध्र प्रदेश में उच्च न्यायालय समिति और जिला विधिक सेवा प्राधिकरणों के माध्यम से कार्यरत।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://andhrapradesh.nalsa.gov.in/",
+    "portalLabel": "andhrapradesh.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-18",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल।"
+    }
+  },
+  {
+    "id": "tslsa-telangana",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Telangana",
+    "name": {
+      "en": "Telangana State Legal Services Authority (TSLSA)",
+      "hi": "तेलंगाना राज्य विधिक सेवा प्राधिकरण (TSLSA)"
+    },
+    "scope": {
+      "en": "Provides free legal aid services, legal awareness initiatives, and Lok Adalat referrals across Telangana.",
+      "hi": "तेलंगाना में निःशुल्क विधिक सेवाएं, विधिक जागरूकता और लोक अदालत संदर्भ।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://telangana.nalsa.gov.in/",
+    "portalLabel": "telangana.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-21",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल।"
+    }
+  },
+  {
+    "id": "hpslsa-himachal",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Himachal Pradesh",
+    "name": {
+      "en": "Himachal Pradesh State Legal Services Authority (HPSLSA)",
+      "hi": "हिमाचल प्रदेश राज्य विधिक सेवा प्राधिकरण (HPSLSA)"
+    },
+    "scope": {
+      "en": "Directory of panel lawyers, legal aid clinics, and district legal services across Himachal Pradesh.",
+      "hi": "हिमाचल प्रदेश में पैनल अधिवक्ता, विधिक सहायता क्लीनिक और जिला सेवाएं।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://himachalpradesh.nalsa.gov.in/",
+    "portalLabel": "himachalpradesh.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-21",
+    "verificationNote": {
+      "en": "Official portal verified via NALSA.",
+      "hi": "नालसा द्वारा सत्यापित आधिकारिक पोर्टल।"
+    }
+  },
+  {
+    "id": "mslsa-meghalaya",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Meghalaya",
+    "name": {
+      "en": "Meghalaya State Legal Services Authority (MSLSA)",
+      "hi": "मेघालय राज्य विधिक सेवा प्राधिकरण (MSLSA)"
+    },
+    "scope": {
+      "en": "Official state legal services authority listed in the NALSA Directory for Meghalaya.",
+      "hi": "मेघालय के लिए नालसा निर्देशिका में सूचीबद्ध आधिकारिक राज्य प्राधिकरण।"
+    },
+    "phone": "0364-2501051",
+    "phoneHref": "tel:+913642501051",
+    "email": "mslsa-meg[at]nic[dot]in",
+    "address": null,
+    "portalUrl": "https://meghalaya.nalsa.gov.in/",
+    "portalLabel": "meghalaya.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact number and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "maslsa-manipur",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Manipur",
+    "name": {
+      "en": "Manipur State Legal Services Authority (MASLSA)",
+      "hi": "मणिपुर राज्य विधिक सेवा प्राधिकरण (MASLSA)"
+    },
+    "scope": {
+      "en": "Official state legal services authority listed in the NALSA Directory for Manipur.",
+      "hi": "मणिपुर के लिए नालसा निर्देशिका में सूचीबद्ध आधिकारिक राज्य प्राधिकरण।"
+    },
+    "phone": "9436239666",
+    "phoneHref": "tel:+919436239666",
+    "email": "maslsa[dot]imphal[at]gmail[dot]com",
+    "address": null,
+    "portalUrl": "https://manipur.nalsa.gov.in/",
+    "portalLabel": "manipur.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact number and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "mslsa-mizoram",
+    "level": "SLSA",
+    "levelLabel": { "en": "SLSA", "hi": "एसएलएसए (राज्य)" },
+    "state": "Mizoram",
+    "name": {
+      "en": "Mizoram State Legal Services Authority (MSLSA)",
+      "hi": "मिज़ोरम राज्य विधिक सेवा प्राधिकरण (MSLSA)"
+    },
+    "scope": {
+      "en": "Official state legal services authority listed in the NALSA Directory for Mizoram.",
+      "hi": "मिज़ोरम के लिए नालसा निर्देशिका में सूचीबद्ध आधिकारिक राज्य प्राधिकरण।"
+    },
+    "phone": "0389-2336621",
+    "phoneHref": "tel:+913892336621",
+    "email": "slsamizoram[at]gmail[dot]com",
+    "address": null,
+    "portalUrl": "https://mizoram.nalsa.gov.in/",
+    "portalLabel": "mizoram.nalsa.gov.in",
+    "isSample": false,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Contact number and email verified from official NALSA Directory (December 2026).",
+      "hi": "आधिकारिक नालसा निर्देशिका (दिसंबर 2026) से सत्यापित संपर्क विवरण।"
+    }
+  },
+  {
+    "id": "tlsc-guide-sample",
+    "level": "TLSC",
+    "levelLabel": { "en": "TLSC", "hi": "टीएलएससी (तालुक)" },
+    "state": "All States",
+    "name": {
+      "en": "Taluk Legal Services Committee — Local Lookup",
+      "hi": "तालुक विधिक सेवा समिति — स्थानीय खोज"
+    },
+    "scope": {
+      "en": "Constituted under Section 11A of the 1987 Act for taluks, mandals, or groups of taluks to coordinate legal services and organize Lok Adalats locally.",
+      "hi": "अधिनियम 1987 की धारा 11क के अंतर्गत तालुक या मंडल स्तर पर विधिक सेवा समन्वय और लोक अदालत आयोजन हेतु समिति।"
+    },
+    "phone": "15100",
+    "phoneHref": "tel:15100",
+    "email": null,
+    "address": null,
+    "portalUrl": "https://nalsa.gov.in/directory/",
+    "portalLabel": "nalsa.gov.in/directory",
+    "isSample": true,
+    "lastVerified": "2026-12-16",
+    "verificationNote": {
+      "en": "Sample entry — verify details on official portal. Select your state via NALSA to locate the nearest taluk committee.",
+      "hi": "नमूना प्रविष्टि — आधिकारिक पोर्टल पर विवरण सत्यापित करें। निकटतम तालुक समिति खोजने हेतु नालसा पोर्टल देखें।"
+    }
+  }
+]
