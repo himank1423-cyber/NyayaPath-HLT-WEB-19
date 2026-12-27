@@ -1,12 +1,57 @@
-import { ExternalLink, Phone, ShieldCheck } from 'lucide-react'
+import { useState } from 'react'
+import { AlertCircle, CheckCircle2, ExternalLink, Phone, ShieldCheck } from 'lucide-react'
 import { BrandMark } from './BrandMark'
 import { i18n } from '../data/i18n'
 import statutes from '../data/statutes.json'
 
 const CURRENT_YEAR = new Date().getFullYear()
+const FEEDBACK_ENDPOINT = 'https://formsubmit.co/ajax/himank.1423@gmail.com'
 
 export function Footer({ lang }) {
   const t = i18n[lang]
+  const [feedbackStatus, setFeedbackStatus] = useState('idle') // 'idle' | 'sending' | 'sent' | 'error'
+  const [feedbackError, setFeedbackError] = useState('')
+
+  const handleFeedbackSubmit = async (event) => {
+    event.preventDefault()
+    const form = event.currentTarget
+    const formData = new FormData(form)
+    const kind = String(formData.get('feedbackType') || 'Suggestion')
+    const message = String(formData.get('feedbackMessage') || '').trim()
+    if (!message) return
+
+    setFeedbackStatus('sending')
+    setFeedbackError('')
+
+    try {
+      const response = await fetch(FEEDBACK_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          _subject: `NyayaPath Feedback: ${kind}`,
+          _template: 'table',
+          _captcha: 'false',
+          feedbackType: kind,
+          message,
+          language: lang === 'hi' ? 'Hindi' : 'English',
+        }),
+      })
+
+      const data = await response.json().catch(() => ({}))
+      if (!response.ok || data.success === 'false' || data.success === false) {
+        throw new Error(data.message || 'Submission failed')
+      }
+
+      form.reset()
+      setFeedbackStatus('sent')
+    } catch {
+      setFeedbackStatus('error')
+      setFeedbackError(t.footer.feedbackError)
+    }
+  }
 
   return (
     <footer className="no-print bg-canvas-alt border-t border-line mt-16">
@@ -103,54 +148,72 @@ export function Footer({ lang }) {
             <p className="text-[0.88rem] text-ink-muted leading-relaxed">
               {t.footer.feedbackIntro}
             </p>
-            <form
-              className="pt-2 space-y-3"
-              onSubmit={(event) => {
-                event.preventDefault()
-                const formData = new FormData(event.currentTarget)
-                const kind = formData.get('feedbackType')
-                const message = formData.get('feedbackMessage')
-                const issueUrl = new URL('https://github.com/himank1423-cyber/NyayaPath-HLT-WEB-19/issues/new')
-                issueUrl.searchParams.set('title', `Website feedback: ${kind}`)
-                issueUrl.searchParams.set('body', `Feedback type: ${kind}\n\n${message}`)
-                window.location.assign(issueUrl.toString())
-              }}
-            >
-              <label htmlFor="feedback-type" className="block text-[0.85rem] font-semibold text-ink">
-                {t.footer.feedbackTypeLabel}
-              </label>
-              <select
-                id="feedback-type"
-                name="feedbackType"
-                className="w-full sm:max-w-sm min-h-[44px] px-3 rounded-xl bg-canvas border border-line text-ink"
+            {feedbackStatus === 'sent' ? (
+              <div
+                role="status"
+                className="mt-3 rounded-xl bg-accent-soft border border-accent-line p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
               >
-                <option value="Suggestion">{t.footer.feedbackSuggestion}</option>
-                <option value="Problem">{t.footer.feedbackProblem}</option>
-                <option value="Correction">{t.footer.feedbackCorrection}</option>
-                <option value="Other">{t.footer.feedbackOther}</option>
-              </select>
-              <label htmlFor="feedback-message" className="block text-[0.85rem] font-semibold text-ink">
-                {t.footer.feedbackMessageLabel}
-              </label>
-              <textarea
-                id="feedback-message"
-                name="feedbackMessage"
-                required
-                maxLength={5000}
-                rows={4}
-                placeholder={t.footer.feedbackPlaceholder}
-                className="w-full rounded-xl px-3.5 py-3 bg-canvas border border-line text-ink placeholder:text-ink-subtle"
-              />
-              <p className="text-[0.8rem] text-ink-subtle leading-relaxed">
-                {t.footer.feedbackPrivacy}
-              </p>
-              <button
-                type="submit"
-                className="min-h-[44px] px-5 rounded-xl bg-accent hover:bg-accent-hover text-on-accent text-[0.9rem] font-semibold transition-colors"
-              >
-                {t.footer.feedbackSubmit}
-              </button>
-            </form>
+                <div className="inline-flex items-center gap-2.5 text-[0.92rem] font-medium text-accent">
+                  <CheckCircle2 className="w-5 h-5 shrink-0" aria-hidden="true" />
+                  <span>{t.footer.feedbackSuccess}</span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setFeedbackStatus('idle')}
+                  className="text-[0.84rem] font-semibold text-accent underline underline-offset-4 hover:text-accent-hover cursor-pointer self-start sm:self-auto"
+                >
+                  {t.footer.feedbackSendAnother}
+                </button>
+              </div>
+            ) : (
+              <form className="pt-2 space-y-3" onSubmit={handleFeedbackSubmit}>
+                <label htmlFor="feedback-type" className="block text-[0.85rem] font-semibold text-ink">
+                  {t.footer.feedbackTypeLabel}
+                </label>
+                <select
+                  id="feedback-type"
+                  name="feedbackType"
+                  disabled={feedbackStatus === 'sending'}
+                  className="w-full sm:max-w-sm min-h-[44px] px-3 rounded-xl bg-canvas border border-line text-ink disabled:opacity-60"
+                >
+                  <option value="Suggestion">{t.footer.feedbackSuggestion}</option>
+                  <option value="Problem">{t.footer.feedbackProblem}</option>
+                  <option value="Correction">{t.footer.feedbackCorrection}</option>
+                  <option value="Other">{t.footer.feedbackOther}</option>
+                </select>
+                <label htmlFor="feedback-message" className="block text-[0.85rem] font-semibold text-ink">
+                  {t.footer.feedbackMessageLabel}
+                </label>
+                <textarea
+                  id="feedback-message"
+                  name="feedbackMessage"
+                  required
+                  disabled={feedbackStatus === 'sending'}
+                  maxLength={5000}
+                  rows={4}
+                  placeholder={t.footer.feedbackPlaceholder}
+                  className="w-full rounded-xl px-3.5 py-3 bg-canvas border border-line text-ink placeholder:text-ink-subtle disabled:opacity-60"
+                />
+                <p className="text-[0.8rem] text-ink-subtle leading-relaxed">
+                  {t.footer.feedbackPrivacy}
+                </p>
+                {feedbackStatus === 'error' && feedbackError && (
+                  <p role="alert" className="inline-flex items-center gap-2 text-[0.85rem] text-caution font-medium">
+                    <AlertCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>{feedbackError}</span>
+                  </p>
+                )}
+                <div>
+                  <button
+                    type="submit"
+                    disabled={feedbackStatus === 'sending'}
+                    className="min-h-[44px] px-5 rounded-xl bg-accent hover:bg-accent-hover disabled:opacity-60 disabled:cursor-not-allowed text-on-accent text-[0.9rem] font-semibold transition-colors cursor-pointer"
+                  >
+                    {feedbackStatus === 'sending' ? t.footer.feedbackSending : t.footer.feedbackSubmit}
+                  </button>
+                </div>
+              </form>
+            )}
           </div>
         </section>
 
