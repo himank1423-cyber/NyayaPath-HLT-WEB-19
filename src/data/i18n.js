@@ -4,6 +4,7 @@ export const i18n = {
     noticeRibbon:
       'Navigation aid only — NyayaPath does not give legal advice or guarantee eligibility. Official Legal Services Authorities make all final decisions.',
     nav: {
+      home: 'Home',
       guide: 'Guide',
       districts: 'Districts',
       checklist: 'Checklist',
@@ -283,6 +284,17 @@ export const i18n = {
       cancel: 'Cancel',
     },
     footer: {
+      feedbackTitle: 'Share feedback',
+      feedbackIntro: 'Help improve NyayaPath. Your note opens as a draft GitHub issue; review it there and submit it when ready.',
+      feedbackTypeLabel: 'Feedback type',
+      feedbackSuggestion: 'Suggestion',
+      feedbackProblem: 'Problem',
+      feedbackCorrection: 'Correction',
+      feedbackOther: 'Other',
+      feedbackMessageLabel: 'Your feedback',
+      feedbackPlaceholder: 'Describe a suggestion, issue, or correction. Please do not include private case details.',
+      feedbackPrivacy: 'Your message is placed in a GitHub issue draft only after you continue. GitHub may ask you to sign in to submit it.',
+      feedbackSubmit: 'Continue to GitHub',
       colPortals: 'Official Portals',
       colLegal: 'Legal Basis & Corpus',
       colTeam: 'Team',
@@ -302,6 +314,7 @@ export const i18n = {
     noticeRibbon:
       'केवल नेविगेशन सहायता — न्यायपथ विधिक सलाह नहीं देता और न ही पात्रता की गारंटी देता है। अंतिम निर्णय आधिकारिक विधिक सेवा प्राधिकरणों का होता है।',
     nav: {
+      home: 'होम',
       guide: 'मार्गदर्शक',
       districts: 'जिले',
       checklist: 'सूची',
@@ -581,6 +594,17 @@ export const i18n = {
       cancel: 'रद्द करें',
     },
     footer: {
+      feedbackTitle: 'अपनी राय दें',
+      feedbackIntro: 'न्यायपथ को बेहतर बनाने में मदद करें। आपका संदेश GitHub पर एक ड्राफ्ट इश्यू के रूप में खुलेगा; वहां समीक्षा करके तैयार होने पर सबमिट करें।',
+      feedbackTypeLabel: 'राय का प्रकार',
+      feedbackSuggestion: 'सुझाव',
+      feedbackProblem: 'समस्या',
+      feedbackCorrection: 'सुधार',
+      feedbackOther: 'अन्य',
+      feedbackMessageLabel: 'आपकी राय',
+      feedbackPlaceholder: 'सुझाव, समस्या या सुधार लिखें। कृपया निजी मामले का विवरण शामिल न करें।',
+      feedbackPrivacy: 'आगे बढ़ने पर आपका संदेश GitHub इश्यू ड्राफ्ट में रखा जाएगा। सबमिट करने के लिए GitHub आपसे साइन इन करने को कह सकता है।',
+      feedbackSubmit: 'GitHub पर आगे बढ़ें',
       colPortals: 'आधिकारिक पोर्टल',
       colLegal: 'विधिक आधार व संग्रह',
       colTeam: 'टीम',
