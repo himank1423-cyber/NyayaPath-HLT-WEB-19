@@ -1,139 +1,66 @@
-import {
-  ClipboardCheck,
-  Building2,
-  FolderOpen,
-  Landmark,
-  ArrowRight,
-} from 'lucide-react';
-
-const ICON_MAP = {
-  eligibility: ClipboardCheck,
-  districts: Building2,
-  documents: FolderOpen,
-  'official-help': Landmark,
-};
-
-const ACCENT_STYLES = {
-  navy: {
-    bar: 'bg-[#173B66]',
-    iconWrap: 'bg-[#EBF0F6] text-[#173B66]',
-    step: 'text-[#173B66]',
-    cta: 'text-[#173B66]',
-    hoverBorder: 'hover:border-[#173B66]/55',
-  },
-  teal: {
-    bar: 'bg-[#287C78]',
-    iconWrap: 'bg-[#EBF4F3] text-[#1F6562]',
-    step: 'text-[#1F6562]',
-    cta: 'text-[#1F6562]',
-    hoverBorder: 'hover:border-[#287C78]/60',
-  },
-  saffron: {
-    bar: 'bg-[#D99A32]',
-    iconWrap: 'bg-[#FBF4E7] text-[#8F5F10]',
-    step: 'text-[#8F5F10]',
-    cta: 'text-[#8F5F10]',
-    hoverBorder: 'hover:border-[#D99A32]/75',
-  },
-  'gov-blue': {
-    bar: 'bg-[#174B7A]',
-    iconWrap: 'bg-[#EAF1F8] text-[#174B7A]',
-    step: 'text-[#174B7A]',
-    cta: 'text-[#174B7A]',
-    hoverBorder: 'hover:border-[#174B7A]/60',
-  },
-};
+import { ArrowRight } from 'lucide-react';
+import { Reveal } from './Reveal.jsx';
 
 export function ServicesSection({ t, onSelectPathway }) {
   return (
     <section
       id="services"
       aria-labelledby="services-heading"
-      className="bg-[#F7F5F0] py-16 sm:py-20 lg:py-24 border-b border-[#E3DDD1]"
+      className="bg-white py-14 sm:py-20 border-y border-[var(--np-border)]"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section header */}
-        <div className="max-w-2xl mb-12 lg:mb-14">
-          <div className="flex items-center gap-3 mb-3.5">
-            <span
-              className="w-7 h-[3px] bg-[#D99A32] shrink-0"
-              aria-hidden="true"
-            />
-            <p className="text-xs font-semibold uppercase tracking-[0.09em] text-[#173B66]">
-              {t.services.eyebrow}
-            </p>
+        <Reveal className="max-w-2xl mb-12">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[var(--np-bg-soft)] text-[var(--np-primary)] text-xs font-bold tracking-wide uppercase mb-3">
+            <span className="w-1.5 h-1.5 rounded-full bg-[var(--np-accent)]" aria-hidden="true" />
+            <span>{t.services.eyebrow}</span>
           </div>
           <h2
             id="services-heading"
-            className="text-[1.75rem] sm:text-[2.125rem] font-bold text-[#173B66] leading-[1.22] tracking-[-0.01em]"
+            className="text-[1.75rem] sm:text-[2.2rem] font-extrabold text-[var(--np-ink)] leading-[1.18] tracking-[-0.02em]"
           >
             {t.services.heading}
           </h2>
-          <p className="mt-3.5 text-base sm:text-[1.0625rem] text-[#4A5968] leading-[1.65]">
+          <p className="mt-3 text-base sm:text-[1.0625rem] text-[var(--np-muted)] leading-[1.6]">
             {t.services.subheading}
           </p>
-        </div>
+        </Reveal>
 
-        {/* Four distinct architectural pathway tiles */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
-          {t.services.items.map((item) => {
-            const Icon = ICON_MAP[item.id] ?? ClipboardCheck;
-            const style = ACCENT_STYLES[item.accent] ?? ACCENT_STYLES.navy;
+        {/* Clean 4-step calm journey grid with subtle connecting line on desktop */}
+        <div className="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div
+            aria-hidden="true"
+            className="hidden lg:block absolute top-11 left-12 right-12 h-[2px] bg-gradient-to-r from-[var(--np-primary-soft)] via-[var(--np-border)] to-[var(--np-accent-soft)] pointer-events-none"
+          />
 
-            return (
-              <div
-                key={item.id}
-                id={item.id === 'districts' ? 'district-offices' : undefined}
-                className="flex"
+          {t.services.items.map((item, idx) => (
+            <Reveal key={item.id} delay={idx * 90} className="flex">
+              <button
+                type="button"
+                onClick={() => onSelectPathway(item.id)}
+                className="group relative flex flex-col text-left w-full rounded-2xl bg-[var(--np-bg)] hover:bg-white border border-[var(--np-border)] hover:border-[var(--np-primary)]/40 p-6 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_36px_-18px_rgba(19,46,99,0.2)] cursor-pointer"
               >
-                <button
-                  type="button"
-                  onClick={() => onSelectPathway(item.id)}
-                  className={`group relative flex flex-col justify-between text-left w-full bg-white border border-[#DDD7CB] ${style.hoverBorder} rounded-md overflow-hidden transition-colors cursor-pointer`}
-                >
-                  {/* Distinct palette top bar */}
-                  <span
-                    className={`block h-1.5 w-full ${style.bar}`}
+                <span className="relative z-10 inline-flex items-center justify-center w-11 h-11 rounded-full bg-white border-2 border-[var(--np-primary)]/25 text-[var(--np-primary)] font-extrabold text-sm tabular-nums shadow-xs transition-all duration-300 group-hover:bg-[var(--np-primary)] group-hover:text-white group-hover:border-[var(--np-primary)] group-hover:scale-110">
+                  {item.step}
+                </span>
+
+                <h3 className="mt-5 text-[1.125rem] font-bold text-[var(--np-ink)] leading-[1.3] group-hover:text-[var(--np-primary)] transition-colors">
+                  {item.title}
+                </h3>
+
+                <p className="mt-2 mb-5 text-[0.9rem] text-[var(--np-muted)] leading-[1.6] flex-1">
+                  {item.description}
+                </p>
+
+                <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-[var(--np-primary)]">
+                  <span>{t.services.viewPathway}</span>
+                  <ArrowRight
+                    className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1.5"
                     aria-hidden="true"
                   />
-
-                  <div className="p-6 sm:p-8 flex flex-col flex-1 w-full">
-                    <div className="flex items-start justify-between gap-4">
-                      <span
-                        className={`inline-flex items-center justify-center w-12 h-12 rounded-md shrink-0 ${style.iconWrap}`}
-                      >
-                        <Icon className="w-6 h-6" strokeWidth={1.9} aria-hidden="true" />
-                      </span>
-                      <span
-                        className={`text-xs font-bold tracking-[0.08em] tabular-nums ${style.step} opacity-80`}
-                        aria-hidden="true"
-                      >
-                        {item.step}
-                      </span>
-                    </div>
-
-                    <h3 className="mt-6 text-[1.25rem] sm:text-[1.3125rem] font-bold text-[#173B66] leading-[1.3]">
-                      {item.title}
-                    </h3>
-
-                    <p className="mt-2.5 mb-6 text-[0.96875rem] text-[#4A5968] leading-[1.65] max-w-[46ch] flex-1">
-                      {item.description}
-                    </p>
-
-                    <span
-                      className={`mt-auto pt-4 border-t border-[#EEEAE2] w-full inline-flex items-center gap-2 text-[0.9375rem] font-semibold ${style.cta}`}
-                    >
-                      <span>{t.services.viewPathway}</span>
-                      <ArrowRight
-                        className="w-4 h-4 transition-transform group-hover:translate-x-1"
-                        aria-hidden="true"
-                      />
-                    </span>
-                  </div>
-                </button>
-              </div>
-            );
-          })}
+                </span>
+              </button>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>

@@ -9,51 +9,75 @@ export const OFFICIAL_URLS = {
 
 export const content = {
   en: {
-    metaTitle: 'NyayaPath — Simple Guide to Free Legal Help in Madhya Pradesh',
+    metaTitle: 'NyayaPath — Know your rights. Find the right help.',
     skipToContent: 'Skip to main content',
     brand: {
       name: 'NyayaPath',
       sub: 'Legal Help Guide · MP',
     },
     noticeBar: {
-      text: 'This is a free guide for Madhya Pradesh — NOT a government website.',
+      text: 'Free independent guide for Madhya Pradesh — NOT a government website.',
       helplinePrefix: 'Free Helpline:',
     },
     nav: {
       label: 'Main menu',
       home: 'Home',
-      explore: 'Get Legal Help',
-      districts: 'Find Your District Office',
-      knowledge: 'Know Your Rights',
-      about: 'About',
+      explore: 'Legal Aid',
+      districts: 'District Find',
+      knowledge: 'Knowledge Centre',
+      about: 'Contact',
       openMenu: 'Open menu',
       closeMenu: 'Close menu',
       langToggleLabel: 'Choose language',
-      langEn: 'English',
-      langHi: 'हिन्दी',
+      langEn: 'EN',
+      langHi: 'HI',
     },
     hero: {
-      eyebrow: 'Madhya Pradesh · Simple Legal Help Guide',
-      headline: 'Legal help starts with knowing where to go.',
+      eyebrow: 'Madhya Pradesh · Free Legal Guide',
+      headlineLine1: 'Know your rights.',
+      headlineLine2: 'Find the right help.',
+      headline: 'Know your rights. Find the right help.',
       supporting:
-        'Check if you may get free legal help, see what papers to carry, and find the right office in your district.',
-      primaryCta: 'Get Legal Help',
-      secondaryCta: 'Find Your District Office',
+        'Legal support for every citizen — simple, accessible, and trustworthy.',
+      primaryCta: 'Find Legal Help',
+      secondaryCta: 'Find District Office',
       privacyNote: 'No login needed · Free general guide only',
       imageAlt:
-        'Real photograph of an Indian High Court sandstone building and green courtyard.',
+        'Smiling young Indian citizen standing in warm sunlight with an Indian sandstone courthouse softly visible behind.',
     },
+    quickActions: [
+      {
+        id: 'eligibility',
+        title: 'Check Legal Aid Eligibility',
+        shortDesc: 'See if you qualify in 2 minutes',
+      },
+      {
+        id: 'districts',
+        title: 'Find Your District Office',
+        shortDesc: 'All 55 MP districts directory',
+      },
+      {
+        id: 'documents',
+        title: 'Prepare Your Documents',
+        shortDesc: 'Simple printable checklist',
+      },
+      {
+        id: 'official-help',
+        title: 'Get Official Help',
+        shortDesc: 'Free helpline 15100 & portals',
+      },
+    ],
     services: {
-      eyebrow: 'Start Here',
-      heading: 'Four simple steps to find legal help',
-      subheading: 'Pick what you need help with today.',
-      viewPathway: 'Start now',
+      eyebrow: 'How It Works',
+      heading: 'Four simple steps to legal help',
+      subheading: 'Pick what you need help with today — calm, clear, and easy to follow.',
+      viewPathway: 'Open guide',
       items: [
         {
           id: 'eligibility',
           accent: 'navy',
           step: '01',
-          title: 'Check If You Can Get Free Help',
+          title: 'Check Legal Aid Eligibility',
           description:
             'Answer a few easy questions to see if the law may cover you for free legal help.',
         },
@@ -69,7 +93,7 @@ export const content = {
           id: 'documents',
           accent: 'saffron',
           step: '03',
-          title: 'Documents You May Need',
+          title: 'Prepare Your Documents',
           description:
             'Get a simple checklist of papers to keep ready before you visit an office. Save or print it.',
         },
@@ -77,7 +101,7 @@ export const content = {
           id: 'official-help',
           accent: 'gov-blue',
           step: '04',
-          title: 'Contact Official Help',
+          title: 'Get Official Help',
           description:
             'Call helpline 15100, apply online, or visit official government legal-help portals.',
         },
@@ -143,57 +167,81 @@ export const content = {
       disclaimerText:
         'NyayaPath is an independent guide, not a government office or law firm. It gives general information only. The official Legal Services Authority makes the final decision on free legal help.',
       photoCredit:
-        'Photos: Allahabad High Court (Wikimedia Commons, CC0) · Supreme Court of India grounds by Pinakpani (Wikimedia Commons, CC BY-SA 4.0).',
+        'Courthouse grounds photo: Pinakpani (Wikimedia Commons, CC BY-SA 4.0).',
       bottomLeft: 'NyayaPath · Free Legal Help Guide',
       bottomRight: 'Madhya Pradesh, India',
     },
   },
   hi: {
-    metaTitle: 'न्यायपथ — मध्य प्रदेश में मुफ़्त कानूनी मदद की सरल जानकारी',
+    metaTitle: 'न्यायपथ — अपने अधिकार जानें। सही मदद पाएँ।',
     skipToContent: 'सीधे मुख्य जानकारी पर जाएँ',
     brand: {
       name: 'न्यायपथ',
       sub: 'कानूनी मदद मार्गदर्शिका · म.प्र.',
     },
     noticeBar: {
-      text: 'यह मध्य प्रदेश के लिए एक मुफ़्त मार्गदर्शिका है — यह सरकारी वेबसाइट नहीं है।',
+      text: 'मध्य प्रदेश के लिए मुफ़्त स्वतंत्र गाइड — यह सरकारी वेबसाइट नहीं है।',
       helplinePrefix: 'मुफ़्त हेल्पलाइन:',
     },
     nav: {
       label: 'मुख्य मेनू',
       home: 'होम',
-      explore: 'कानूनी मदद लें',
-      districts: 'जिला कार्यालय खोजें',
-      knowledge: 'अपने अधिकार जानें',
-      about: 'हमारे बारे में',
+      explore: 'कानूनी मदद',
+      districts: 'जिला खोजें',
+      knowledge: 'अधिकार जानें',
+      about: 'संपर्क',
       openMenu: 'मेनू खोलें',
       closeMenu: 'मेनू बंद करें',
       langToggleLabel: 'भाषा चुनें',
-      langEn: 'English',
-      langHi: 'हिन्दी',
+      langEn: 'EN',
+      langHi: 'HI',
     },
     hero: {
       eyebrow: 'मध्य प्रदेश · सरल कानूनी मदद गाइड',
-      headline: 'कानूनी मदद की शुरुआत यह जानने से होती है कि कहाँ जाएँ।',
+      headlineLine1: 'अपने अधिकार जानें।',
+      headlineLine2: 'सही मदद पाएँ।',
+      headline: 'अपने अधिकार जानें। सही मदद पाएँ।',
       supporting:
-        'जांचें कि क्या आपको मुफ़्त कानूनी मदद मिल सकती है, ज़रूरी कागज़ों की सूची देखें और अपने जिले का सही दफ़्तर खोजें।',
-      primaryCta: 'कानूनी मदद लें',
-      secondaryCta: 'जिला कार्यालय खोजें',
+        'हर नागरिक के लिए कानूनी जानकारी — सरल, सुलभ और भरोसेमंद।',
+      primaryCta: 'कानूनी मदद पाएँ',
+      secondaryCta: 'जिला दफ़्तर खोजें',
       privacyNote: 'लॉगिन की ज़रूरत नहीं · केवल सामान्य जानकारी',
       imageAlt:
-        'एक भारतीय हाई कोर्ट के बलुआ पत्थर के भवन और हरे-भरे आंगन की असली तस्वीर।',
+        'हल्की धूप में मुस्कुराती हुई भारतीय महिला, पीछे न्यायालय भवन की धुंधली झलक।',
     },
+    quickActions: [
+      {
+        id: 'eligibility',
+        title: 'मुफ़्त कानूनी मदद की पात्रता जांचें',
+        shortDesc: '2 मिनट में सरल जांच',
+      },
+      {
+        id: 'districts',
+        title: 'अपना जिला कार्यालय खोजें',
+        shortDesc: 'म.प्र. के सभी 55 जिले',
+      },
+      {
+        id: 'documents',
+        title: 'अपने कागज़ तैयार करें',
+        shortDesc: 'प्रिंट करने योग्य आसान सूची',
+      },
+      {
+        id: 'official-help',
+        title: 'आधिकारिक मदद पाएँ',
+        shortDesc: 'मुफ़्त हेल्पलाइन 15100',
+      },
+    ],
     services: {
       eyebrow: 'यहाँ से शुरू करें',
       heading: 'कानूनी मदद पाने के चार आसान कदम',
       subheading: 'आज आपको जिस मदद की ज़रूरत है, उस पर क्लिक करें।',
-      viewPathway: 'शुरू करें',
+      viewPathway: 'गाइड खोलें',
       items: [
         {
           id: 'eligibility',
           accent: 'navy',
           step: '01',
-          title: 'जांचें: क्या मुफ़्त मदद मिल सकती है?',
+          title: 'मुफ़्त मदद की पात्रता जांचें',
           description:
             'कुछ आसान सवालों के जवाब दें और देखें कि कानून के तहत आपको मुफ़्त मदद मिल सकती है या नहीं।',
         },
@@ -209,7 +257,7 @@ export const content = {
           id: 'documents',
           accent: 'saffron',
           step: '03',
-          title: 'कौन-से कागज़ चाहिए?',
+          title: 'अपने कागज़ तैयार करें',
           description:
             'दफ़्तर जाने से पहले ज़रूरी कागज़ों की आसान सूची देखें। इसे सहेजें या प्रिंट करें।',
         },
@@ -217,7 +265,7 @@ export const content = {
           id: 'official-help',
           accent: 'gov-blue',
           step: '04',
-          title: 'सरकारी मदद से संपर्क करें',
+          title: 'आधिकारिक मदद पाएँ',
           description:
             'हेल्पलाइन 15100 पर कॉल करें, ऑनलाइन आवेदन करें या आधिकारिक वेबसाइट खोलें।',
         },
@@ -283,7 +331,7 @@ export const content = {
       disclaimerText:
         'न्यायपथ एक स्वतंत्र मार्गदर्शिका है, यह कोई सरकारी दफ़्तर या लॉ फ़र्म नहीं है। यह केवल सामान्य जानकारी देता है। मुफ़्त कानूनी मदद का अंतिम फ़ैसला आधिकारिक विधिक सेवा प्राधिकरण करता है।',
       photoCredit:
-        'तस्वीरें: इलाहाबाद हाई कोर्ट (Wikimedia Commons, CC0) · सुप्रीम कोर्ट परिसर — Pinakpani (Wikimedia Commons, CC BY-SA 4.0)।',
+        'सुप्रीम कोर्ट परिसर तस्वीर: Pinakpani (Wikimedia Commons, CC BY-SA 4.0)।',
       bottomLeft: 'न्यायपथ · मुफ़्त कानूनी मदद गाइड',
       bottomRight: 'मध्य प्रदेश, भारत',
     },

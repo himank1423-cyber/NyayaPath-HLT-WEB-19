@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import {
   Phone,
   Copy,
@@ -107,27 +107,27 @@ export function OfficialHelpPage({ lang, onNavigate }) {
 
       <JourneyBar currentRoute="official-help" lang={lang} onNavigate={onNavigate} />
 
-      <div className="bg-[#F7F5F0] py-10 sm:py-14">
+      <div className="bg-[var(--np-bg)] py-10 sm:py-14 pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           {/* Top 2 focal cards: 15100 + Online Application */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {/* NALSA 15100 */}
-            <div className="bg-[#173B66] text-white rounded-md p-7 sm:p-8 border-t-4 border-[#D99A32] flex flex-col justify-between">
+            <div className="bg-[var(--np-primary-deep)] text-white rounded-2xl p-7 sm:p-8 border-t-4 border-[var(--np-accent)] shadow-[0_18px_40px_-22px_rgba(23,59,67,0.35)] flex flex-col justify-between">
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.1em] text-[#F4D086]">
+                <p className="text-xs font-bold uppercase tracking-[0.1em] text-[var(--np-blob-2)]">
                   {isHi ? officialData.helpline.labelHi : officialData.helpline.label}
                 </p>
                 <p className="mt-2 text-[3.5rem] font-bold leading-none tabular-nums tracking-wide">
                   {officialData.helpline.number}
                 </p>
-                <p className="mt-4 text-sm text-[#DCE5EF] leading-relaxed">
+                <p className="mt-4 text-sm text-[var(--np-border)] leading-relaxed">
                   {isHi ? officialData.helpline.noteHi : officialData.helpline.note}
                 </p>
               </div>
               <div className="mt-6 flex flex-wrap gap-3">
                 <a
                   href={officialData.helpline.telHref}
-                  className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md bg-white text-[#173B66] font-semibold text-sm hover:bg-[#F7F5F0] transition-colors"
+                  className="btn-shine inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-2.5 rounded-full bg-[var(--np-primary)] text-white font-semibold text-sm hover:bg-[var(--np-primary-hover)] transition-colors"
                 >
                   <Phone className="w-4 h-4" aria-hidden="true" />
                   <span>{isHi ? '15100 पर कॉल करें' : 'Call 15100'}</span>
@@ -135,11 +135,11 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                 <button
                   type="button"
                   onClick={handleCopy}
-                  className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md border border-white/60 text-white font-semibold text-sm hover:bg-white/15 transition-colors cursor-pointer"
+                  className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-full border border-white/55 text-white font-semibold text-sm hover:bg-white/15 transition-colors cursor-pointer"
                 >
                   {copied ? (
                     <>
-                      <Check className="w-4 h-4 text-[#7EC4BF]" aria-hidden="true" />
+                      <Check className="w-4 h-4 text-[var(--np-blob-1)]" aria-hidden="true" />
                       <span>{isHi ? '15100 कॉपी हो गया' : 'Copied 15100'}</span>
                     </>
                   ) : (
@@ -153,20 +153,20 @@ export function OfficialHelpPage({ lang, onNavigate }) {
             </div>
 
             {/* Official Online Application */}
-            <div className="bg-white rounded-md border border-[#DDD7CB] border-t-4 border-t-[#287C78] p-7 sm:p-8 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl border border-[var(--np-border)] border-t-4 border-t-[var(--np-primary)] shadow-[0_12px_32px_-20px_rgba(23,59,67,0.16)] p-7 sm:p-8 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between gap-3">
-                  <p className="text-xs font-bold uppercase tracking-[0.1em] text-[#1F6562]">
+                  <p className="text-xs font-bold uppercase tracking-[0.1em] text-[var(--np-teal)]">
                     {isHi ? 'आधिकारिक ऑनलाइन आवेदन' : 'Official Online Application'}
                   </p>
                   <VerificationBadge status="Verified" lang={lang} />
                 </div>
-                <h2 className="mt-3 text-2xl font-bold text-[#173B66] leading-snug">
+                <h2 className="mt-3 text-2xl font-bold text-[var(--np-primary-deep)] leading-snug">
                   {isHi
                     ? 'ऑनलाइन अर्ज़ी दें (NALSA LSMS)'
                     : 'Apply Online for Free Legal Help'}
                 </h2>
-                <p className="mt-3 text-[0.9375rem] text-[#4A5968] leading-relaxed">
+                <p className="mt-3 text-[0.9375rem] text-[var(--np-muted)] leading-relaxed">
                   {isHi
                     ? 'यह सरकारी वेबसाइट सीधे MPSLSA से जुड़ी है। यहाँ आप मुफ़्त कानूनी मदद के लिए अर्ज़ी डाल सकते हैं और उसकी स्थिति देख सकते हैं।'
                     : 'This is the official government website linked from MPSLSA. You can fill a free legal-help form and check your application status here.'}
@@ -178,7 +178,7 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                     href={applyPortal.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md bg-[#287C78] text-white font-semibold text-sm hover:bg-[#1F6562] transition-colors"
+                    className="btn-shine inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-2.5 rounded-full bg-[var(--np-primary)] text-white font-semibold text-sm hover:bg-[var(--np-primary-hover)] transition-colors"
                   >
                     <span>{isHi ? 'ऑनलाइन आवेदन खोलें' : 'Open Application Form'}</span>
                     <ExternalLink className="w-4 h-4" aria-hidden="true" />
@@ -189,7 +189,7 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                     href={lsamsHome.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md border border-[#173B66]/35 text-[#173B66] font-semibold text-sm hover:bg-[#F7F5F0] transition-colors"
+                    className="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-2.5 rounded-full border border-[var(--np-primary)]/35 text-[var(--np-primary)] font-semibold text-sm hover:bg-[var(--np-bg-soft)]/60 transition-colors"
                   >
                     <span>{isHi ? 'आवेदन स्थिति / LSMS होम' : 'Track Status / LSMS Home'}</span>
                     <ExternalLink className="w-4 h-4" aria-hidden="true" />
@@ -200,13 +200,13 @@ export function OfficialHelpPage({ lang, onNavigate }) {
           </div>
 
           {/* MPSLSA Headquarters */}
-          <section className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-8">
+          <section className="bg-white rounded-2xl border border-[var(--np-border)] shadow-[0_12px_32px_-20px_rgba(23,59,67,0.14)] p-6 sm:p-8">
             <div className="flex flex-wrap items-start justify-between gap-3 mb-5">
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.08em] text-[#173B66]">
+                <p className="text-xs font-bold uppercase tracking-[0.08em] text-[var(--np-primary-deep)]">
                   {isHi ? 'राज्य मुख्यालय' : 'State Headquarters'}
                 </p>
-                <h2 className="mt-1 text-xl font-bold text-[#173B66]">
+                <h2 className="mt-1 text-xl font-bold text-[var(--np-primary-deep)]">
                   {isHi ? officialData.mpslsaHq.nameHi : officialData.mpslsaHq.name}
                 </h2>
               </div>
@@ -215,20 +215,20 @@ export function OfficialHelpPage({ lang, onNavigate }) {
 
             <dl className="grid grid-cols-1 md:grid-cols-3 gap-5 text-sm">
               <div className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-[#D99A32] shrink-0 mt-1" aria-hidden="true" />
+                <MapPin className="w-4 h-4 text-[var(--np-accent)] shrink-0 mt-1" aria-hidden="true" />
                 <div>
-                  <dt className="text-xs font-bold uppercase tracking-wider text-[#4A5968]">
+                  <dt className="text-xs font-bold uppercase tracking-wider text-[var(--np-muted)]">
                     {isHi ? 'पता' : 'Address'}
                   </dt>
-                  <dd className="mt-0.5 text-[#1F2933] leading-relaxed">
+                  <dd className="mt-0.5 text-[var(--np-ink)] leading-relaxed">
                     {officialData.mpslsaHq.address}
                   </dd>
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 text-[#287C78] shrink-0 mt-1" aria-hidden="true" />
+                <Phone className="w-4 h-4 text-[var(--np-teal)] shrink-0 mt-1" aria-hidden="true" />
                 <div>
-                  <dt className="text-xs font-bold uppercase tracking-wider text-[#4A5968]">
+                  <dt className="text-xs font-bold uppercase tracking-wider text-[var(--np-muted)]">
                     {isHi ? 'फ़ोन नंबर' : 'Telephone'}
                   </dt>
                   <dd className="mt-0.5 space-y-0.5 tabular-nums">
@@ -236,7 +236,7 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                       <a
                         key={ph}
                         href={`tel:${ph.replace(/[^0-9]/g, '')}`}
-                        className="block font-semibold text-[#174B7A] hover:underline"
+                        className="block font-semibold text-[var(--np-primary)] hover:underline"
                       >
                         {ph}
                       </a>
@@ -245,21 +245,21 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
-                <Mail className="w-4 h-4 text-[#174B7A] shrink-0 mt-1" aria-hidden="true" />
+                <Mail className="w-4 h-4 text-[var(--np-primary)] shrink-0 mt-1" aria-hidden="true" />
                 <div className="min-w-0">
-                  <dt className="text-xs font-bold uppercase tracking-wider text-[#4A5968]">
+                  <dt className="text-xs font-bold uppercase tracking-wider text-[var(--np-muted)]">
                     {isHi ? 'आधिकारिक ईमेल' : 'Official Emails'}
                   </dt>
                   <dd className="mt-0.5 space-y-1 break-all">
                     <a
                       href={`mailto:${officialData.mpslsaHq.email}`}
-                      className="block font-semibold text-[#174B7A] hover:underline"
+                      className="block font-semibold text-[var(--np-primary)] hover:underline"
                     >
                       {officialData.mpslsaHq.email}
                     </a>
                     <a
                       href={`mailto:${officialData.mpslsaHq.grievanceEmail}`}
-                      className="block text-xs text-[#4A5968] hover:underline"
+                      className="block text-xs text-[var(--np-muted)] hover:underline"
                     >
                       {isHi ? 'शिकायत:' : 'Grievance:'} {officialData.mpslsaHq.grievanceEmail}
                     </a>
@@ -267,7 +267,7 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                 </div>
               </div>
             </dl>
-            <p className="mt-4 text-xs text-[#4A5968]">
+            <p className="mt-4 text-xs text-[var(--np-muted)]">
               {isHi
                 ? `सदस्य सचिव (MPSLSA निर्देशिका के अनुसार): ${officialData.mpslsaHq.memberSecretary} · अंतिम जांच: ${officialData.mpslsaHq.lastCheckedDate}`
                 : `Member Secretary (per MPSLSA Directory): ${officialData.mpslsaHq.memberSecretary} · Last checked: ${officialData.mpslsaHq.lastCheckedDate}`}
@@ -275,8 +275,8 @@ export function OfficialHelpPage({ lang, onNavigate }) {
           </section>
 
           {/* How to approach */}
-          <section className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-8">
-            <h2 className="text-xl font-bold text-[#173B66] mb-5">
+          <section className="bg-white rounded-2xl border border-[var(--np-border)] shadow-[0_12px_32px_-20px_rgba(23,59,67,0.14)] p-6 sm:p-8">
+            <h2 className="text-xl font-bold text-[var(--np-primary-deep)] mb-5">
               {isHi
                 ? 'सरकारी दफ़्तर में कैसे मदद लें (4 आसान कदम)'
                 : 'How to get official help (4 easy steps)'}
@@ -287,16 +287,16 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                 return (
                   <div
                     key={s.title}
-                    className="p-5 rounded-md bg-[#FAF9F6] border border-[#E3DDD1] flex items-start gap-3.5"
+                    className="p-5 rounded-md bg-[var(--np-bg)] border border-[var(--np-border)] flex items-start gap-3.5"
                   >
-                    <span className="inline-flex items-center justify-center w-10 h-10 rounded-md bg-[#EBF0F6] text-[#173B66] shrink-0">
+                    <span className="inline-flex items-center justify-center w-10 h-10 rounded-md bg-[var(--np-primary-soft)] text-[var(--np-primary-deep)] shrink-0">
                       <Icon className="w-5 h-5" aria-hidden="true" />
                     </span>
                     <div>
-                      <h3 className="font-bold text-[#173B66] text-[0.96875rem]">
+                      <h3 className="font-bold text-[var(--np-primary-deep)] text-[0.96875rem]">
                         {s.title}
                       </h3>
-                      <p className="mt-1 text-sm text-[#4A5968] leading-relaxed">
+                      <p className="mt-1 text-sm text-[var(--np-muted)] leading-relaxed">
                         {s.text}
                       </p>
                     </div>
@@ -304,8 +304,8 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                 );
               })}
             </div>
-            <p className="mt-5 p-3.5 rounded-md bg-[#FBF4E7] border border-[#EED29E] flex items-start gap-2 text-xs text-[#364452]">
-              <AlertCircle className="w-4 h-4 text-[#8F5F10] shrink-0 mt-0.5" aria-hidden="true" />
+            <p className="mt-5 p-3.5 rounded-md bg-[var(--np-accent-soft)] border border-[var(--np-border)] flex items-start gap-2 text-xs text-[var(--np-ink)]">
+              <AlertCircle className="w-4 h-4 text-[var(--np-accent-ink)] shrink-0 mt-0.5" aria-hidden="true" />
               <span>
                 {isHi
                   ? 'न्यायपथ यह गारंटी नहीं देता कि फ़ोन कब उठेगा या केस का फ़ैसला क्या होगा। अंतिम निर्णय केवल सरकारी विधिक सेवा प्राधिकरण करता है।'
@@ -315,20 +315,20 @@ export function OfficialHelpPage({ lang, onNavigate }) {
           </section>
 
           {/* All verified official links table */}
-          <section className="bg-white rounded-md border border-[#DDD7CB] overflow-hidden">
+          <section className="bg-white rounded-2xl border border-[var(--np-border)] shadow-[0_12px_32px_-20px_rgba(23,59,67,0.14)] overflow-hidden">
             <div className="p-6 sm:p-8 pb-4">
-              <h2 className="text-xl font-bold text-[#173B66]">
+              <h2 className="text-xl font-bold text-[var(--np-primary-deep)]">
                 {isHi
                   ? 'सत्यापित आधिकारिक वेबसाइटें एवं स्रोत'
                   : 'Verified official websites & URL check log'}
               </h2>
-              <p className="mt-1 text-sm text-[#4A5968]">
+              <p className="mt-1 text-sm text-[var(--np-muted)]">
                 {isHi
                   ? `अंतिम जांच दिनांक: ${officialData.lastCheckedDate}`
                   : `Last checked: ${officialData.lastCheckedDate}`}
               </p>
             </div>
-            <div className="divide-y divide-[#ECE8DF]">
+            <div className="divide-y divide-[var(--np-bg-soft)]">
               {officialData.portals.map((p) => (
                 <div
                   key={p.id}
@@ -339,12 +339,12 @@ export function OfficialHelpPage({ lang, onNavigate }) {
                       href={p.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 font-bold text-[#174B7A] hover:underline break-words"
+                      className="inline-flex items-center gap-1.5 font-bold text-[var(--np-primary)] hover:underline break-words"
                     >
                       <span>{isHi ? p.titleHi : p.title}</span>
                       <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
                     </a>
-                    <p className="text-xs sm:text-sm text-[#4A5968] mt-0.5">
+                    <p className="text-xs sm:text-sm text-[var(--np-muted)] mt-0.5">
                       {isHi ? p.descriptionHi : p.description}
                     </p>
                   </div>

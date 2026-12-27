@@ -1,4 +1,4 @@
-import { CheckCircle2, AlertCircle } from 'lucide-react';
+﻿import { CheckCircle2, AlertCircle } from 'lucide-react';
 
 export function VerificationBadge({ status, lang }) {
   const s = (status || '').toLowerCase();
@@ -19,8 +19,8 @@ export function VerificationBadge({ status, lang }) {
     <span
       className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border ${
         isVerified
-          ? 'bg-[#EBF4F3] text-[#1F6562] border-[#BDD9D6]'
-          : 'bg-[#FBF4E7] text-[#8F5F10] border-[#EED29E]'
+          ? 'bg-[var(--np-teal-soft)] text-[var(--np-teal)] border-[var(--np-border)]'
+          : 'bg-[var(--np-accent-soft)] text-[var(--np-accent-ink)] border-[var(--np-border)]'
       }`}
     >
       {isVerified ? (

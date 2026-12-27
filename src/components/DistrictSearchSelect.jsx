@@ -1,4 +1,4 @@
-import { useState, useRef, useEffect, useMemo } from 'react';
+﻿import { useState, useRef, useEffect, useMemo } from 'react';
 import { Search, ChevronDown, X, MapPin } from 'lucide-react';
 
 export function DistrictSearchSelect({
@@ -88,7 +88,7 @@ export function DistrictSearchSelect({
       {label && (
         <label
           htmlFor={id}
-          className="block text-sm font-bold text-[#173B66] mb-2"
+          className="block text-sm font-bold text-[var(--np-primary-deep)] mb-2"
         >
           {label}
         </label>
@@ -96,7 +96,7 @@ export function DistrictSearchSelect({
 
       <div className="relative flex items-center">
         <Search
-          className="w-4 h-4 text-[#4A5968] absolute left-3.5 pointer-events-none"
+          className="w-4 h-4 text-[var(--np-muted)] absolute left-3.5 pointer-events-none"
           aria-hidden="true"
         />
         <input
@@ -124,7 +124,7 @@ export function DistrictSearchSelect({
             if (!open) setOpen(true);
           }}
           onKeyDown={handleKeyDown}
-          className="w-full min-h-[50px] pl-10 pr-16 py-2.5 rounded-md border-[1.5px] border-[#C7C0B2] bg-white text-[#1F2933] placeholder:text-[#6B7785] text-[0.96875rem] focus:border-[#173B66] transition-colors"
+          className="w-full min-h-[50px] pl-10 pr-16 py-2.5 rounded-xl border-[1.5px] border-[var(--np-border)] bg-white text-[var(--np-ink)] placeholder:text-[var(--np-muted)] text-[0.96875rem] focus:border-[var(--np-primary)] transition-colors"
         />
 
         <div className="absolute right-2 flex items-center gap-1">
@@ -133,7 +133,7 @@ export function DistrictSearchSelect({
               type="button"
               onClick={clearSelection}
               aria-label={lang === 'hi' ? 'जिला चयन हटाएँ' : 'Clear selected district'}
-              className="p-1.5 rounded text-[#4A5968] hover:text-[#173B66] hover:bg-[#F7F5F0] cursor-pointer"
+              className="p-1.5 rounded text-[var(--np-muted)] hover:text-[var(--np-primary-deep)] hover:bg-[var(--np-bg)] cursor-pointer"
             >
               <X className="w-4 h-4" aria-hidden="true" />
             </button>
@@ -142,7 +142,7 @@ export function DistrictSearchSelect({
             type="button"
             onClick={() => setOpen((o) => !o)}
             aria-label={lang === 'hi' ? 'जिला सूची खोलें' : 'Toggle district list'}
-            className="p-1.5 rounded text-[#4A5968] hover:text-[#173B66] hover:bg-[#F7F5F0] cursor-pointer"
+            className="p-1.5 rounded text-[var(--np-muted)] hover:text-[var(--np-primary-deep)] hover:bg-[var(--np-bg)] cursor-pointer"
           >
             <ChevronDown
               className={`w-4 h-4 transition-transform ${open ? 'rotate-180' : ''}`}
@@ -156,15 +156,15 @@ export function DistrictSearchSelect({
         <ul
           id={`${id}-listbox`}
           role="listbox"
-          className="absolute z-30 mt-1.5 w-full max-h-72 overflow-y-auto rounded-md border border-[#C7C0B2] bg-white shadow-lg divide-y divide-[#F0ECE4]"
+          className="absolute z-30 mt-1.5 w-full max-h-72 overflow-y-auto rounded-xl border border-[var(--np-border)] bg-white shadow-[0_16px_38px_-14px_rgba(23,59,67,0.2)] divide-y divide-[var(--np-bg-soft)]/60"
         >
-          <li className="px-3.5 py-2 text-xs font-medium text-[#4A5968] bg-[#F7F5F0] sticky top-0">
+          <li className="px-3.5 py-2 text-xs font-medium text-[var(--np-muted)] bg-[var(--np-bg)] sticky top-0">
             {lang === 'hi'
               ? `${filtered.length} जिले मिले (कुल ${districts.length})`
               : `Showing ${filtered.length} of ${districts.length} Madhya Pradesh districts`}
           </li>
           {filtered.length === 0 ? (
-            <li className="px-4 py-4 text-sm text-[#4A5968]">
+            <li className="px-4 py-4 text-sm text-[var(--np-muted)]">
               {lang === 'hi'
                 ? 'कोई जिला नहीं मिला। अंग्रेज़ी या हिंदी में खोजकर देखें।'
                 : 'No district found. Try searching in English or Hindi.'}
@@ -185,19 +185,19 @@ export function DistrictSearchSelect({
                   }}
                   className={`flex items-center justify-between gap-2 px-3.5 py-2.5 cursor-pointer text-[0.9375rem] ${
                     isActive
-                      ? 'bg-[#EBF0F6] text-[#173B66]'
+                      ? 'bg-[var(--np-primary-soft)] text-[var(--np-primary-deep)]'
                       : isSelected
-                        ? 'bg-[#F7F5F0] font-semibold text-[#173B66]'
-                        : 'text-[#1F2933]'
+                        ? 'bg-[var(--np-bg)] font-semibold text-[var(--np-primary-deep)]'
+                        : 'text-[var(--np-ink)]'
                   }`}
                 >
                   <span className="inline-flex items-center gap-2 min-w-0">
-                    <MapPin className="w-3.5 h-3.5 text-[#287C78] shrink-0" aria-hidden="true" />
+                    <MapPin className="w-3.5 h-3.5 text-[var(--np-teal)] shrink-0" aria-hidden="true" />
                     <span className="truncate font-medium">
                       {lang === 'hi' ? `${d.nameHi} — ${d.name}` : d.name}
                     </span>
                   </span>
-                  <span className="text-xs text-[#4A5968] shrink-0">
+                  <span className="text-xs text-[var(--np-muted)] shrink-0">
                     {d.division}
                   </span>
                 </li>

@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from 'react';
+﻿import { useState, useEffect, useMemo } from 'react';
 import {
   Plus,
   Trash2,
@@ -188,20 +188,20 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
 
       <JourneyBar currentRoute="documents" lang={lang} onNavigate={onNavigate} />
 
-      <div className="bg-[#F7F5F0] py-10 sm:py-14">
+      <div className="bg-[var(--np-bg)] py-10 sm:py-14 pb-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 print-container">
           {/* Print-only title header */}
-          <div className="hidden print-only mb-6 pb-4 border-b-2 border-[#173B66]">
-            <p className="text-2xl font-bold text-[#173B66]">
+          <div className="hidden print-only mb-6 pb-4 border-b-2 border-[var(--np-primary-deep)]">
+            <p className="text-2xl font-bold text-[var(--np-primary-deep)]">
               NyayaPath — {isHi ? 'दस्तावेज़ तैयारी चेकलिस्ट' : 'Document Preparation Checklist'}
             </p>
-            <p className="text-sm text-[#4A5968] mt-1">
+            <p className="text-sm text-[var(--np-muted)] mt-1">
               {isHi ? selectedProblem.labelHi : selectedProblem.label}
               {currentDistrict
                 ? ` · ${isHi ? currentDistrict.nameHi : currentDistrict.name}`
                 : ''}
             </p>
-            <p className="text-xs mt-1 text-[#4A5968]">
+            <p className="text-xs mt-1 text-[var(--np-muted)]">
               {isHi
                 ? 'नोट: दस्तावेज़ आवश्यकताएँ बदल सकती हैं। कृपया संबंधित विधिक सेवा प्राधिकरण से पुष्टि करें।'
                 : 'Note: Document requirements vary by matter. Confirm exact requirements directly with the relevant Legal Services Authority.'}
@@ -209,10 +209,10 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
           </div>
 
           {/* Privacy notice */}
-          <div className="mb-6 p-4 rounded-md bg-[#EBF4F3] border border-[#BDD9D6] flex items-start gap-3 text-sm text-[#1F2933] no-print">
-            <ShieldCheck className="w-5 h-5 text-[#1F6562] shrink-0 mt-0.5" aria-hidden="true" />
+          <div className="mb-6 p-4 rounded-2xl bg-[var(--np-bg-soft)]/80 border border-[var(--np-border)] flex items-start gap-3 text-sm text-[var(--np-ink)] no-print">
+            <ShieldCheck className="w-5 h-5 text-[var(--np-teal)] shrink-0 mt-0.5" aria-hidden="true" />
             <div>
-              <strong className="text-[#1F6562]">
+              <strong className="text-[var(--np-teal)]">
                 {isHi ? 'आपकी गोपनीयता सुरक्षित है: ' : 'Your privacy is safe: '}
               </strong>
               <span>
@@ -224,12 +224,12 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
           </div>
 
           {/* Category switcher + toolbar */}
-          <div className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-8 space-y-6 print-container">
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#E6E1D7] no-print">
+          <div className="bg-white rounded-2xl border border-[var(--np-border)] shadow-[0_12px_32px_-20px_rgba(23,59,67,0.16)] p-6 sm:p-8 space-y-6 print-container">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[var(--np-border)] no-print">
               <div className="flex-1 max-w-md">
                 <label
                   htmlFor="doc-problem-select"
-                  className="block text-sm font-bold text-[#173B66] mb-2"
+                  className="block text-sm font-bold text-[var(--np-primary-deep)] mb-2"
                 >
                   {isHi ? 'समस्या की श्रेणी चुनें' : 'Select problem category'}
                 </label>
@@ -241,7 +241,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                     setFallbackCat(next);
                     setJourney((prev) => ({ ...prev, problemId: next }));
                   }}
-                  className="w-full min-h-[48px] px-3.5 py-2.5 rounded-md border-[1.5px] border-[#C7C0B2] bg-white text-[#1F2933] text-[0.9375rem] font-medium focus:border-[#173B66]"
+                  className="w-full min-h-[48px] px-3.5 py-2.5 rounded-xl border-[1.5px] border-[var(--np-border)] bg-white text-[var(--np-ink)] text-[0.9375rem] font-medium focus:border-[var(--np-primary)] transition-colors"
                 >
                   {servicesData.problemCategories.map((p) => (
                     <option key={p.id} value={p.id}>
@@ -255,7 +255,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                 <button
                   type="button"
                   onClick={handleSaveNotice}
-                  className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-md bg-[#173B66] text-white text-sm font-semibold hover:bg-[#122F52] transition-colors cursor-pointer"
+                  className="btn-shine inline-flex items-center gap-1.5 min-h-[44px] px-5 py-2 rounded-full bg-[var(--np-primary)] text-white text-sm font-semibold hover:bg-[var(--np-primary-hover)] transition-colors cursor-pointer"
                 >
                   <Save className="w-4 h-4" aria-hidden="true" />
                   <span>{isHi ? 'इस डिवाइस पर सेव करें' : 'Save on this device'}</span>
@@ -263,7 +263,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                 <button
                   type="button"
                   onClick={() => window.print()}
-                  className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-md bg-white border border-[#173B66]/40 text-[#173B66] text-sm font-semibold hover:bg-[#F7F5F0] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1.5 min-h-[44px] px-5 py-2 rounded-full bg-white border border-[var(--np-primary)]/35 text-[var(--np-primary)] text-sm font-semibold hover:bg-[var(--np-bg-soft)]/50 transition-colors cursor-pointer"
                 >
                   <Printer className="w-4 h-4" aria-hidden="true" />
                   <span>{isHi ? 'प्रिंट करें' : 'Print list'}</span>
@@ -271,7 +271,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                 <button
                   type="button"
                   onClick={() => setConfirmClear(true)}
-                  className="inline-flex items-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-md border border-[#E2B7B2] text-[#8A2C22] bg-[#FCF4F3] text-sm font-semibold hover:bg-[#F8E7E5] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full border border-[#F2C6C2] text-[#A1261B] bg-[#FEF4F3] text-sm font-semibold hover:bg-[#FDE9E7] transition-colors cursor-pointer"
                 >
                   <RotateCcw className="w-4 h-4" aria-hidden="true" />
                   <span>{isHi ? 'सब मिटाएँ' : 'Clear list'}</span>
@@ -298,7 +298,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                   <button
                     type="button"
                     onClick={() => setConfirmClear(false)}
-                    className="px-3.5 py-1.5 rounded-md bg-white border border-[#CFC8BA] text-[#1F2933] text-xs font-semibold cursor-pointer"
+                    className="px-3.5 py-1.5 rounded-md bg-white border border-[var(--np-border)] text-[var(--np-ink)] text-xs font-semibold cursor-pointer"
                   >
                     {isHi ? 'रद्द करें' : 'Cancel'}
                   </button>
@@ -310,7 +310,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
               <p
                 role="status"
                 aria-live="polite"
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1F6562] no-print"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--np-teal)] no-print"
               >
                 <Check className="w-4 h-4" aria-hidden="true" />
                 <span>{savedToast}</span>
@@ -320,16 +320,16 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
             {/* Progress bar */}
             <div>
               <div className="flex items-center justify-between gap-3 mb-2 text-sm">
-                <h2 className="font-bold text-[#173B66]">
+                <h2 className="font-bold text-[var(--np-primary-deep)]">
                   {isHi ? selectedProblem.labelHi : selectedProblem.label}
                 </h2>
-                <span className="font-semibold text-[#1F6562] tabular-nums">
+                <span className="font-semibold text-[var(--np-teal)] tabular-nums">
                   {checkedCount} / {totalItems} {isHi ? 'तैयार' : 'ready'} ({pct}%)
                 </span>
               </div>
-              <div className="h-2.5 w-full rounded-full bg-[#ECE8DF] overflow-hidden no-print">
+              <div className="h-2.5 w-full rounded-full bg-[var(--np-bg-soft)] overflow-hidden no-print">
                 <div
-                  className="h-full bg-[#287C78] transition-all duration-200"
+                  className="h-full bg-[var(--np-primary)] transition-all duration-300 rounded-full"
                   style={{ width: `${pct}%` }}
                 />
               </div>
@@ -343,21 +343,21 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                 return (
                   <li key={key}>
                     <label
-                      className={`flex items-start gap-3 p-3.5 rounded-md border cursor-pointer transition-colors ${
+                      className={`flex items-start gap-3 p-3.5 rounded-xl border cursor-pointer transition-colors ${
                         checked
-                          ? 'bg-[#EBF4F3] border-[#BDD9D6]'
-                          : 'bg-[#FAF9F6] border-[#E3DDD1] hover:border-[#173B66]/45'
+                          ? 'bg-[var(--np-teal-soft)] border-[var(--np-border)]'
+                          : 'bg-[var(--np-bg)] border-[var(--np-border)] hover:border-[var(--np-primary)]/45'
                       }`}
                     >
                       <input
                         type="checkbox"
                         checked={checked}
                         onChange={() => toggleItem(key)}
-                        className="mt-1 w-4 h-4 accent-[#287C78] shrink-0 cursor-pointer"
+                        className="mt-1 w-4 h-4 accent-[var(--np-teal)] shrink-0 cursor-pointer"
                       />
                       <span
                         className={`text-[0.9375rem] leading-relaxed ${
-                          checked ? 'line-through text-[#4A5968]' : 'text-[#1F2933]'
+                          checked ? 'line-through text-[var(--np-muted)]' : 'text-[var(--np-ink)]'
                         }`}
                       >
                         {isHi ? doc.hi : doc.en}
@@ -374,25 +374,25 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                     <label
                       className={`flex-1 flex items-start gap-3 p-3.5 rounded-md border cursor-pointer transition-colors ${
                         checked
-                          ? 'bg-[#EBF4F3] border-[#BDD9D6]'
-                          : 'bg-white border-[#D99A32]/65'
+                          ? 'bg-[var(--np-teal-soft)] border-[var(--np-border)]'
+                          : 'bg-white border-[var(--np-accent)]/65'
                       }`}
                     >
                       <input
                         type="checkbox"
                         checked={checked}
                         onChange={() => toggleItem(c.id)}
-                        className="mt-1 w-4 h-4 accent-[#287C78] shrink-0 cursor-pointer"
+                        className="mt-1 w-4 h-4 accent-[var(--np-teal)] shrink-0 cursor-pointer"
                       />
                       <span className="flex-1 text-[0.9375rem] leading-relaxed">
                         <span
                           className={
-                            checked ? 'line-through text-[#4A5968]' : 'text-[#1F2933]'
+                            checked ? 'line-through text-[var(--np-muted)]' : 'text-[var(--np-ink)]'
                           }
                         >
                           {c.text}
                         </span>
-                        <span className="ml-2 text-[0.6875rem] font-semibold uppercase tracking-wide text-[#8F5F10] no-print">
+                        <span className="ml-2 text-[0.6875rem] font-semibold uppercase tracking-wide text-[var(--np-accent-ink)] no-print">
                           {isHi ? 'कस्टम' : 'Custom'}
                         </span>
                       </span>
@@ -401,7 +401,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                       type="button"
                       onClick={() => handleRemoveCustom(c.id)}
                       aria-label={isHi ? `हटाएँ: ${c.text}` : `Remove item: ${c.text}`}
-                      className="inline-flex items-center justify-center w-11 rounded-md border border-[#E3DDD1] text-[#4A5968] hover:text-[#8A2C22] hover:bg-[#FCF4F3] cursor-pointer no-print"
+                      className="inline-flex items-center justify-center w-11 rounded-md border border-[var(--np-border)] text-[var(--np-muted)] hover:text-[#8A2C22] hover:bg-[#FCF4F3] cursor-pointer no-print"
                     >
                       <Trash2 className="w-4 h-4" aria-hidden="true" />
                     </button>
@@ -413,7 +413,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
             {/* Add custom item form */}
             <form
               onSubmit={handleAddCustom}
-              className="pt-4 border-t border-[#EEEAE2] flex flex-col sm:flex-row gap-2.5 no-print"
+              className="pt-4 border-t border-[var(--np-bg-soft)] flex flex-col sm:flex-row gap-2.5 no-print"
             >
               <label htmlFor="custom-doc-input" className="sr-only">
                 {isHi ? 'कस्टम दस्तावेज़ जोड़ें' : 'Add a custom document item'}
@@ -428,11 +428,11 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                     ? 'अपना कोई अतिरिक्त दस्तावेज़ या प्रश्न जोड़ें...'
                     : 'Add a custom document or reminder (e.g., Bank passbook copy)...'
                 }
-                className="flex-1 min-h-[46px] px-3.5 py-2 rounded-md border border-[#C7C0B2] bg-white text-sm text-[#1F2933] focus:border-[#173B66]"
+                className="flex-1 min-h-[46px] px-3.5 py-2 rounded-xl border-[1.5px] border-[var(--np-border)] bg-white text-sm text-[var(--np-ink)] focus:border-[var(--np-primary)] transition-colors"
               />
               <button
                 type="submit"
-                className="inline-flex items-center justify-center gap-1.5 min-h-[46px] px-5 py-2 rounded-md bg-[#287C78] text-white text-sm font-semibold hover:bg-[#1F6562] transition-colors cursor-pointer"
+                className="btn-shine inline-flex items-center justify-center gap-1.5 min-h-[46px] px-6 py-2 rounded-full bg-[var(--np-primary)] text-white text-sm font-semibold hover:bg-[var(--np-primary-hover)] transition-colors cursor-pointer"
               >
                 <Plus className="w-4 h-4" aria-hidden="true" />
                 <span>{isHi ? 'आइटम जोड़ें' : 'Add item'}</span>
@@ -440,10 +440,10 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
             </form>
 
             {/* Private notes */}
-            <div className="pt-4 border-t border-[#EEEAE2]">
+            <div className="pt-4 border-t border-[var(--np-bg-soft)]">
               <label
                 htmlFor="private-notes-area"
-                className="block text-sm font-bold text-[#173B66] mb-2"
+                className="block text-sm font-bold text-[var(--np-primary-deep)] mb-2"
               >
                 {isHi
                   ? 'आपके निजी नोट्स (सिर्फ़ आपके फ़ोन/कंप्यूटर में सेव रहते हैं)'
@@ -461,10 +461,10 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
                     ? 'ज़रूरी तारीखें, नाम या दफ़्तर में पूछे जाने वाले सवाल लिखें...'
                     : 'Write important dates, names, or questions to ask at the office...'
                 }
-                className="w-full p-3.5 rounded-md border border-[#C7C0B2] bg-[#FAF9F6] text-sm text-[#1F2933] leading-relaxed focus:bg-white focus:border-[#173B66]"
+                className="w-full p-3.5 rounded-xl border-[1.5px] border-[var(--np-border)] bg-[var(--np-bg)] text-sm text-[var(--np-ink)] leading-relaxed focus:bg-white focus:border-[var(--np-primary)] transition-colors"
               />
               {problemState.updatedAt && (
-                <p className="mt-1.5 text-xs text-[#4A5968] no-print">
+                <p className="mt-1.5 text-xs text-[var(--np-muted)] no-print">
                   {isHi
                     ? `अंतिम स्वतः सहेजा गया: ${problemState.updatedAt}`
                     : `Last auto-saved locally at ${problemState.updatedAt}`}
@@ -473,8 +473,8 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
             </div>
 
             {/* Official confirmation reminder */}
-            <div className="p-4 rounded-md bg-[#FBF4E7] border border-[#EED29E] flex items-start gap-2.5 text-xs sm:text-sm text-[#364452] leading-relaxed">
-              <Info className="w-4 h-4 text-[#8F5F10] shrink-0 mt-0.5" aria-hidden="true" />
+            <div className="p-4 rounded-xl bg-[var(--np-accent-soft)] border border-[var(--np-accent)]/40 border-l-4 border-l-[var(--np-accent)] flex items-start gap-2.5 text-xs sm:text-sm text-[var(--np-ink)] leading-relaxed">
+              <Info className="w-4 h-4 text-[var(--np-accent-ink)] shrink-0 mt-0.5" aria-hidden="true" />
               <p>
                 {isHi
                   ? 'हर मामले में कागज़ अलग हो सकते हैं। दफ़्तर जाने से पहले फ़ोन करके पक्का पूछ लें कि कौन-से असली कागज़ या कॉपी लानी है।'
@@ -488,7 +488,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
             <button
               type="button"
               onClick={() => onNavigate('official-help')}
-              className="inline-flex items-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md bg-[#173B66] text-white font-semibold text-sm hover:bg-[#122F52] transition-colors cursor-pointer"
+              className="btn-shine inline-flex items-center gap-2 min-h-[48px] px-6 py-2.5 rounded-full bg-[var(--np-primary)] text-white font-semibold text-sm hover:bg-[var(--np-primary-hover)] transition-colors cursor-pointer"
             >
               <span>{isHi ? 'अगला कदम: आधिकारिक सहायता प्राप्त करें' : 'Next step: Get Official Help'}</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -496,7 +496,7 @@ export function DocumentsPage({ lang, journey, setJourney, onNavigate }) {
             <button
               type="button"
               onClick={() => onNavigate('districts')}
-              className="inline-flex items-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md bg-white border border-[#173B66]/35 text-[#173B66] font-semibold text-sm hover:bg-[#ECE8DF] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 min-h-[48px] px-6 py-2.5 rounded-full bg-white border border-[var(--np-primary)]/35 text-[var(--np-primary)] font-semibold text-sm hover:bg-[var(--np-bg-soft)]/50 transition-colors cursor-pointer"
             >
               <span>{isHi ? 'जिला कार्यालय वापस देखें' : 'Back to District Office'}</span>
             </button>

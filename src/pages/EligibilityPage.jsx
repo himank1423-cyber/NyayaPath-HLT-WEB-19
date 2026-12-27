@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+﻿import { useMemo } from 'react';
 import {
   CheckCircle2,
   AlertCircle,
@@ -117,22 +117,22 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
 
   const outcomeStyles = {
     teal: {
-      box: 'bg-[#EBF4F3] border-[#287C78]',
-      badge: 'bg-[#1F6562] text-white',
+      box: 'bg-[var(--np-teal-soft)] border-[var(--np-teal)]',
+      badge: 'bg-[var(--np-teal)] text-white',
       icon: CheckCircle2,
-      iconColor: 'text-[#1F6562]',
+      iconColor: 'text-[var(--np-teal)]',
     },
     amber: {
-      box: 'bg-[#FBF4E7] border-[#D99A32]',
-      badge: 'bg-[#8F5F10] text-white',
+      box: 'bg-[var(--np-accent-soft)] border-[var(--np-accent)]',
+      badge: 'bg-[var(--np-accent-ink)] text-white',
       icon: AlertCircle,
-      iconColor: 'text-[#8F5F10]',
+      iconColor: 'text-[var(--np-accent-ink)]',
     },
     neutral: {
-      box: 'bg-white border-[#DDD7CB]',
-      badge: 'bg-[#173B66] text-white',
+      box: 'bg-white border-[var(--np-border)]',
+      badge: 'bg-[var(--np-primary-deep)] text-white',
       icon: HelpCircle,
-      iconColor: 'text-[#173B66]',
+      iconColor: 'text-[var(--np-primary-deep)]',
     },
   }[outcome.tone];
 
@@ -153,13 +153,13 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
 
       <JourneyBar currentRoute="eligibility" lang={lang} onNavigate={onNavigate} />
 
-      <div className="bg-[#F7F5F0] py-10 sm:py-14">
+      <div className="bg-[var(--np-bg)] py-10 sm:py-14 pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Active demo banner when loaded from fictional walkthrough */}
           {journey.demoLabel && (
-            <div className="mb-6 p-4 rounded-md bg-[#FBF4E7] border-l-4 border-[#D99A32] flex flex-wrap items-center justify-between gap-3">
-              <p className="text-sm text-[#1F2933]">
-                <span className="font-bold text-[#8F5F10]">
+            <div className="mb-6 p-4 rounded-2xl bg-[var(--np-accent-soft)] border border-[var(--np-accent)]/40 border-l-4 border-l-[var(--np-accent)] flex flex-wrap items-center justify-between gap-3">
+              <p className="text-sm text-[var(--np-ink)]">
+                <span className="font-bold text-[var(--np-accent-ink)]">
                   {isHi ? 'काल्पनिक उदाहरण सक्रिय: ' : 'Fictional Demonstration Loaded: '}
                 </span>
                 {journey.demoLabel}
@@ -167,7 +167,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
               <button
                 type="button"
                 onClick={resetForm}
-                className="text-xs font-semibold text-[#173B66] underline cursor-pointer"
+                className="text-xs font-semibold text-[var(--np-primary-deep)] underline cursor-pointer"
               >
                 {isHi ? 'रीसेट करें' : 'Clear demo'}
               </button>
@@ -176,7 +176,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
 
           {/* Quick sample demo switcher */}
           <div className="mb-8 flex flex-wrap items-center gap-2.5 text-sm">
-            <span className="font-semibold text-[#4A5968]">
+            <span className="font-semibold text-[var(--np-muted)]">
               {isHi ? 'काल्पनिक डेमो देखें:' : 'Try a fictional demo:'}
             </span>
             {servicesData.demoJourneys.map((demo) => (
@@ -184,7 +184,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                 key={demo.id}
                 type="button"
                 onClick={() => onLoadDemo(demo.id, 'eligibility')}
-                className="px-3 py-1.5 rounded-md bg-white border border-[#CFC8BA] text-xs sm:text-sm font-medium text-[#173B66] hover:border-[#173B66] hover:bg-[#EBF0F6] transition-colors cursor-pointer"
+                className="px-3.5 py-1.5 rounded-full bg-white border border-[var(--np-border)] text-xs sm:text-sm font-semibold text-[var(--np-primary)] hover:border-[var(--np-primary)] hover:bg-[var(--np-bg-soft)] transition-colors cursor-pointer"
               >
                 {isHi ? `${demo.nameHi} (${demo.districtLabelHi})` : `${demo.name} (${demo.districtLabel})`}
               </button>
@@ -195,16 +195,16 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
             {/* Left questionnaire */}
             <div className="lg:col-span-7 space-y-6">
               {/* Step 1: Problem category */}
-              <div className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-7">
+              <div className="bg-white rounded-2xl border border-[var(--np-border)] shadow-[0_10px_28px_-18px_rgba(23,59,67,0.14)] p-6 sm:p-7">
                 <div className="flex items-center justify-between gap-3 mb-4">
-                  <h2 className="text-lg font-bold text-[#173B66]">
+                  <h2 className="text-lg font-bold text-[var(--np-ink)]">
                     {isHi ? '1. आपको किस बात में मदद चाहिए?' : '1. What problem do you need help with?'}
                   </h2>
                   {(problemId || categories.length > 0 || incomeStatus) && (
                     <button
                       type="button"
                       onClick={resetForm}
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#4A5968] hover:text-[#173B66] cursor-pointer"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--np-muted)] hover:text-[var(--np-primary-deep)] cursor-pointer"
                     >
                       <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                       <span>{isHi ? 'रीसेट' : 'Reset'}</span>
@@ -223,10 +223,10 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                           setJourney((prev) => ({ ...prev, demoLabel: null, problemId: p.id }))
                         }
                         aria-pressed={active}
-                        className={`text-left px-4 py-3 min-h-[48px] rounded-md border text-[0.9375rem] font-medium transition-colors cursor-pointer ${
+                        className={`text-left px-4 py-3 min-h-[48px] rounded-xl border text-[0.9375rem] font-medium transition-all duration-200 cursor-pointer ${
                           active
-                            ? 'bg-[#173B66] text-white border-[#173B66]'
-                            : 'bg-[#FAF9F6] text-[#1F2933] border-[#DDD7CB] hover:border-[#173B66]/60 hover:bg-[#F2EFE8]'
+                            ? 'bg-[var(--np-primary)] text-white border-[var(--np-primary)] shadow-sm'
+                            : 'bg-[var(--np-bg)] text-[var(--np-ink)] border-[var(--np-border)] hover:border-[var(--np-primary)]/60 hover:bg-[var(--np-bg-soft)]/50'
                         }`}
                       >
                         {isHi ? p.labelHi : p.label}
@@ -237,11 +237,11 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
               </div>
 
               {/* Step 2: Optional district */}
-              <div className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-7">
-                <h2 className="text-lg font-bold text-[#173B66] mb-1.5">
+              <div className="bg-white rounded-2xl border border-[var(--np-border)] shadow-[0_10px_28px_-18px_rgba(23,59,67,0.14)] p-6 sm:p-7">
+                <h2 className="text-lg font-bold text-[var(--np-ink)] mb-1.5">
                   {isHi ? '2. आपका जिला कौन-सा है? (ज़्यादा जानकारी के लिए)' : '2. Which district do you live in? (Optional)'}
                 </h2>
-                <p className="text-sm text-[#4A5968] mb-4">
+                <p className="text-sm text-[var(--np-muted)] mb-4">
                   {isHi
                     ? 'अपना जिला चुनें ताकि अगले कदम में आपके जिले का फ़ोन नंबर और दफ़्तर दिखे।'
                     : 'Pick your district so we can show your local office phone and email next.'}
@@ -256,13 +256,13 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
               </div>
 
               {/* Step 3: Multi-select Section 12 categories */}
-              <div className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-7">
-                <h2 className="text-lg font-bold text-[#173B66] mb-1.5">
+              <div className="bg-white rounded-2xl border border-[var(--np-border)] shadow-[0_10px_28px_-18px_rgba(23,59,67,0.14)] p-6 sm:p-7">
+                <h2 className="text-lg font-bold text-[var(--np-ink)] mb-1.5">
                   {isHi
                     ? '3. क्या इनमें से कोई बात आप पर लागू होती है? (एक या ज़्यादा चुनें)'
                     : '3. Do any of these apply to you? (Tick all that fit)'}
                 </h2>
-                <p className="text-sm text-[#4A5968] mb-4">
+                <p className="text-sm text-[var(--np-muted)] mb-4">
                   {isHi
                     ? 'ये समूह कानून की धारा 12 में दिए गए हैं। मध्य प्रदेश में सालाना आय सीमा ₹2,00,000 है।'
                     : 'Section 12 is the law listing who can ask for free legal help. In MP, the listed yearly income limit is ₹2,00,000.'}
@@ -274,28 +274,28 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                     return (
                       <label
                         key={cat.id}
-                        className={`flex items-start gap-3 p-3.5 rounded-md border cursor-pointer transition-colors ${
+                        className={`flex items-start gap-3 p-3.5 rounded-xl border cursor-pointer transition-colors ${
                           checked
-                            ? 'bg-[#EBF4F3] border-[#287C78]'
-                            : 'bg-[#FAF9F6] border-[#DDD7CB] hover:border-[#173B66]/50'
+                            ? 'bg-[var(--np-teal-soft)] border-[var(--np-teal)]'
+                            : 'bg-[var(--np-bg)] border-[var(--np-border)] hover:border-[var(--np-primary)]/50'
                         }`}
                       >
                         <input
                           type="checkbox"
                           checked={checked}
                           onChange={() => toggleCategory(cat.id)}
-                          className="mt-1 w-4 h-4 accent-[#173B66] shrink-0 cursor-pointer"
+                          className="mt-1 w-4 h-4 accent-[var(--np-primary)] shrink-0 cursor-pointer"
                         />
                         <span className="flex-1 min-w-0">
                           <span className="flex flex-wrap items-center gap-2">
-                            <span className="text-[0.9375rem] font-semibold text-[#173B66]">
+                            <span className="text-[0.9375rem] font-semibold text-[var(--np-primary-deep)]">
                               {isHi ? cat.labelHi : cat.label}
                             </span>
-                            <span className="text-[0.6875rem] font-bold px-2 py-0.5 rounded bg-white border border-[#CFC8BA] text-[#4A5968]">
+                            <span className="text-[0.6875rem] font-bold px-2 py-0.5 rounded bg-white border border-[var(--np-border)] text-[var(--np-muted)]">
                               {isHi ? `धारा ${cat.clause}` : `Sec. ${cat.clause}`}
                             </span>
                           </span>
-                          <span className="block mt-0.5 text-xs text-[#4A5968]">
+                          <span className="block mt-0.5 text-xs text-[var(--np-muted)]">
                             {isHi ? cat.noteHi : cat.note}
                           </span>
                         </span>
@@ -306,14 +306,14 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
               </div>
 
               {/* Step 4: Simple context questions */}
-              <div className="bg-white rounded-md border border-[#DDD7CB] p-6 sm:p-7 space-y-6">
+              <div className="bg-white rounded-2xl border border-[var(--np-border)] shadow-[0_10px_28px_-18px_rgba(23,59,67,0.14)] p-6 sm:p-7 space-y-6">
                 <div>
-                  <h2 className="text-lg font-bold text-[#173B66] mb-1.5">
+                  <h2 className="text-lg font-bold text-[var(--np-primary-deep)] mb-1.5">
                     {isHi
                       ? '4. आपकी सालाना कमाई कितनी है?'
                       : '4. What is your yearly income?'}
                   </h2>
-                  <p className="text-xs text-[#4A5968] mb-3">
+                  <p className="text-xs text-[var(--np-muted)] mb-3">
                     {isHi
                       ? 'नोट: महिलाएँ, बच्चे, SC/ST और कई अन्य समूहों के लिए आय सीमा ज़रूरी नहीं है।'
                       : 'Note: Women, children, SC/ST members, and several other groups do not have to meet the income limit.'}
@@ -338,10 +338,10 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                                 : prev.categories,
                           }))
                         }
-                        className={`px-3.5 py-3 min-h-[48px] rounded-md border text-sm font-medium transition-colors cursor-pointer ${
+                        className={`px-3.5 py-3 min-h-[48px] rounded-xl border text-sm font-medium transition-colors cursor-pointer ${
                           incomeStatus === opt.id
-                            ? 'bg-[#174B7A] text-white border-[#174B7A]'
-                            : 'bg-[#FAF9F6] text-[#1F2933] border-[#DDD7CB] hover:border-[#174B7A]/60'
+                            ? 'bg-[var(--np-primary)] text-white border-[var(--np-primary)] shadow-sm'
+                            : 'bg-[var(--np-bg)] text-[var(--np-ink)] border-[var(--np-border)] hover:border-[var(--np-primary)]/60'
                         }`}
                       >
                         {isHi ? opt.hi : opt.en}
@@ -350,8 +350,8 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                   </div>
                 </div>
 
-                <div className="pt-5 border-t border-[#EEEAE2]">
-                  <h2 className="text-base font-bold text-[#173B66] mb-3">
+                <div className="pt-5 border-t border-[var(--np-bg-soft)]">
+                  <h2 className="text-base font-bold text-[var(--np-primary-deep)] mb-3">
                     {isHi
                       ? '5. क्या अभी कोई कोर्ट केस, नोटिस या गिरफ्तारी चल रही है?'
                       : '5. Do you already have a court case, notice, or police arrest?'}
@@ -369,10 +369,10 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                         onClick={() =>
                           setJourney((prev) => ({ ...prev, hasActiveMatter: opt.id }))
                         }
-                        className={`px-3.5 py-3 min-h-[44px] rounded-md border text-sm font-medium transition-colors cursor-pointer ${
+                        className={`px-3.5 py-3 min-h-[44px] rounded-xl border text-sm font-medium transition-colors cursor-pointer ${
                           hasActiveMatter === opt.id
-                            ? 'bg-[#174B7A] text-white border-[#174B7A]'
-                            : 'bg-[#FAF9F6] text-[#1F2933] border-[#DDD7CB] hover:border-[#174B7A]/60'
+                            ? 'bg-[var(--np-primary)] text-white border-[var(--np-primary)] shadow-sm'
+                            : 'bg-[var(--np-bg)] text-[var(--np-ink)] border-[var(--np-border)] hover:border-[var(--np-primary)]/60'
                         }`}
                       >
                         {isHi ? opt.hi : opt.en}
@@ -387,7 +387,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
             <aside className="lg:col-span-5 lg:sticky lg:top-[132px] space-y-5">
               <div
                 aria-live="polite"
-                className={`rounded-md border-2 p-6 sm:p-7 ${outcomeStyles.box}`}
+                className={`rounded-2xl border-2 shadow-[0_14px_34px_-20px_rgba(23,59,67,0.18)] p-6 sm:p-7 ${outcomeStyles.box}`}
               >
                 <span
                   className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold ${outcomeStyles.badge}`}
@@ -396,20 +396,20 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                   <span>{outcome.badge}</span>
                 </span>
 
-                <h2 className="mt-4 text-xl font-bold text-[#173B66] leading-snug">
+                <h2 className="mt-4 text-xl font-bold text-[var(--np-primary-deep)] leading-snug">
                   {outcome.headline}
                 </h2>
-                <p className="mt-2.5 text-[0.9375rem] text-[#364452] leading-relaxed">
+                <p className="mt-2.5 text-[0.9375rem] text-[var(--np-ink)] leading-relaxed">
                   {outcome.summary}
                 </p>
 
                 {/* Problem-specific orientation */}
                 {selectedProblem && (
                   <div className="mt-5 pt-4 border-t border-black/10">
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#173B66] mb-1">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[var(--np-primary-deep)] mb-1">
                       {isHi ? 'चयनित विषय मार्गदर्शन' : 'Selected topic guidance'}
                     </p>
-                    <p className="text-sm text-[#1F2933] leading-relaxed">
+                    <p className="text-sm text-[var(--np-ink)] leading-relaxed">
                       {isHi ? selectedProblem.shortGuidanceHi : selectedProblem.shortGuidance}
                     </p>
                   </div>
@@ -418,13 +418,13 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                 {/* Selected Section 12 criteria recap */}
                 {selectedCategoryObjects.length > 0 && (
                   <div className="mt-5 pt-4 border-t border-black/10">
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#173B66] mb-2">
+                    <p className="text-xs font-bold uppercase tracking-wider text-[var(--np-primary-deep)] mb-2">
                       {isHi ? 'चुने गए प्रासंगिक मानदंड' : 'Selected criteria to mention'}
                     </p>
-                    <ul className="space-y-1.5 text-sm text-[#1F2933]">
+                    <ul className="space-y-1.5 text-sm text-[var(--np-ink)]">
                       {selectedCategoryObjects.map((cat) => (
                         <li key={cat.id} className="flex items-start gap-2">
-                          <span className="font-bold text-[#1F6562] shrink-0">
+                          <span className="font-bold text-[var(--np-teal)] shrink-0">
                             {cat.clause}:
                           </span>
                           <span>{isHi ? cat.labelHi : cat.label}</span>
@@ -439,7 +439,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                   <button
                     type="button"
                     onClick={() => onNavigate('districts')}
-                    className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md bg-[#173B66] text-white font-semibold text-sm hover:bg-[#122F52] transition-colors cursor-pointer"
+                    className="btn-shine inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-full bg-[var(--np-primary)] text-white font-semibold text-sm hover:bg-[var(--np-primary-hover)] transition-colors cursor-pointer"
                   >
                     <span>
                       {isHi ? 'अपना जिला कार्यालय खोजें' : 'Find Your District Office'}
@@ -450,7 +450,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                   <button
                     type="button"
                     onClick={() => onNavigate('documents')}
-                    className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-md bg-white border-[1.5px] border-[#173B66]/40 text-[#173B66] font-semibold text-sm hover:bg-[#F7F5F0] transition-colors cursor-pointer"
+                    className="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-2.5 rounded-full bg-white border border-[var(--np-primary)]/35 text-[var(--np-primary)] font-semibold text-sm hover:bg-[var(--np-bg-soft)]/50 transition-colors cursor-pointer"
                   >
                     <span>
                       {isHi ? 'कागज़ों की सूची देखें' : 'Documents You May Need'}
@@ -461,7 +461,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                   <button
                     type="button"
                     onClick={() => onNavigate('knowledge')}
-                    className="inline-flex items-center justify-center gap-2 min-h-[40px] px-3 py-1.5 text-xs font-semibold text-[#174B7A] hover:underline cursor-pointer"
+                    className="inline-flex items-center justify-center gap-2 min-h-[40px] px-3 py-1.5 text-xs font-semibold text-[var(--np-primary)] hover:underline cursor-pointer"
                   >
                     <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>
@@ -472,8 +472,8 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
               </div>
 
               {/* Official source reference */}
-              <div className="bg-white rounded-md border border-[#DDD7CB] p-4 flex items-start gap-2.5 text-xs text-[#4A5968] leading-relaxed">
-                <Info className="w-4 h-4 text-[#173B66] shrink-0 mt-0.5" aria-hidden="true" />
+              <div className="bg-white rounded-2xl border border-[var(--np-border)] p-4 flex items-start gap-2.5 text-xs text-[var(--np-muted)] leading-relaxed">
+                <Info className="w-4 h-4 text-[var(--np-primary-deep)] shrink-0 mt-0.5" aria-hidden="true" />
                 <div>
                   <p>
                     {isHi
@@ -484,7 +484,7 @@ export function EligibilityPage({ lang, journey, setJourney, onNavigate, onLoadD
                     href={servicesData.mpIncomeLimit.sourceUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-1.5 inline-flex items-center gap-1 font-semibold text-[#174B7A] hover:underline"
+                    className="mt-1.5 inline-flex items-center gap-1 font-semibold text-[var(--np-primary)] hover:underline"
                   >
                     <span>
                       {isHi ? 'आधिकारिक स्रोत: MPSLSA विधिक सहायता पृष्ठ' : 'Official source: MPSLSA Legal Aid page'}
